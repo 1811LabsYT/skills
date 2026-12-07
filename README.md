@@ -4,6 +4,7 @@
   </a>
 
   <p align="center">
+    <a href="https://github.com/1811LabsYT/skills/actions/workflows/pr-vetting.yml"><img src="https://github.com/1811LabsYT/skills/actions/workflows/pr-vetting.yml/badge.svg" alt="PR Registry Vetting Gate" /></a>
     <a href="https://builderkit.ai/skills"><img src="https://img.shields.io/badge/Vetted%20Skills-382-FF4518?style=flat-square" alt="382 Vetted Skills" /></a>
     <a href="CATALOG.md"><img src="https://img.shields.io/badge/Subcategories-100%2F100-111110?style=flat-square" alt="100/100 Subcategories" /></a>
     <a href="https://builderkit.ai/skills/methodology"><img src="https://img.shields.io/badge/Security%20Gate-11%2F11%20Checks-10B981?style=flat-square" alt="11/11 Security Checks" /></a>
