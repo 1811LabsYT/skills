@@ -1,0 +1,141 @@
+slug: scientific-conference-slides
+name: Scientific & Technical Conference Slides
+pillar: education-learning
+subcategory: conference-talks
+lifecycle_stage: launch
+summary: Design clear, visual conference talk decks and seminar slides backed by technical evidence.
+why_gold: High-rigor presentation skill from K-Dense-AI (59k stars) turning dense technical papers
+  and architectures into readable talk slides.
+best_for: Engineers, researchers, and speakers preparing technical conference talks and keynotes.
+tags:
+  - conference-talks
+  - slides
+  - presentations
+  - science
+  - speaking
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: K-Dense-AI/scientific-agent-skills
+  ref: main
+  path: skills/scientific-slides
+  skill_file: skills/scientific-slides/SKILL.md
+  pinned_sha: 06ce43d059369d7e1d7c3dad9f9df57c120f9368
+  license: MIT
+  author: K-Dense-AI
+  author_type: verified-community
+install:
+  npx_skills: npx skills add K-Dense-AI/scientific-agent-skills --skill scientific-slides
+  manual_url: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-slides
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:54:59.739Z
+  scanner_version: 2.0.0
+  content_sha256: d609f0e2d6b2e15e72731864a68f5cfbc95e7752f597ca56be9d3e0326c80a42
+  files_scanned: 21
+  skill_md_lines: 388
+  skill_md_bytes: 21522
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/generate_schematic_ai.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/generate_schematic.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/generate_slide_image_ai.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/generate_slide_image.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/pdf_to_images.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/slides_to_pdf.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/validate_presentation.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 95
+    grade: S
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'scientific-slides' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (33 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (172 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (388 lines) (+6)"
+      - "Context: Deep modular disclosure (20 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (59,840 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 59840
+    license: MIT
+    last_pushed_at: 2026-12-07T09:22:48Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,95 @@
+slug: flutter-responsive-layouts
+name: Flutter Responsive UI & Adaptive Layouts
+pillar: brand-ui-design
+subcategory: mobile-native-ui
+lifecycle_stage: create
+summary: Build adaptive Flutter layouts across phones, tablets, foldables, and desktop viewports.
+why_gold: Official Flutter UI skill eliminating overflow errors and enforcing clean MediaQuery,
+  LayoutBuilder, and adaptive navigation ergonomics.
+best_for: Flutter developers crafting polished multi-device mobile and tablet interfaces.
+tags:
+  - flutter
+  - responsive-ui
+  - mobile-ui
+  - dart
+  - layout
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: flutter/agent-plugins
+  ref: main
+  path: skills/flutter-build-responsive-layout
+  skill_file: skills/flutter-build-responsive-layout/SKILL.md
+  pinned_sha: ff6d472ee66dbed566c4500edee460c94fde0a02
+  license: BSD-3-Clause
+  author: Flutter
+  author_type: official
+install:
+  npx_skills: npx skills add flutter/agent-plugins --skill flutter-build-responsive-layout
+  manual_url: https://github.com/flutter/agent-plugins/tree/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-build-responsive-layout
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T14:54:45.411Z
+  scanner_version: 2.0.0
+  content_sha256: 67ac8f4ecba0d03a3e706f53566bf3fbbc156f2ce5af5b6699e4d27af727d212
+  files_scanned: 1
+  skill_md_lines: 140
+  skill_md_bytes: 6805
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 68
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 14
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'flutter-build-responsive-layout' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Context: Optimal SKILL.md token budget (140 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,234 stars) (+6)"
+      - "Provenance: Open-source license (BSD-3-Clause) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3234
+    license: BSD-3-Clause
+    last_pushed_at: 2026-12-03T00:31:30Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

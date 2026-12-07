@@ -1,0 +1,158 @@
+slug: minimax-xlsx-spreadsheets
+name: MiniMax Excel Spreadsheet Builder
+pillar: data-finance-analytics
+subcategory: spreadsheets-excel
+lifecycle_stage: scale
+summary: Generate clean, formula-accurate Excel workbooks with formatting, charts, and data validation.
+why_gold: "High-craft spreadsheet engineering skill from MiniMax (13.9k stars) enforcing live
+  formulas, clean visual formatting, and zero #REF! errors."
+best_for: Analysts and operators building publication-grade Excel models and workbooks.
+tags:
+  - excel
+  - xlsx
+  - spreadsheets
+  - financial-modeling
+  - office
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: minimax-ai/skills
+  ref: main
+  path: skills/minimax-xlsx
+  skill_file: skills/minimax-xlsx/SKILL.md
+  pinned_sha: 02853d885acb1abc157477ce00c4d98a8ed14a71
+  license: MIT
+  author: MiniMax
+  author_type: official
+install:
+  npx_skills: npx skills add minimax-ai/skills --skill minimax-xlsx
+  manual_url: https://github.com/minimax-ai/skills/tree/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/minimax-xlsx
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:54:56.236Z
+  scanner_version: 2.0.0
+  content_sha256: e014dab4c8d060564bf9ad0660a8e8638443b343dc95766c0e1227e57894f79f
+  files_scanned: 18
+  skill_md_lines: 139
+  skill_md_bytes: 8398
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/formula_check.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/libreoffice_recalc.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/shared_strings_builder.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/style_audit.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/xlsx_add_column.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/xlsx_insert_row.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/xlsx_pack.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/xlsx_reader.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/xlsx_shift_rows.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/xlsx_unpack.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 95
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'minimax-xlsx' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (18 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (170 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (139 lines) (+8)"
+      - "Context: Deep modular disclosure (17 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 30 days (26d ago) (+7)"
+      - "Adoption: Flagship ecosystem adoption (13,974 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 13974
+    license: MIT
+    last_pushed_at: 2026-11-10T15:35:17Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

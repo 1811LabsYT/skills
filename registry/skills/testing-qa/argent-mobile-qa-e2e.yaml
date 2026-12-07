@@ -1,0 +1,99 @@
+slug: argent-mobile-qa-e2e
+name: Software Mansion Mobile E2E QA
+pillar: testing-qa
+subcategory: browser-e2e-qa
+lifecycle_stage: harden
+summary: Automate iOS Simulator and Android Emulator E2E testing and UI verification with Argent.
+why_gold: Built by React Native core contributors Software Mansion for reliable device interaction,
+  simulator control, and mobile QA debugging.
+best_for: Mobile teams running automated E2E QA across iOS Simulators and Android Emulators.
+tags:
+  - mobile-qa
+  - ios
+  - android
+  - react-native
+  - e2e
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: software-mansion/argent
+  ref: main
+  path: packages/skills/skills/argent-qa-e2e
+  skill_file: packages/skills/skills/argent-qa-e2e/SKILL.md
+  pinned_sha: 9e3a054dfed08c39dddaa7b72aba399be2ae4512
+  license: Apache-2.0
+  author: Software Mansion
+  author_type: official
+install:
+  npx_skills: npx skills add software-mansion/argent --skill argent-qa-e2e
+  manual_url: https://github.com/software-mansion/argent/tree/9e3a054dfed08c39dddaa7b72aba399be2ae4512/packages/skills/skills/argent-qa-e2e
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:55:27.113Z
+  scanner_version: 2.0.0
+  content_sha256: 0430e615ab1853bfcaa35c24e95f5cb605567ec76ce48b5372519a09ba7ac620
+  files_scanned: 1
+  skill_md_lines: 134
+  skill_md_bytes: 12519
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 27
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'argent-qa-e2e' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (134 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,301 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3301
+    license: Apache-2.0
+    last_pushed_at: 2026-12-07T14:51:28Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

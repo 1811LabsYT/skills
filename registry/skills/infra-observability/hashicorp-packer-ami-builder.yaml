@@ -1,0 +1,95 @@
+slug: hashicorp-packer-ami-builder
+name: HashiCorp Packer Golden Images
+pillar: infra-observability
+subcategory: ci-cd-containers
+lifecycle_stage: scale
+summary: Build immutable, hardened AWS AMI golden images with official HashiCorp Packer HCL2 patterns.
+why_gold: Official HashiCorp skill for reproducible machine image builds, secure provisioning, and
+  automated AMI promotion.
+best_for: Infrastructure engineers automating immutable golden VM images with HashiCorp Packer.
+tags:
+  - hashicorp
+  - packer
+  - aws
+  - ami
+  - iac
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: hashicorp/agent-skills
+  ref: main
+  path: plugins/packer/skills/aws-ami-builder
+  skill_file: plugins/packer/skills/aws-ami-builder/SKILL.md
+  pinned_sha: 5e30fa5c867ba6777c37e4206babfd08049c396f
+  license: MPL-2.0
+  author: HashiCorp
+  author_type: official
+install:
+  npx_skills: npx skills add hashicorp/agent-skills --skill aws-ami-builder
+  manual_url: https://github.com/hashicorp/agent-skills/tree/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/packer/skills/aws-ami-builder
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T14:55:16.501Z
+  scanner_version: 2.0.0
+  content_sha256: 1ab3f5178211d393569321a6891510e104e35068ee4f36ad949e21a57aa583b2
+  files_scanned: 1
+  skill_md_lines: 173
+  skill_md_bytes: 3700
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 68
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 19
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 14
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'aws-ami-builder' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (14 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (6 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Context: Optimal SKILL.md token budget (173 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (33d ago) (+5)"
+      - "Adoption: Established adoption (950 stars) (+5)"
+      - "Provenance: Open-source license (MPL-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 950
+    license: MPL-2.0
+    last_pushed_at: 2026-11-04T01:26:37Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

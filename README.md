@@ -5,7 +5,7 @@
 
   <p align="center">
     <a href="https://github.com/1811LabsYT/skills/actions/workflows/pr-vetting.yml"><img src="https://github.com/1811LabsYT/skills/actions/workflows/pr-vetting.yml/badge.svg" alt="PR Registry Vetting Gate" /></a>
-    <a href="https://builderkit.ai/skills"><img src="https://img.shields.io/badge/Vetted%20Skills-382-FF4518?style=flat-square" alt="382 Vetted Skills" /></a>
+    <a href="https://builderkit.ai/skills"><img src="https://img.shields.io/badge/Vetted%20Skills-417-FF4518?style=flat-square" alt="417 Vetted Skills" /></a>
     <a href="CATALOG.md"><img src="https://img.shields.io/badge/Subcategories-100%2F100-111110?style=flat-square" alt="100/100 Subcategories" /></a>
     <a href="https://builderkit.ai/skills/methodology"><img src="https://img.shields.io/badge/Security%20Gate-11%2F11%20Checks-10B981?style=flat-square" alt="11/11 Security Checks" /></a>
     <a href="https://builderkit.ai/skills/methodology"><img src="https://img.shields.io/badge/Merit%20Rubric-100--Point%20Score-111110?style=flat-square" alt="100-Point Merit Rubric" /></a>
@@ -21,7 +21,7 @@
   <p align="center">
     <a href="https://builderkit.ai/skills"><strong>Browse Visually</strong></a>
     &nbsp;&middot;&nbsp;
-    <a href="CATALOG.md"><strong>Full 382-Skill Catalog</strong></a>
+    <a href="CATALOG.md"><strong>Full 417-Skill Catalog</strong></a>
     &nbsp;&middot;&nbsp;
     <a href="https://builderkit.ai/skills/meta-skill"><strong>Auto-Discover Setup</strong></a>
     &nbsp;&middot;&nbsp;
@@ -38,7 +38,7 @@
 ## 30-Second Quickstart
 
 ### 1. Install the BuilderKit Discovery Meta-Skill Once
-Give any `SKILL.md` agent instant access to all **382 curated, security-audited skills** across **7 Worlds, 18 Pillars, and 100/100 Subcategories** without bloating its context window:
+Give any `SKILL.md` agent instant access to all **417 curated, security-audited skills** across **7 Worlds, 18 Pillars, and 100/100 Subcategories** without bloating its context window:
 
 ```bash
 npx skills add 1811LabsYT/skills --skill builderkit -g -y
@@ -136,7 +136,7 @@ We run the exact same deterministic scanner on famous high-star vendor repos as 
 
 ## Universal Coverage: 7 Worlds, 18 Pillars, 100/100 Subcategories
 
-Browse the complete 382-skill directory in **[CATALOG.md](CATALOG.md)** or visually at **[builderkit.ai/skills](https://builderkit.ai/skills)**.
+Browse the complete 417-skill directory in **[CATALOG.md](CATALOG.md)** or visually at **[builderkit.ai/skills](https://builderkit.ai/skills)**.
 
 | # | World | Pillars Included | Subcategories | Representative Flagships |
 | --- | --- | --- | --- | --- |
@@ -206,7 +206,7 @@ Plus a **mandatory 180-day freshness gate**: archived repos or repos with zero c
 ├── registry/
 │   ├── schema.json                       # Strict JSON Schema (Draft 2020-12) for skill entries
 │   ├── pillars.yaml                      # 7 Worlds, 18 Pillars, 100 Subcategories & 7 Starter Kits
-│   └── skills/<pillar>/<slug>.yaml       # 382 declarative, SHA-pinned skill records
+│   └── skills/<pillar>/<slug>.yaml       # 417 declarative, SHA-pinned skill records
 ├── dist/
 │   ├── registry.json                     # Compiled machine-readable registry
 │   ├── llms.txt                          # Compact LLM-readable index
@@ -221,7 +221,7 @@ Plus a **mandatory 180-day freshness gate**: archived repos or repos with zero c
 ├── .github/workflows/
 │   ├── pr-vetting.yml                    # Automated PR security & quality gate
 │   └── weekly-refresh.yml                # Automated weekly upstream drift & diff audit
-├── CATALOG.md                            # Auto-generated full 382-skill catalog
+├── CATALOG.md                            # Auto-generated full 417-skill catalog
 └── builderkit.config.json                # Single-source registry & rubric config
 ```
 

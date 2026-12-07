@@ -1,0 +1,97 @@
+slug: axolotl-llm-training
+name: Axolotl YAML LLM Training Pipelines
+pillar: backend-data-ai
+subcategory: ai-engineering
+lifecycle_stage: create
+summary: Configure reproducible SFT, DPO, and full-parameter open-weights training runs with Axolotl.
+why_gold: Structured Axolotl playbook detailing YAML configs, sequence packing, multi-GPU
+  DeepSpeed/FSDP settings, and evaluation checkpoints.
+best_for: ML engineers running repeatable open-weights post-training pipelines with Axolotl.
+tags:
+  - axolotl
+  - fine-tuning
+  - sft
+  - dpo
+  - open-weights
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: orchestra-research/ai-research-skills
+  ref: main
+  path: 03-fine-tuning/axolotl
+  skill_file: 03-fine-tuning/axolotl/SKILL.md
+  pinned_sha: 773a52944ba4747a18bd4ae9ade53fff041adcbc
+  license: MIT
+  author: Orchestra Research
+  author_type: verified-community
+install:
+  npx_skills: npx skills add orchestra-research/ai-research-skills --skill axolotl
+  manual_url: https://github.com/orchestra-research/ai-research-skills/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/03-fine-tuning/axolotl
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:54:37.120Z
+  scanner_version: 2.0.0
+  content_sha256: 69a8aa2b295936facce6eaa0a77d9b0c80926f3c3f777f1673f1f2ca1a115fa3
+  files_scanned: 4
+  skill_md_lines: 159
+  skill_md_bytes: 4797
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 84
+    grade: A
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 33
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'axolotl' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (16 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (324 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (159 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (57d ago) (+5)"
+      - "Adoption: Flagship ecosystem adoption (15,074 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 15074
+    license: MIT
+    last_pushed_at: 2026-10-11T02:56:34Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

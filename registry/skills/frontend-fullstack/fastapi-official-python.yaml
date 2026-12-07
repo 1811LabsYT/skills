@@ -1,0 +1,98 @@
+slug: fastapi-official-python
+name: FastAPI Official Python APIs
+pillar: frontend-fullstack
+subcategory: backend-apis
+lifecycle_stage: create
+summary: Ship typed, high-performance Python APIs with official FastAPI dependency injection and Pydantic.
+why_gold: Maintained directly inside the 105k-star official FastAPI repository covering modern async
+  endpoints, Pydantic v2 models, and OpenAPI ergonomics.
+best_for: Python backend and AI engineers shipping production REST APIs with FastAPI.
+tags:
+  - fastapi
+  - python
+  - pydantic
+  - backend-apis
+  - openapi
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: fastapi/fastapi
+  ref: master
+  path: fastapi/.agents/skills/fastapi
+  skill_file: fastapi/.agents/skills/fastapi/SKILL.md
+  pinned_sha: 0124309edd2a59c8413716739e267c4f4e6e2d14
+  license: MIT
+  author: FastAPI
+  author_type: official
+install:
+  npx_skills: npx skills add fastapi/fastapi --skill fastapi
+  manual_url: https://github.com/fastapi/fastapi/tree/0124309edd2a59c8413716739e267c4f4e6e2d14/fastapi/.agents/skills/fastapi
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:55:08.320Z
+  scanner_version: 2.0.0
+  content_sha256: c8970b57082213ac0361a35d46a7229b953b5e00808b27135975a52ad4b49f32
+  files_scanned: 9
+  skill_md_lines: 359
+  skill_md_bytes: 13518
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 94
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 33
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'fastapi' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (19 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (41 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (359 lines) (+6)"
+      - "Context: Deep modular disclosure (8 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (105,325 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 105325
+    license: MIT
+    last_pushed_at: 2026-12-05T12:53:01Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,102 @@
+slug: android-native-kotlin-dev
+name: Android Native & Jetpack Compose
+pillar: brand-ui-design
+subcategory: mobile-native-ui
+lifecycle_stage: create
+summary: Build modern native Android apps with Kotlin, Jetpack Compose, Material 3, and clean state.
+why_gold: Comprehensive native Android skill covering Compose recomposition hygiene, ViewModel state
+  flows, and Material 3 UI ergonomics.
+best_for: Android engineers shipping polished native Kotlin and Jetpack Compose apps.
+tags:
+  - android
+  - kotlin
+  - jetpack-compose
+  - mobile-ui
+  - native-mobile
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: minimax-ai/skills
+  ref: main
+  path: skills/android-native-dev
+  skill_file: skills/android-native-dev/SKILL.md
+  pinned_sha: 02853d885acb1abc157477ce00c4d98a8ed14a71
+  license: MIT
+  author: MiniMax
+  author_type: verified-community
+install:
+  npx_skills: npx skills add minimax-ai/skills --skill android-native-dev
+  manual_url: https://github.com/minimax-ai/skills/tree/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/android-native-dev
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:54:44.828Z
+  scanner_version: 2.0.0
+  content_sha256: cb90491625cf5dfa30c0a8dbef0b85cd11e26f9b9eb68c8747afd3c4d79b2867
+  files_scanned: 10
+  skill_md_lines: 884
+  skill_md_bytes: 28621
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 1
+    warnings:
+      - id: HYG-001
+        severity: medium
+        rule: context-budget-oversized
+        file: SKILL.md
+        message: SKILL.md is 884 lines (28 KB), above the 500–650 line progressive-disclosure target.
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 88
+    grade: A+
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 35
+      progressive_disclosure: 14
+      safety_hygiene: 8
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'android-native-dev' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (58 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (49 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Deep modular disclosure (9 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (26d ago) (+7)"
+      - "Adoption: Flagship ecosystem adoption (13,974 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 13974
+    license: MIT
+    last_pushed_at: 2026-11-10T15:35:17Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,129 @@
+slug: minimax-docx-documents
+name: MiniMax Word DOCX Studio
+pillar: office-documents
+subcategory: word-docx
+lifecycle_stage: scale
+summary: Create cleanly styled Word DOCX reports, proposals, and formatted documents programmatically.
+why_gold: Structured DOCX authoring playbook covering typography styles, tables, headers/footers,
+  and visual polish checks.
+best_for: Knowledge workers and consultants generating client-ready Microsoft Word documents.
+tags:
+  - docx
+  - word
+  - documents
+  - reports
+  - office
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: minimax-ai/skills
+  ref: main
+  path: skills/minimax-docx
+  skill_file: skills/minimax-docx/SKILL.md
+  pinned_sha: 02853d885acb1abc157477ce00c4d98a8ed14a71
+  license: MIT
+  author: MiniMax
+  author_type: official
+install:
+  npx_skills: npx skills add minimax-ai/skills --skill minimax-docx
+  manual_url: https://github.com/minimax-ai/skills/tree/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/minimax-docx
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:55:23.519Z
+  scanner_version: 2.0.0
+  content_sha256: ee59c380871a0a927bc885b5abf43d0814c8586b07658b092587605c7832ab03
+  files_scanned: 24
+  skill_md_lines: 275
+  skill_md_bytes: 15818
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/doc_to_docx.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/docx_preview.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/env_check.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/setup.ps1
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/setup.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 97
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'minimax-docx' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (16 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (371 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (275 lines) (+8)"
+      - "Context: Deep modular disclosure (23 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 30 days (26d ago) (+7)"
+      - "Adoption: Flagship ecosystem adoption (13,974 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 13974
+    license: MIT
+    last_pushed_at: 2026-11-10T15:35:17Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

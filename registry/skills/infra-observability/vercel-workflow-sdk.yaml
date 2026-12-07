@@ -1,0 +1,100 @@
+slug: vercel-workflow-sdk
+name: Vercel Durable Workflow SDK
+pillar: infra-observability
+subcategory: edge-serverless
+lifecycle_stage: scale
+summary: Ship durable, resumable TypeScript workflows and multi-step AI agents natively on Vercel.
+why_gold: Official Vercel Workflow SDK skill for wiring step retries, sleep timers, webhook hooks,
+  and observable async execution in Next.js/TypeScript.
+best_for: TypeScript and Next.js teams building durable background jobs and AI workflows on Vercel.
+tags:
+  - vercel
+  - workflows
+  - typescript
+  - serverless
+  - ai-agents
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: vercel/workflow
+  ref: main
+  path: skills/workflow
+  skill_file: skills/workflow/SKILL.md
+  pinned_sha: 5382eb33794c83aafd5fb1131aa88558b7167cf1
+  license: Apache-2.0
+  author: Vercel
+  author_type: official
+install:
+  npx_skills: npx skills add vercel/workflow --skill workflow
+  manual_url: https://github.com/vercel/workflow/tree/5382eb33794c83aafd5fb1131aa88558b7167cf1/skills/workflow
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T14:55:19.183Z
+  scanner_version: 2.0.0
+  content_sha256: 9f53426fe735bddbdaf5b75b8ee87e6ab0b6528d1a27644d3fe765a909fdc780
+  files_scanned: 1
+  skill_md_lines: 854
+  skill_md_bytes: 36852
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 1
+    warnings:
+      - id: HYG-001
+        severity: medium
+        rule: context-budget-oversized
+        file: SKILL.md
+        message: SKILL.md is 854 lines (36 KB), above the 500–650 line progressive-disclosure target.
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 27
+      progressive_disclosure: 8
+      safety_hygiene: 8
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'workflow' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (38 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (29 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (2,557 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2557
+    license: Apache-2.0
+    last_pushed_at: 2026-12-07T09:37:01Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

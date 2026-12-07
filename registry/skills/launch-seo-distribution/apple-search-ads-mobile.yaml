@@ -1,0 +1,97 @@
+slug: apple-search-ads-mobile
+name: Apple Search Ads Campaign Mastery
+pillar: launch-seo-distribution
+subcategory: app-store-aso
+lifecycle_stage: launch
+summary: Structure high-ROAS Apple Search Ads brand, category, competitor, and discovery campaigns.
+why_gold: Focused mobile UA playbook detailing exact-vs-search-match structure, negative keyword
+  hygiene, CPA bidding, and Custom Product Pages.
+best_for: Mobile marketers scaling profitable paid user acquisition on the iOS App Store.
+tags:
+  - apple-search-ads
+  - aso
+  - ios
+  - paid-ads
+  - mobile-growth
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: appeeky/aso-skills
+  ref: main
+  path: plugin/skills/apple-search-ads
+  skill_file: plugin/skills/apple-search-ads/SKILL.md
+  pinned_sha: ed3ede48e242866a85b9bb88c5bcdb1771cbc655
+  license: MIT
+  author: Appeeky
+  author_type: verified-community
+install:
+  npx_skills: npx skills add appeeky/aso-skills --skill apple-search-ads
+  manual_url: https://github.com/appeeky/aso-skills/tree/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/apple-search-ads
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T14:55:20.130Z
+  scanner_version: 2.0.0
+  content_sha256: 94fc32a43396e7f5e72e21709c6296efbc1f9719da0c86bf3d126f859a0b6c5c
+  files_scanned: 1
+  skill_md_lines: 206
+  skill_md_bytes: 7511
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 18
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'apple-search-ads' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (20 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (6 blocks) (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (206 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (5d ago) (+9)"
+      - "Adoption: Established adoption (2,381 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2381
+    license: MIT
+    last_pushed_at: 2026-12-01T17:00:46Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

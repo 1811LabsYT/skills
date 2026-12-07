@@ -9,7 +9,7 @@
 > Install the discovery meta-skill once: npx skills add 1811LabsYT/skills --skill builderkit -g -y
 
 ## Registry Summary
-- Vetted Skills: 382
+- Vetted Skills: 417
 - Architecture: 7 Worlds -> 18 Universal Pillars -> 100 Subcategories (100 covered, 0 open for PR)
 - Persona Starter Kits: 7
 - Security Policy: 100% deterministic static hard gate + immutable 40-char commit SHA pinning + merit-first 100-point rubric
@@ -44,6 +44,11 @@ Ship fast React, Next.js, TypeScript, REST APIs, and cross-platform mobile apps 
   - Install: `npx skills add awslabs/agent-plugins --skill api-gateway`
   - Source: https://github.com/awslabs/agent-plugins/blob/4bbf7c24588b18c02b26beb076d9ea0b670b7b7e/plugins/aws-serverless/skills/api-gateway/SKILL.md (sha: `4bbf7c24588b`)
   - Details: https://builderkit.ai/skills/aws-api-gateway-serverless
+- **Java Spring Boot Production APIs** (`java-springboot-enterprise`, `backend-apis`) [GOLD 98/100 S]: Build clean, testable Spring Boot 3 services with modern Java records, validation, and security.
+  - Best for: Enterprise Java engineers shipping production microservices on Spring Boot.
+  - Install: `npx skills add github/awesome-copilot --skill java-springboot`
+  - Source: https://github.com/github/awesome-copilot/blob/8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e/skills/java-springboot/SKILL.md (sha: `8d5f0a6ce22a`)
+  - Details: https://builderkit.ai/skills/java-springboot-enterprise
 - **Google Chrome Modern Web Platform** (`google-modern-web-guidance`, `web-performance`) [GOLD 97/100 S]: Adopt modern Baseline web platform APIs, Core Web Vitals optimizations, and progressive enhancement.
   - Best for: Frontend engineers improving Core Web Vitals and using modern Baseline browser capabilities.
   - Install: `npx skills add googlechrome/modern-web-guidance --skill modern-web-guidance`
@@ -59,11 +64,21 @@ Ship fast React, Next.js, TypeScript, REST APIs, and cross-platform mobile apps 
   - Install: `npx skills add vercel-labs/agent-skills --skill react-best-practices`
   - Source: https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices/SKILL.md (sha: `5a37a6329fba`)
   - Details: https://builderkit.ai/skills/react-best-practices
+- **Dart Official CLI & Package Engineering** (`dart-cli-engineering`, `backend-apis`) [GOLD 94/100 S]: Build fast, AOT-compiled Dart CLI tools and typed packages using official Dart team practices.
+  - Best for: Dart and Flutter engineers building fast native CLI utilities and shared packages.
+  - Install: `npx skills add dart-lang/skills --skill dart-build-cli-app`
+  - Source: https://github.com/dart-lang/skills/blob/20cd17cd8ffb1e4502dbc9facd5bc91f5800aac4/skills/dart-build-cli-app/SKILL.md (sha: `20cd17cd8ffb`)
+  - Details: https://builderkit.ai/skills/dart-cli-engineering
 - **Expo EAS App Store & Play Store Shipping** (`eas-app-stores`, `mobile-crossplatform`) [GOLD 94/100 S]: End-to-end guide for signing, building, and submitting iOS App Store and Google Play Store releases using Expo Application Services.
   - Best for: Preparing production builds, signing, and App Store / Google Play submissions via EAS.
   - Install: `npx skills add expo/skills --skill eas-app-stores`
   - Source: https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/eas-app-stores/SKILL.md (sha: `1223b9b2e3e2`)
   - Details: https://builderkit.ai/skills/eas-app-stores
+- **FastAPI Official Python APIs** (`fastapi-official-python`, `backend-apis`) [GOLD 94/100 S]: Ship typed, high-performance Python APIs with official FastAPI dependency injection and Pydantic.
+  - Best for: Python backend and AI engineers shipping production REST APIs with FastAPI.
+  - Install: `npx skills add fastapi/fastapi --skill fastapi`
+  - Source: https://github.com/fastapi/fastapi/blob/0124309edd2a59c8413716739e267c4f4e6e2d14/fastapi/.agents/skills/fastapi/SKILL.md (sha: `0124309edd2a`)
+  - Details: https://builderkit.ai/skills/fastapi-official-python
 - **Nuxt 3/4 Full-Stack Architecture** (`nuxt-fullstack-guide`, `component-architecture`) [GOLD 93/100 A+]: Ship Nuxt server routes, Nitro APIs, auto-imports, and SSR apps using core team conventions.
   - Best for: Full-stack Vue teams shipping server-rendered Nuxt applications and Nitro edge APIs.
   - Install: `npx skills add antfu/skills --skill nuxt`
@@ -139,6 +154,16 @@ Ship fast React, Next.js, TypeScript, REST APIs, and cross-platform mobile apps 
   - Install: `npx skills add affaan-m/everything-claude-code --skill api-design`
   - Source: https://github.com/affaan-m/everything-claude-code/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/.agents/skills/api-design/SKILL.md (sha: `4adeee6732a1`)
   - Details: https://builderkit.ai/skills/api-design-patterns
+- **Django Production Architecture & ORM** (`django-expert-backend`, `backend-apis`) [GOLD 81/100 A]: Build secure, scalable Django applications with clean ORM queries, services, and DRF patterns.
+  - Best for: Python teams shipping maintainable full-stack web apps and APIs with Django.
+  - Install: `npx skills add vintasoftware/django-ai-plugins --skill django-expert`
+  - Source: https://github.com/vintasoftware/django-ai-plugins/blob/b8af2688d994747666e6a793d441365807d6772f/skills/django-expert/SKILL.md (sha: `b8af2688d994`)
+  - Details: https://builderkit.ai/skills/django-expert-backend
+- **.NET ASP.NET Core Web API Official** (`dotnet-aspnetcore-webapi`, `backend-apis`) [GOLD 81/100 A]: Build modern Minimal APIs, typed OpenAPI endpoints, and clean DI pipelines in ASP.NET Core.
+  - Best for: C# and .NET engineers building fast, maintainable ASP.NET Core backend APIs.
+  - Install: `npx skills add dotnet/skills --skill dotnet-webapi`
+  - Source: https://github.com/dotnet/skills/blob/1f140e794226d096eef7096b87bb28b4269da9a1/plugins/dotnet-aspnetcore/skills/dotnet-webapi/SKILL.md (sha: `1f140e794226`)
+  - Details: https://builderkit.ai/skills/dotnet-aspnetcore-webapi
 - **Ponytail Ruthless YAGNI Discipline** (`ponytail-yagni`, `component-architecture`) [VERIFIED 77/100 B]: Trains coding agents to think like a pragmatic senior engineer: delete unnecessary abstractions, question every dependency, and ship minimal code.
   - Best for: Keeping agent-written codebases lean, readable, and free of premature abstractions or boilerplate bloat.
   - Install: `npx skills add DietrichGebert/ponytail --skill ponytail`
@@ -164,6 +189,11 @@ Ship fast React, Next.js, TypeScript, REST APIs, and cross-platform mobile apps 
   - Install: `npx skills add daveebbelaar/bama --skill swift-swiftui`
   - Source: https://github.com/daveebbelaar/bama/blob/22dc792ea040a35270c219c669f626594267aa1f/skills/code/swift-swiftui/SKILL.md (sha: `22dc792ea040`)
   - Details: https://builderkit.ai/skills/bama-swift-macos
+- **Flutter Official App Architecture** (`flutter-architecture-official`, `mobile-crossplatform`) [VERIFIED 72/100 B]: Structure clean, testable Flutter apps using official Flutter team MVVM and repository patterns.
+  - Best for: Mobile engineers building maintainable iOS, Android, and web apps with Flutter.
+  - Install: `npx skills add flutter/agent-plugins --skill flutter-apply-architecture-best-practices`
+  - Source: https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-apply-architecture-best-practices/SKILL.md (sha: `ff6d472ee66d`)
+  - Details: https://builderkit.ai/skills/flutter-architecture-official
 - **Flutter & Dart Official Static Analysis** (`flutter-dart-static-analysis`, `mobile-crossplatform`) [VERIFIED 72/100 B]: Official Flutter team workflow for running Dart static analysis, enforcing lint rules, and eliminating null-safety and widget anti-patterns.
   - Best for: Auditing Flutter and Dart mobile apps with official analyzer rules and strict null-safety fixes.
   - Install: `npx skills add flutter/skills --skill dart-run-static-analysis`
@@ -208,6 +238,11 @@ Architect Postgres schemas, modern auth, Stripe billing, LLM evals, RAG agents, 
   - Install: `npx skills add mongodb/agent-skills --skill mongodb-schema-design`
   - Source: https://github.com/mongodb/agent-skills/blob/967cbea1a51e6b9387304e1e88ebf57151207c70/plugins/mongodb-atlas/skills/mongodb-schema-design/SKILL.md (sha: `967cbea1a51e`)
   - Details: https://builderkit.ai/skills/mongodb-schema-design
+- **Temporal Durable Execution Official** (`temporal-durable-workflows`, `rag-agents`) [GOLD 97/100 S]: Build deterministic, crash-proof Temporal workflows, activities, signals, and retries.
+  - Best for: Backend and AI engineers running long-lived durable workflows and agent pipelines on Temporal.
+  - Install: `npx skills add temporalio/skill-temporal-developer --skill temporal-durable-workflows`
+  - Source: https://github.com/temporalio/skill-temporal-developer/blob/db4cbca5e5d278b99631d522ad7f93c14f20ec8f/SKILL.md (sha: `db4cbca5e5d2`)
+  - Details: https://builderkit.ai/skills/temporal-durable-workflows
 - **Production Prompt Engineering & Optimizer** (`prompt-optimizer`, `ai-engineering`) [GOLD 96/100 S]: Systematic prompt refinement methodology for tightening system prompts, reducing token waste, and improving structured output reliability.
   - Best for: Tightening production system prompts to improve reliability and lower token cost.
   - Install: `npx skills add getsentry/skills --skill prompt-optimizer`
@@ -258,6 +293,11 @@ Architect Postgres schemas, modern auth, Stripe billing, LLM evals, RAG agents, 
   - Install: `npx skills add mastra-ai/skills --skill mastra`
   - Source: https://github.com/mastra-ai/skills/blob/5d713325d394fd3c8014ae5c3d1b47c4483e470a/skills/mastra/SKILL.md (sha: `5d713325d394`)
   - Details: https://builderkit.ai/skills/mastra-ai-framework
+- **Amazon DynamoDB Single-Table Design** (`aws-dynamodb-nosql-official`, `databases-sql`) [GOLD 90/100 A+]: Model high-scale DynamoDB partition keys, GSIs, access patterns, and transactional writes.
+  - Best for: Backend engineers designing low-latency serverless NoSQL tables on DynamoDB.
+  - Install: `npx skills add aws/agent-toolkit-for-aws --skill amazon-dynamodb`
+  - Source: https://github.com/aws/agent-toolkit-for-aws/blob/5fd8e956af52734bd59d0dc28937f0f08c274c2a/skills/specialized-skills/database-skills/amazon-dynamodb/SKILL.md (sha: `5fd8e956af52`)
+  - Details: https://builderkit.ai/skills/aws-dynamodb-nosql-official
 - **Firebase Official Cloud Firestore NoSQL Patterns** (`firebase-firestore-nosql`, `databases-sql`) [GOLD 90/100 A+]: Official Firebase guide for Firestore document modeling, subcollections, composite indexes, real-time listeners, and read-cost optimization.
   - Best for: Modeling Cloud Firestore NoSQL collections, composite indexes, and real-time sync in web and mobile apps.
   - Install: `npx skills add firebase/agent-skills --skill firebase-firestore`
@@ -293,6 +333,16 @@ Architect Postgres schemas, modern auth, Stripe billing, LLM evals, RAG agents, 
   - Install: `npx skills add clerk/skills --skill clerk-nextjs-patterns`
   - Source: https://github.com/clerk/skills/blob/9ba9d98bccce7ad4729e144dd6ca79274eb7db13/skills/clerk-nextjs-patterns/SKILL.md (sha: `9ba9d98bccce`)
   - Details: https://builderkit.ai/skills/clerk-nextjs-auth
+- **Axolotl YAML LLM Training Pipelines** (`axolotl-llm-training`, `ai-engineering`) [GOLD 84/100 A]: Configure reproducible SFT, DPO, and full-parameter open-weights training runs with Axolotl.
+  - Best for: ML engineers running repeatable open-weights post-training pipelines with Axolotl.
+  - Install: `npx skills add orchestra-research/ai-research-skills --skill axolotl`
+  - Source: https://github.com/orchestra-research/ai-research-skills/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/03-fine-tuning/axolotl/SKILL.md (sha: `773a52944ba4`)
+  - Details: https://builderkit.ai/skills/axolotl-llm-training
+- **vLLM High-Throughput Model Serving** (`vllm-production-inference`, `ai-engineering`) [GOLD 84/100 A]: Serve open-weights LLMs at high throughput with PagedAttention, quantization, and tensor parallelism.
+  - Best for: ML infrastructure engineers self-hosting open-weights LLMs in production with vLLM.
+  - Install: `npx skills add orchestra-research/ai-research-skills --skill vllm`
+  - Source: https://github.com/orchestra-research/ai-research-skills/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/12-inference-serving/vllm/SKILL.md (sha: `773a52944ba4`)
+  - Details: https://builderkit.ai/skills/vllm-production-inference
 - **Prisma Official ORM & Client API Patterns** (`prisma-orm-client`, `databases-sql`) [GOLD 83/100 A]: Official Prisma guide for type-safe schemas, migrations, relations, interactive transactions, and serverless client instantiation.
   - Best for: Writing clean Prisma schemas, migrations, type-safe queries, and transactions in TypeScript backends.
   - Install: `npx skills add prisma/skills --skill prisma-client-api`
@@ -308,6 +358,11 @@ Architect Postgres schemas, modern auth, Stripe billing, LLM evals, RAG agents, 
   - Install: `npx skills add redis/agent-skills --skill add-agent-memory`
   - Source: https://github.com/redis/agent-skills/blob/74708dab4b3f81a9845803c3f642a4f7d443af69/plugins/redis-development/skills/add-agent-memory/SKILL.md (sha: `74708dab4b3f`)
   - Details: https://builderkit.ai/skills/redis-agent-memory-store
+- **SGLang RadixAttention & Fast Serving** (`sglang-structured-serving`, `ai-engineering`) [VERIFIED 79/100 A]: Accelerate prefix-heavy agent workloads and constrained JSON generation with SGLang.
+  - Best for: AI systems engineers optimizing self-hosted open-weights agents with shared prompt prefixes.
+  - Install: `npx skills add orchestra-research/ai-research-skills --skill sglang`
+  - Source: https://github.com/orchestra-research/ai-research-skills/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/12-inference-serving/sglang/SKILL.md (sha: `773a52944ba4`)
+  - Details: https://builderkit.ai/skills/sglang-structured-serving
 - **Stripe Official Checkout & Agent Payments** (`stripe-agent-payments`, `payments-billing`) [VERIFIED 73/100 B]: Official Stripe skill covering modern payment links, Checkout sessions, subscriptions, Connect flows, and agentic payment APIs.
   - Best for: Shipping Stripe Checkout, subscriptions, and payment flows with verified webhooks and clean error handling.
   - Install: `npx skills add stripe/ai --skill stripe-pay`
@@ -348,6 +403,11 @@ Architect Postgres schemas, modern auth, Stripe billing, LLM evals, RAG agents, 
   - Install: `npx skills add typesafe-ai/skills --skill typesafe-ai`
   - Source: https://github.com/typesafe-ai/skills/blob/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md (sha: `302eea662c54`)
   - Details: https://builderkit.ai/skills/typesafe-ai-primitives
+- **Unsloth 2x Faster LLM Fine-Tuning** (`unsloth-fast-lora-finetuning`, `ai-engineering`) [VERIFIED 65/100 B]: Fine-tune Llama, Qwen, and Mistral open-weights models with 70% less VRAM using Unsloth.
+  - Best for: ML engineers fine-tuning open-weights LLMs on single or modest GPUs with Unsloth.
+  - Install: `npx skills add orchestra-research/ai-research-skills --skill unsloth`
+  - Source: https://github.com/orchestra-research/ai-research-skills/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/03-fine-tuning/unsloth/SKILL.md (sha: `773a52944ba4`)
+  - Details: https://builderkit.ai/skills/unsloth-fast-lora-finetuning
 
 ## 3. Agent Plugins, Skills & Extensions (`agent-plugins-extensions`)
 Build and distribute plugins for Claude Code, Codex, Cursor, MCP servers, CLIs, and browser extensions.
@@ -451,6 +511,11 @@ Eliminate regressions with TDD discipline, Playwright browser QA, root-cause deb
   - Install: `npx skills add currents-dev/playwright-best-practices-skill --skill playwright-best-practices`
   - Source: https://github.com/currents-dev/playwright-best-practices-skill/blob/0b75b5835a87de1fdd202ba965f3bc5a27738fdf/playwright-best-practices/SKILL.md (sha: `0b75b5835a87`)
   - Details: https://builderkit.ai/skills/playwright-best-practices-pro
+- **Software Mansion Mobile E2E QA** (`argent-mobile-qa-e2e`, `browser-e2e-qa`) [GOLD 87/100 A+]: Automate iOS Simulator and Android Emulator E2E testing and UI verification with Argent.
+  - Best for: Mobile teams running automated E2E QA across iOS Simulators and Android Emulators.
+  - Install: `npx skills add software-mansion/argent --skill argent-qa-e2e`
+  - Source: https://github.com/software-mansion/argent/blob/9e3a054dfed08c39dddaa7b72aba399be2ae4512/packages/skills/skills/argent-qa-e2e/SKILL.md (sha: `9e3a054dfed0`)
+  - Details: https://builderkit.ai/skills/argent-mobile-qa-e2e
 - **Pragmatic Behavior-Driven TDD** (`matt-tdd`, `tdd-unit`) [GOLD 87/100 A+]: Independent TypeScript TDD skill emphasizing testing public behavior over brittle implementation mocks with vertical red-green slices.
   - Best for: Testing TypeScript/React apps and you want anti-mock, behavior-focused vertical TDD slices.
   - Install: `npx skills add mattpocock/skills --skill tdd`
@@ -510,6 +575,11 @@ Eliminate regressions with TDD discipline, Playwright browser QA, root-cause deb
 ## 5. Security & Hardening (`security-hardening`)
 Audit attack surfaces, lock down auth, harden agent permissions, and build pragmatic threat models.
 
+- **AWS IAM & Security Boundaries** (`aws-iam-least-privilege`, `auth-session-security`) [GOLD 97/100 S]: Design least-privilege AWS IAM roles, OIDC federation, permission boundaries, and SCP guardrails.
+  - Best for: Cloud and security engineers hardening AWS IAM roles and workload identities.
+  - Install: `npx skills add aws/agent-toolkit-for-aws --skill aws-iam`
+  - Source: https://github.com/aws/agent-toolkit-for-aws/blob/5fd8e956af52734bd59d0dc28937f0f08c274c2a/skills/core-skills/aws-iam/SKILL.md (sha: `5fd8e956af52`)
+  - Details: https://builderkit.ai/skills/aws-iam-least-privilege
 - **Trail of Bits Security Differential PR Review** (`trailofbits-differential-review`, `differential-review`) [GOLD 96/100 S]: Official Trail of Bits methodology for auditing git diffs and pull requests for privilege escalation, auth regressions, and subtle vulnerabilities.
   - Best for: Auditing high-stakes pull requests and release diffs for security regressions and broken invariants.
   - Install: `npx skills add trailofbits/skills --skill differential-review`
@@ -589,6 +659,11 @@ Deploy globally and track every error, OpenTelemetry trace, CI failure, and para
   - Install: `npx skills add awslabs/agent-plugins --skill aws-lambda`
   - Source: https://github.com/awslabs/agent-plugins/blob/4bbf7c24588b18c02b26beb076d9ea0b670b7b7e/plugins/aws-serverless/skills/aws-lambda/SKILL.md (sha: `4bbf7c24588b`)
   - Details: https://builderkit.ai/skills/aws-serverless-lambda
+- **AWS Containers (ECS, Fargate & EKS)** (`aws-containers-ecs-eks`, `cloud-deployment`) [GOLD 97/100 S]: Deploy, autoscale, and harden containerized services on AWS ECS Fargate and Amazon EKS.
+  - Best for: DevOps engineers shipping production Docker workloads on AWS ECS or EKS.
+  - Install: `npx skills add aws/agent-toolkit-for-aws --skill aws-containers`
+  - Source: https://github.com/aws/agent-toolkit-for-aws/blob/5fd8e956af52734bd59d0dc28937f0f08c274c2a/skills/core-skills/aws-containers/SKILL.md (sha: `5fd8e956af52`)
+  - Details: https://builderkit.ai/skills/aws-containers-ecs-eks
 - **Microsoft AKS & Kubernetes Troubleshooting** (`azure-aks-troubleshooting`, `observability-otel`) [GOLD 97/100 S]: Official Microsoft runbook for diagnosing Kubernetes and AKS pod crashes, DNS failures, ingress drops, and node pressure systematically.
   - Best for: Diagnosing CrashLoopBackOff pods, networking drops, and cluster incidents on Kubernetes and Azure AKS.
   - Install: `npx skills add microsoft/azure-skills --skill aks-troubleshooting`
@@ -619,6 +694,11 @@ Deploy globally and track every error, OpenTelemetry trace, CI failure, and para
   - Install: `npx skills add posthog/posthog --skill adding-product-alerting`
   - Source: https://github.com/posthog/posthog/blob/055ca69b98acc101fda2dab55bf477989fd5f94c/.agents/skills/adding-product-alerting/SKILL.md (sha: `055ca69b98ac`)
   - Details: https://builderkit.ai/skills/posthog-product-alerting
+- **AWS Serverless Architecture Official** (`aws-serverless-official`, `edge-serverless`) [GOLD 96/100 S]: Architect resilient AWS Lambda, API Gateway, EventBridge, and SQS serverless workloads.
+  - Best for: Cloud engineers building event-driven serverless backends on AWS.
+  - Install: `npx skills add aws/agent-toolkit-for-aws --skill aws-serverless`
+  - Source: https://github.com/aws/agent-toolkit-for-aws/blob/5fd8e956af52734bd59d0dc28937f0f08c274c2a/skills/core-skills/aws-serverless/SKILL.md (sha: `5fd8e956af52`)
+  - Details: https://builderkit.ai/skills/aws-serverless-official
 - **Cloudflare Workers Production Patterns** (`cloudflare-workers-best-practices`, `edge-serverless`) [GOLD 95/100 S]: Official Cloudflare guide for production Workers architecture, bindings, streaming, caching, error handling, and cold-start-free edge compute.
   - Best for: Building fast, reliable Cloudflare Workers APIs, edge middleware, and KV/R2/D1 integrations.
   - Install: `npx skills add cloudflare/skills --skill workers-best-practices`
@@ -649,6 +729,11 @@ Deploy globally and track every error, OpenTelemetry trace, CI failure, and para
   - Install: `npx skills add wshobson/agents --skill postmortem-writing`
   - Source: https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/incident-response/skills/postmortem-writing/SKILL.md (sha: `e66c24f24d47`)
   - Details: https://builderkit.ai/skills/postmortem-writing
+- **AWS Observability & OpenTelemetry** (`aws-observability-cloudwatch`, `observability-otel`) [GOLD 92/100 A+]: Instrument structured logs, X-Ray traces, and CloudWatch alarms across AWS services.
+  - Best for: SREs and backend teams adding end-to-end tracing and alerting on AWS.
+  - Install: `npx skills add aws/agent-toolkit-for-aws --skill aws-observability`
+  - Source: https://github.com/aws/agent-toolkit-for-aws/blob/5fd8e956af52734bd59d0dc28937f0f08c274c2a/skills/core-skills/aws-observability/SKILL.md (sha: `5fd8e956af52`)
+  - Details: https://builderkit.ai/skills/aws-observability-cloudwatch
 - **AWS Official SAM & CDK Serverless Deploy** (`aws-serverless-deployment`, `ci-cd-containers`) [GOLD 92/100 A+]: Official AWS Labs deployment workflow for packaging, staging, and shipping serverless stacks cleanly across AWS SAM and CDK.
   - Best for: Shipping AWS serverless applications via SAM or CDK with safe staging, IAM validation, and repeatable rollouts.
   - Install: `npx skills add awslabs/agent-plugins --skill aws-serverless-deployment`
@@ -749,6 +834,16 @@ Deploy globally and track every error, OpenTelemetry trace, CI failure, and para
   - Install: `npx skills add nrwl/nx-ai-agents-config --skill nx-workspace`
   - Source: https://github.com/nrwl/nx-ai-agents-config/blob/db367f36cbbac3a19a00761b1dfdf62e6b2a940a/generated/.agents/skills/nx-workspace/SKILL.md (sha: `db367f36cbba`)
   - Details: https://builderkit.ai/skills/nx-monorepo-workspace
+- **Vercel Durable Workflow SDK** (`vercel-workflow-sdk`, `edge-serverless`) [VERIFIED 73/100 B]: Ship durable, resumable TypeScript workflows and multi-step AI agents natively on Vercel.
+  - Best for: TypeScript and Next.js teams building durable background jobs and AI workflows on Vercel.
+  - Install: `npx skills add vercel/workflow --skill workflow`
+  - Source: https://github.com/vercel/workflow/blob/5382eb33794c83aafd5fb1131aa88558b7167cf1/skills/workflow/SKILL.md (sha: `5382eb33794c`)
+  - Details: https://builderkit.ai/skills/vercel-workflow-sdk
+- **HashiCorp Packer Golden Images** (`hashicorp-packer-ami-builder`, `ci-cd-containers`) [VERIFIED 68/100 B]: Build immutable, hardened AWS AMI golden images with official HashiCorp Packer HCL2 patterns.
+  - Best for: Infrastructure engineers automating immutable golden VM images with HashiCorp Packer.
+  - Install: `npx skills add hashicorp/agent-skills --skill aws-ami-builder`
+  - Source: https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/packer/skills/aws-ami-builder/SKILL.md (sha: `5e30fa5c867b`)
+  - Details: https://builderkit.ai/skills/hashicorp-packer-ami-builder
 
 # World 2: Creator Studio & Media (`creator-studio`)
 Produce launch films, YouTube & short-form videos, podcasts, newsletters, and audience content.
@@ -776,6 +871,11 @@ Code launch films, cut viral short-form clips, direct YouTube videos, and produc
   - Install: `npx skills add alchaincyf/huashu-motion --skill huashu-motion`
   - Source: https://github.com/alchaincyf/huashu-motion/blob/69b91953e2e895c5bc1326f2012f635ced481136/skills/huashu-motion/SKILL.md (sha: `69b91953e2e8`)
   - Details: https://builderkit.ai/skills/huashu-launch-film
+- **Adobe After Effects Scripting & Motion** (`adobe-after-effects-motion`, `programmatic-video`) [GOLD 92/100 A+]: Automate Adobe After Effects compositions, ExtendScript rigs, and data-driven motion templates.
+  - Best for: Motion designers and video studios automating After Effects graphics and template renders.
+  - Install: `npx skills add github/awesome-copilot --skill adobe-after-effects-integrations`
+  - Source: https://github.com/github/awesome-copilot/blob/8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e/skills/adobe-after-effects-integrations/SKILL.md (sha: `8d5f0a6ce22a`)
+  - Details: https://builderkit.ai/skills/adobe-after-effects-motion
 - **Cinematic Film From Code** (`cinematic-film-code`, `ai-video-media`) [GOLD 91/100 A+]: Directs, scores, narrates, and renders cinematic short films and product stories entirely from reproducible code.
   - Best for: Directing narrated cinematic launch trailers and visual essays reproducibly from code.
   - Install: `npx skills add Moh4696/cinematic-skill --skill cinematic-film`
@@ -1057,6 +1157,11 @@ Build unforgettable brands, Figma-synced design systems, scroll motion, and acce
   - Install: `npx skills add heydamir/unslop --skill unslop`
   - Source: https://github.com/heydamir/unslop/blob/8091f22aaf303843caf45528541f746b4767e3de/skills/unslop/SKILL.md (sha: `8091f22aaf30`)
   - Details: https://builderkit.ai/skills/unslop-ui
+- **Android Native & Jetpack Compose** (`android-native-kotlin-dev`, `mobile-native-ui`) [GOLD 88/100 A+]: Build modern native Android apps with Kotlin, Jetpack Compose, Material 3, and clean state.
+  - Best for: Android engineers shipping polished native Kotlin and Jetpack Compose apps.
+  - Install: `npx skills add minimax-ai/skills --skill android-native-dev`
+  - Source: https://github.com/minimax-ai/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/android-native-dev/SKILL.md (sha: `02853d885acb`)
+  - Details: https://builderkit.ai/skills/android-native-kotlin-dev
 - **Figma Official Agentic Design Canvas Generator** (`figma-generate-design-studio`, `design-systems`) [GOLD 88/100 A+]: Official Figma skill for generating structured Figma frames, auto-layout screens, and editable vector layouts directly from an AI agent.
   - Best for: Generating editable Figma UI screens, marketing layouts, and visual concepts directly from prompts.
   - Install: `npx skills add figma/mcp-server-guide --skill figma-generate-design`
@@ -1147,6 +1252,11 @@ Build unforgettable brands, Figma-synced design systems, scroll motion, and acce
   - Install: `npx skills add anthropics/skills --skill frontend-design`
   - Source: https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md (sha: `c82f95bc9d46`)
   - Details: https://builderkit.ai/skills/frontend-design
+- **Flutter Responsive UI & Adaptive Layouts** (`flutter-responsive-layouts`, `mobile-native-ui`) [VERIFIED 68/100 B]: Build adaptive Flutter layouts across phones, tablets, foldables, and desktop viewports.
+  - Best for: Flutter developers crafting polished multi-device mobile and tablet interfaces.
+  - Install: `npx skills add flutter/agent-plugins --skill flutter-build-responsive-layout`
+  - Source: https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-build-responsive-layout/SKILL.md (sha: `ff6d472ee66d`)
+  - Details: https://builderkit.ai/skills/flutter-responsive-layouts
 - **GSAP Core Animation & Easing** (`gsap-motion-core`, `motion-scroll`) [VERIFIED 67/100 B]: Choreograph buttery 60fps web animations, timelines, and easing curves with official GSAP guidance.
   - Best for: Creative developers and frontend teams shipping high-craft GSAP web animations.
   - Install: `npx skills add greensock/gsap-skills --skill gsap-core`
@@ -1418,6 +1528,16 @@ Launch on Product Hunt & directories, rank in Google & AI search, optimize ASO, 
   - Install: `npx skills add semrush/skills --skill technical-seo-audit`
   - Source: https://github.com/semrush/skills/blob/019ab369403c0e816707edae6194fa3bb47dfcd0/technical-seo-audit/SKILL.md (sha: `019ab369403c`)
   - Details: https://builderkit.ai/skills/semrush-technical-seo-audit
+- **App Store Optimization (ASO) Audit** (`appeeky-aso-audit`, `app-store-aso`) [VERIFIED 74/100 B]: Audit iOS App Store and Google Play metadata, keyword rankings, screenshots, and conversion funnels.
+  - Best for: Mobile founders and indie app developers growing organic App Store and Play Store downloads.
+  - Install: `npx skills add appeeky/aso-skills --skill aso-audit`
+  - Source: https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/aso-audit/SKILL.md (sha: `ed3ede48e242`)
+  - Details: https://builderkit.ai/skills/appeeky-aso-audit
+- **Apple Search Ads Campaign Mastery** (`apple-search-ads-mobile`, `app-store-aso`) [VERIFIED 73/100 B]: Structure high-ROAS Apple Search Ads brand, category, competitor, and discovery campaigns.
+  - Best for: Mobile marketers scaling profitable paid user acquisition on the iOS App Store.
+  - Install: `npx skills add appeeky/aso-skills --skill apple-search-ads`
+  - Source: https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/apple-search-ads/SKILL.md (sha: `ed3ede48e242`)
+  - Details: https://builderkit.ai/skills/apple-search-ads-mobile
 - **Google Search Console Indexing & Query Audit** (`google-search-console-seo`, `seo-ai-search`) [VERIFIED 73/100 B]: Analyzes Google Search Console queries, striking-distance keywords, CTR gaps, cannibalization, and indexing drops to prioritize SEO wins.
   - Best for: Auditing Google Search Console data for striking-distance keywords, low-CTR pages, and indexing errors.
   - Install: `npx skills add Illyism/seo-skills --skill google-search-console`
@@ -1618,21 +1738,46 @@ Build Excel models, query SQL/warehouses, visualize BI insights, analyze earning
   - Install: `npx skills add apify/agent-skills --skill apify-ultimate-scraper`
   - Source: https://github.com/apify/agent-skills/blob/64aa987a6c6d1609a09aa6ed717c5ba8687e1392/skills/apify-ultimate-scraper/SKILL.md (sha: `64aa987a6c6d`)
   - Details: https://builderkit.ai/skills/apify-web-data-scraper
+- **MiniMax Excel Spreadsheet Builder** (`minimax-xlsx-spreadsheets`, `spreadsheets-excel`) [GOLD 95/100 S]: Generate clean, formula-accurate Excel workbooks with formatting, charts, and data validation.
+  - Best for: Analysts and operators building publication-grade Excel models and workbooks.
+  - Install: `npx skills add minimax-ai/skills --skill minimax-xlsx`
+  - Source: https://github.com/minimax-ai/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/minimax-xlsx/SKILL.md (sha: `02853d885acb`)
+  - Details: https://builderkit.ai/skills/minimax-xlsx-spreadsheets
 - **dbt Official Semantic Layer & Data Modeling** (`dbt-analytics-engineering`, `etl-data-cleaning`) [GOLD 92/100 A+]: Official dbt Labs workflow for building governed dbt models, metric definitions, tests, and consistent semantic layers across warehouses.
   - Best for: Structuring dbt transformation models, data quality tests, and consistent BI semantic layers.
   - Install: `npx skills add dbt-labs/dbt-agent-skills --skill building-dbt-semantic-layer`
   - Source: https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/building-dbt-semantic-layer/SKILL.md (sha: `b8facde20b7a`)
   - Details: https://builderkit.ai/skills/dbt-analytics-engineering
+- **Polars High-Speed DataFrames** (`polars-dataframe-analytics`, `etl-data-cleaning`) [GOLD 92/100 A+]: Replace slow Pandas pipelines with lazy, multi-threaded Polars expressions and streaming scans.
+  - Best for: Data scientists and engineers accelerating Python ETL and analytics with Polars.
+  - Install: `npx skills add K-Dense-AI/scientific-agent-skills --skill polars`
+  - Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/polars/SKILL.md (sha: `06ce43d05936`)
+  - Details: https://builderkit.ai/skills/polars-dataframe-analytics
 - **Apache Airflow DAG Patterns** (`airflow-dag-patterns`, `etl-data-cleaning`) [GOLD 91/100 A+]: Author idempotent Apache Airflow DAGs with TaskFlow API, dynamic mapping, and SLA alerts.
   - Best for: Data engineers maintaining production batch orchestration workloads on Apache Airflow.
   - Install: `npx skills add wshobson/agents --skill airflow-dag-patterns`
   - Source: https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md (sha: `e66c24f24d47`)
   - Details: https://builderkit.ai/skills/airflow-dag-patterns
+- **ClickHouse Architecture Advisor** (`clickhouse-architecture-advisor`, `etl-data-cleaning`) [GOLD 91/100 A+]: Architect scalable ClickHouse ingestion, partitioning, TTL retention, and cluster topologies.
+  - Best for: Data platform architects designing production ClickHouse deployments.
+  - Install: `npx skills add clickhouse/agent-skills --skill clickhouse-architecture-advisor`
+  - Source: https://github.com/clickhouse/agent-skills/blob/0d6915c5bfff79282e40e424394e9691cafd488d/skills/clickhouse-architecture-advisor/SKILL.md (sha: `0d6915c5bfff`)
+  - Details: https://builderkit.ai/skills/clickhouse-architecture-advisor
 - **Exploratory Data Analysis (EDA) & Profiling** (`exploratory-data-analysis`, `etl-data-cleaning`) [GOLD 91/100 A+]: Systematic dataset profiling workflow checking missingness, outliers, distributions, schema anomalies, and correlations before modeling.
   - Best for: Inspecting, cleaning, and profiling a fresh CSV, Parquet, or SQL dataset.
   - Install: `npx skills add K-Dense-AI/scientific-agent-skills --skill exploratory-data-analysis`
   - Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/exploratory-data-analysis/SKILL.md (sha: `4c84072e38c3`)
   - Details: https://builderkit.ai/skills/exploratory-data-analysis
+- **Astronomer Airflow DAG Authoring** (`astronomer-airflow-dags`, `etl-data-cleaning`) [GOLD 90/100 A+]: Author clean, asset-aware Apache Airflow 3 DAGs using official Astronomer best practices.
+  - Best for: Data engineers building production Apache Airflow pipelines with Astronomer conventions.
+  - Install: `npx skills add astronomer/agents --skill authoring-dags`
+  - Source: https://github.com/astronomer/agents/blob/ca2d2e72aa216864207a3ad8c502010ff40b1dab/skills/authoring-dags/SKILL.md (sha: `ca2d2e72aa21`)
+  - Details: https://builderkit.ai/skills/astronomer-airflow-dags
+- **Dask Parallel & Out-of-Core Data** (`dask-distributed-python`, `etl-data-cleaning`) [GOLD 90/100 A+]: Scale NumPy, Pandas, and scikit-learn workloads across multi-core clusters with Dask.
+  - Best for: Data scientists scaling large array and tabular datasets beyond single-machine RAM.
+  - Install: `npx skills add K-Dense-AI/scientific-agent-skills --skill dask`
+  - Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/dask/SKILL.md (sha: `06ce43d05936`)
+  - Details: https://builderkit.ai/skills/dask-distributed-python
 - **AlphaGBM Structured Investment Review** (`alphagbm-investment-review`, `market-earnings-research`) [GOLD 89/100 A+]: Disciplined equity investment memo workflow with explicit data boundaries, bull/bear theses, risk catalysts, and thesis invalidation checks.
   - Best for: Writing balanced bull/bear stock research memos and reviewing thesis risks with clear data-source boundaries.
   - Install: `npx skills add AlphaGBM/skills --skill alphagbm-investment-review`
@@ -1703,6 +1848,11 @@ Build Excel models, query SQL/warehouses, visualize BI insights, analyze earning
   - Install: `npx skills add anthropics/knowledge-work-plugins --skill reconciliation`
   - Source: https://github.com/anthropics/knowledge-work-plugins/blob/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/finance/skills/reconciliation/SKILL.md (sha: `93a4bd1e3f6d`)
   - Details: https://builderkit.ai/skills/anthropic-account-reconciliation
+- **dbt Core & Model Testing Official** (`dbt-analytics-commands`, `etl-data-cleaning`) [VERIFIED 75/100 B]: Run, test, and select incremental dbt models cleanly using official dbt Labs CLI workflows.
+  - Best for: Analytics engineers developing and testing warehouse transformations in dbt.
+  - Install: `npx skills add dbt-labs/dbt-agent-skills --skill running-dbt-commands`
+  - Source: https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/running-dbt-commands/SKILL.md (sha: `b8facde20b7a`)
+  - Details: https://builderkit.ai/skills/dbt-analytics-commands
 - **Shopify Unit Economics & Margin Modeler** (`shopify-profit-margin-calc`, `financial-modeling`) [VERIFIED 73/100 B]: Models true Shopify store profitability across COGS, payment fees, shipping, returns, CAC, and discount tiers.
   - Best for: Calculating real Shopify contribution margins, break-even ROAS, and SKU-level profitability before scaling ads.
   - Install: `npx skills add nexscope-ai/eCommerce-Skills --skill profit-margin-calculator-shopify`
@@ -1718,6 +1868,11 @@ Build Excel models, query SQL/warehouses, visualize BI insights, analyze earning
   - Install: `npx skills add anthropics/knowledge-work-plugins --skill financial-statements`
   - Source: https://github.com/anthropics/knowledge-work-plugins/blob/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/finance/skills/financial-statements/SKILL.md (sha: `93a4bd1e3f6d`)
   - Details: https://builderkit.ai/skills/anthropic-financial-statements
+- **DuckDB Local SQL & Parquet Analytics** (`duckdb-sql-analytics`, `sql-data-analysis`) [VERIFIED 71/100 B]: Query local Parquet, CSV, JSON, and S3 datasets at lightning speed with official DuckDB patterns.
+  - Best for: Data analysts and engineers crunching gigabytes of Parquet/CSV locally with DuckDB.
+  - Install: `npx skills add duckdb/duckdb-skills --skill query`
+  - Source: https://github.com/duckdb/duckdb-skills/blob/44dfbbb414e54187964a2212eae28495f6ae21d9/skills/query/SKILL.md (sha: `44dfbbb414e5`)
+  - Details: https://builderkit.ai/skills/duckdb-sql-analytics
 - **Executive BI Dashboard Builder** (`bi-dashboard-builder`, `bi-dashboards-charts`) [VERIFIED 69/100 B]: Designs high-clarity business intelligence dashboards focused on actionable KPI hierarchies, drill-downs, and decision-ready visual layouts.
   - Best for: Designing or building a business KPI dashboard for executives or product teams.
   - Install: `npx skills add anthropics/knowledge-work-plugins --skill build-dashboard`
@@ -1740,6 +1895,11 @@ Master DOCX/PDF/slides, Obsidian & Notion second brains, meeting notes, and dail
 ## 15. Office Suite & Document Craft (`office-documents`)
 Generate polished Word docs, extract & build PDFs, co-author technical docs, changelogs, and memos.
 
+- **MiniMax Word DOCX Studio** (`minimax-docx-documents`, `word-docx`) [GOLD 97/100 S]: Create cleanly styled Word DOCX reports, proposals, and formatted documents programmatically.
+  - Best for: Knowledge workers and consultants generating client-ready Microsoft Word documents.
+  - Install: `npx skills add minimax-ai/skills --skill minimax-docx`
+  - Source: https://github.com/minimax-ai/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/minimax-docx/SKILL.md (sha: `02853d885acb`)
+  - Details: https://builderkit.ai/skills/minimax-docx-documents
 - **Word Document (DOCX) Creation & Redlining** (`office-docx`, `word-docx`) [GOLD 97/100 S]: Creates, formats, and edits professional Microsoft Word (.docx) documents including styles, tables, headers, comments, and tracked changes.
   - Best for: Creating, editing, or adding tracked changes to Microsoft Word `.docx` files.
   - Install: `npx skills add anthropics/skills --skill docx`
@@ -1755,6 +1915,11 @@ Generate polished Word docs, extract & build PDFs, co-author technical docs, cha
   - Install: `npx skills add anthropics/skills --skill pdf`
   - Source: https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/SKILL.md (sha: `c82f95bc9d46`)
   - Details: https://builderkit.ai/skills/office-pdf
+- **MiniMax PDF Layout & Generation** (`minimax-pdf-generation`, `pdf-processing`) [GOLD 91/100 A+]: Design and render crisp, print-ready multi-page PDF reports, briefs, and visual layouts.
+  - Best for: Operators and teams generating polished PDF whitepapers, invoices, and executive briefs.
+  - Install: `npx skills add minimax-ai/skills --skill minimax-pdf`
+  - Source: https://github.com/minimax-ai/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/minimax-pdf/SKILL.md (sha: `02853d885acb`)
+  - Details: https://builderkit.ai/skills/minimax-pdf-generation
 - **Automated Changelog & Release Notes** (`changelog-automation-pro`, `changelogs-comms`) [GOLD 88/100 A+]: Generate structured Keep-a-Changelog release notes and customer-facing updates from git history.
   - Best for: Engineering and product teams shipping crisp, accurate changelogs and release communications.
   - Install: `npx skills add wshobson/agents --skill changelog-automation`
@@ -1985,6 +2150,11 @@ Stress-test pitches, model pricing, review contracts, stay compliant, hire talen
 ## 18. Education, Courses & Talks (`education-learning`)
 Design curricula, interactive visual explainers, conference talks, spaced-repetition study guides, and workshops.
 
+- **Scientific & Technical Conference Slides** (`scientific-conference-slides`, `conference-talks`) [GOLD 95/100 S]: Design clear, visual conference talk decks and seminar slides backed by technical evidence.
+  - Best for: Engineers, researchers, and speakers preparing technical conference talks and keynotes.
+  - Install: `npx skills add K-Dense-AI/scientific-agent-skills --skill scientific-slides`
+  - Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-slides/SKILL.md (sha: `06ce43d05936`)
+  - Details: https://builderkit.ai/skills/scientific-conference-slides
 - **Slidev Developer Conference Talks & Live Decks** (`slidev-conference-talks`, `conference-talks`) [GOLD 91/100 A+]: Official Slidev skill for authoring Markdown-driven technical conference talks with live code highlights, Mermaid diagrams, presenter notes, and PDF/SPA export.
   - Best for: Authoring developer conference talks, technical keynotes, and workshop decks with syntax-highlighted live code diffs and presenter notes.
   - Install: `npx skills add slidevjs/slidev --skill slidev`
@@ -2000,6 +2170,11 @@ Design curricula, interactive visual explainers, conference talks, spaced-repeti
   - Install: `npx skills add mattpocock/skills --skill teach`
   - Source: https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/productivity/teach/SKILL.md (sha: `3e16bfae7f88`)
   - Details: https://builderkit.ai/skills/interactive-technical-teaching
+- **Teardown 3D Interactive Machine Explainers** (`teardown-3d-explainers`, `interactive-explainers`) [GOLD 85/100 A]: Turn any mechanical system or hardware concept into an interactive explodable 3D web simulator.
+  - Best for: Educators, technical writers, and creators building interactive 3D hardware or system explainers.
+  - Install: `npx skills add elvarofficial/teardown --skill teardown-3d-explainers`
+  - Source: https://github.com/elvarofficial/teardown/blob/a91262ac1109051e014662d42ecb0b7bc1f113b1/SKILL.md (sha: `a91262ac1109`)
+  - Details: https://builderkit.ai/skills/teardown-3d-explainers
 - **Nuwa Mental-Model Distiller** (`nuwa-mental-models`, `coaching-mentorship`) [GOLD 84/100 A]: Distills any domain expert’s mental models, decision heuristics, and reasoning style into a reusable advisory skill.
   - Best for: Capturing strategic frameworks and decision heuristics from thinkers, mentors, or team leaders into reusable skills.
   - Install: `npx skills add alchaincyf/nuwa-skill`

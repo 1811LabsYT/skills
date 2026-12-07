@@ -1,0 +1,109 @@
+slug: aws-observability-cloudwatch
+name: AWS Observability & OpenTelemetry
+pillar: infra-observability
+subcategory: observability-otel
+lifecycle_stage: scale
+summary: Instrument structured logs, X-Ray traces, and CloudWatch alarms across AWS services.
+why_gold: Official AWS observability playbook uniting ADOT/OpenTelemetry collectors, EMF metrics,
+  and actionable latency SLO dashboards.
+best_for: SREs and backend teams adding end-to-end tracing and alerting on AWS.
+tags:
+  - aws
+  - observability
+  - cloudwatch
+  - opentelemetry
+  - xray
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: aws/agent-toolkit-for-aws
+  ref: main
+  path: skills/core-skills/aws-observability
+  skill_file: skills/core-skills/aws-observability/SKILL.md
+  pinned_sha: 5fd8e956af52734bd59d0dc28937f0f08c274c2a
+  license: Apache-2.0
+  author: AWS
+  author_type: official
+install:
+  npx_skills: npx skills add aws/agent-toolkit-for-aws --skill aws-observability
+  manual_url: https://github.com/aws/agent-toolkit-for-aws/tree/5fd8e956af52734bd59d0dc28937f0f08c274c2a/skills/core-skills/aws-observability
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:55:14.611Z
+  scanner_version: 2.0.0
+  content_sha256: a7d5737e43b04cbe875a215c01dd7cd76e14616af7267b92b8b90aa3e81dce71
+  files_scanned: 26
+  skill_md_lines: 375
+  skill_md_bytes: 51222
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 1
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/cloudwatch/alarm-template.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-001
+        severity: medium
+        rule: context-budget-oversized
+        file: SKILL.md
+        message: SKILL.md is 375 lines (50 KB), above the 500–650 line progressive-disclosure target.
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 7
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'aws-observability' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (11 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (198 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (375 lines) (+6)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,784 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3784
+    license: Apache-2.0
+    last_pushed_at: 2026-12-07T14:03:25Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

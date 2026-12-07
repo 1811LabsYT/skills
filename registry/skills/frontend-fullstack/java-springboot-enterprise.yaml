@@ -1,0 +1,99 @@
+slug: java-springboot-enterprise
+name: Java Spring Boot Production APIs
+pillar: frontend-fullstack
+subcategory: backend-apis
+lifecycle_stage: create
+summary: Build clean, testable Spring Boot 3 services with modern Java records, validation, and security.
+why_gold: Official GitHub Copilot collection skill covering idiomatic Spring Boot layering,
+  constructor injection, JPA hygiene, and integration testing.
+best_for: Enterprise Java engineers shipping production microservices on Spring Boot.
+tags:
+  - java
+  - spring-boot
+  - backend-apis
+  - enterprise
+  - microservices
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: github/awesome-copilot
+  ref: main
+  path: skills/java-springboot
+  skill_file: skills/java-springboot/SKILL.md
+  pinned_sha: 8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e
+  license: MIT
+  author: GitHub
+  author_type: verified-community
+install:
+  npx_skills: npx skills add github/awesome-copilot --skill java-springboot
+  manual_url: https://github.com/github/awesome-copilot/tree/8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e/skills/java-springboot
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:55:09.896Z
+  scanner_version: 2.0.0
+  content_sha256: 8d6cd769e6ef73377e4a0d75d273f31e8f8da2bc9f204576538d8ff7a2b912bb
+  files_scanned: 6
+  skill_md_lines: 44
+  skill_md_bytes: 4433
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 98
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 33
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'java-springboot' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (5 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (27 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (44 lines) (+8)"
+      - "Context: Deep modular disclosure (5 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (41,904 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 41904
+    license: MIT
+    last_pushed_at: 2026-12-07T06:01:54Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

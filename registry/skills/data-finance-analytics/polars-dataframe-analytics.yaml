@@ -1,0 +1,98 @@
+slug: polars-dataframe-analytics
+name: Polars High-Speed DataFrames
+pillar: data-finance-analytics
+subcategory: etl-data-cleaning
+lifecycle_stage: scale
+summary: Replace slow Pandas pipelines with lazy, multi-threaded Polars expressions and streaming scans.
+why_gold: High-rigor Polars engineering skill covering LazyFrames, expression chaining, window
+  functions, and out-of-core Parquet streaming.
+best_for: Data scientists and engineers accelerating Python ETL and analytics with Polars.
+tags:
+  - polars
+  - python
+  - dataframes
+  - etl
+  - analytics
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: K-Dense-AI/scientific-agent-skills
+  ref: main
+  path: skills/polars
+  skill_file: skills/polars/SKILL.md
+  pinned_sha: 06ce43d059369d7e1d7c3dad9f9df57c120f9368
+  license: MIT
+  author: K-Dense-AI
+  author_type: verified-community
+install:
+  npx_skills: npx skills add K-Dense-AI/scientific-agent-skills --skill polars
+  manual_url: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/polars
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T14:54:57.441Z
+  scanner_version: 2.0.0
+  content_sha256: 3181434b8ae2f32b32db4af825a7a752e40b64a8889edff9f0c08f7d3e23082c
+  files_scanned: 8
+  skill_md_lines: 438
+  skill_md_bytes: 13139
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'polars' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (61 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (233 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (438 lines) (+6)"
+      - "Context: Deep modular disclosure (7 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (59,840 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 59840
+    license: MIT
+    last_pushed_at: 2026-12-07T09:22:48Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.
