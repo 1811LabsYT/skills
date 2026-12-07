@@ -1,0 +1,95 @@
+slug: hf-datasets-engineering
+name: Hugging Face Official ML Datasets Pipeline
+pillar: data-finance-analytics
+subcategory: etl-data-cleaning
+lifecycle_stage: create
+summary: Official Hugging Face skill for curating, streaming, filtering, deduplicating, and
+  publishing Parquet ML training datasets on the Hub.
+why_gold: 11.5k+ stars, keeps dataset preparation memory-safe with Arrow streaming and clean
+  train/eval split hygiene.
+best_for: Preparing, cleaning, streaming, and versioning ML fine-tuning datasets with Hugging Face Datasets.
+tags:
+  - huggingface
+  - datasets
+  - ml-data
+  - parquet
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: huggingface/skills
+  ref: main
+  path: skills/huggingface-datasets
+  skill_file: skills/huggingface-datasets/SKILL.md
+  pinned_sha: b76dfd959d2b2efdd4ccd385df702a962b659cf2
+  license: Apache-2.0
+  author: Hugging Face
+  author_type: official
+install:
+  npx_skills: npx skills add huggingface/skills --skill huggingface-datasets
+  manual_url: https://github.com/huggingface/skills/tree/b76dfd959d2b2efdd4ccd385df702a962b659cf2/skills/huggingface-datasets
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:52.508Z
+  scanner_version: 2.0.0
+  content_sha256: 8f73919dc344cfed1a8f394014264234605b1ec385f9953c0af1db94c074036e
+  files_scanned: 1
+  skill_md_lines: 108
+  skill_md_bytes: 4671
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 76
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 21
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'huggingface-datasets' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (6 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (6 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Context: Optimal SKILL.md token budget (108 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (11,478 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 11478
+    license: Apache-2.0
+    last_pushed_at: 2026-12-04T13:41:25Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

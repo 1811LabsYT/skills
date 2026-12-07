@@ -1,0 +1,99 @@
+slug: posthog-product-alerting
+name: Product Alerting & Anomaly Detection
+pillar: infra-observability
+subcategory: error-monitoring
+lifecycle_stage: scale
+summary: Real-world PostHog engineering skill for wiring actionable product alerts, funnel drop-off
+  alarms, and metric anomaly notifications.
+why_gold: Catches silent business-breaking failures, like signups or Stripe checkouts suddenly
+  dropping to zero, before angry users tweet about it.
+best_for: Setting up product-level alerts on conversion drops, usage anomalies, and PostHog telemetry.
+tags:
+  - posthog
+  - alerting
+  - product-observability
+  - monitoring
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: posthog/posthog
+  ref: master
+  path: .agents/skills/adding-product-alerting
+  skill_file: .agents/skills/adding-product-alerting/SKILL.md
+  pinned_sha: 055ca69b98acc101fda2dab55bf477989fd5f94c
+  license: MIT
+  author: PostHog
+  author_type: official
+install:
+  npx_skills: npx skills add posthog/posthog --skill adding-product-alerting
+  manual_url: https://github.com/posthog/posthog/tree/055ca69b98acc101fda2dab55bf477989fd5f94c/.agents/skills/adding-product-alerting
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:06.498Z
+  scanner_version: 2.0.0
+  content_sha256: bcf4518cfadae971499cc88976aa4dae52aee696b96be05546a2a16f65a351e8
+  files_scanned: 5
+  skill_md_lines: 115
+  skill_md_bytes: 11029
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 97
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 32
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'adding-product-alerting' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (115 lines) (+8)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (41,403 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 41403
+    license: null
+    last_pushed_at: 2026-12-06T20:08:31Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

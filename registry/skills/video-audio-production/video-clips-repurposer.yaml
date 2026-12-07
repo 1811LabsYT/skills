@@ -1,0 +1,97 @@
+slug: video-clips-repurposer
+name: Long-Form to Viral Clips Pipeline
+pillar: video-audio-production
+subcategory: short-form-video
+lifecycle_stage: launch
+summary: Indie creator workflow for mining long-form demos, podcasts, and livestreams for high-hook
+  moments and cutting them into crisp vertical clips.
+why_gold: Multiplies founder content output 10x by extracting punchy 30 to 60s clips from a single
+  weekly demo or interview recording.
+best_for: Slicing existing long-form founder recordings, podcasts, or demos into short vertical social clips.
+tags:
+  - clips
+  - short-form
+  - repurposing
+  - video
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Melvynx/video-agent-skills
+  ref: main
+  path: skills/clips
+  skill_file: skills/clips/SKILL.md
+  pinned_sha: e431aef86b707e88045fa6f3c83fd028992e60be
+  license: MIT
+  author: Melvyn Malherbe (Melvynx)
+  author_type: independent
+install:
+  npx_skills: npx skills add Melvynx/video-agent-skills --skill clips
+  manual_url: https://github.com/Melvynx/video-agent-skills/tree/e431aef86b707e88045fa6f3c83fd028992e60be/skills/clips
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:13:34.006Z
+  scanner_version: 2.0.0
+  content_sha256: 63b08a1aecae832f179a258787f301a32db7d5b2d6c1bf4de994d136394c55e1
+  files_scanned: 1
+  skill_md_lines: 150
+  skill_md_bytes: 8995
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 74
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 20
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'clips' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (13 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (150 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Proven community adoption (266 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 266
+    license: MIT
+    last_pushed_at: 2026-12-03T08:38:51Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

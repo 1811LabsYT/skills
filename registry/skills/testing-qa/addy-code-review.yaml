@@ -1,0 +1,99 @@
+slug: addy-code-review
+name: Addy Osmani Code Review & Quality
+pillar: testing-qa
+subcategory: code-review
+lifecycle_stage: harden
+summary: Production-grade engineering review checklist covering maintainability, edge cases,
+  performance regressions, and clarity.
+why_gold: 122k+ GitHub stars, distills Addy Osmani’s real-world web engineering standards into
+  actionable, non-nitpicky PR review gates.
+best_for: Running structured, senior-level code quality and maintainability audits on agent-written
+  pull requests.
+tags:
+  - code-review
+  - engineering-quality
+  - best-practices
+  - qa
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: addyosmani/agent-skills
+  ref: main
+  path: skills/code-review-and-quality
+  skill_file: skills/code-review-and-quality/SKILL.md
+  pinned_sha: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  license: MIT
+  author: Addy Osmani
+  author_type: independent
+install:
+  npx_skills: npx skills add addyosmani/agent-skills --skill code-review-and-quality
+  manual_url: https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:46.610Z
+  scanner_version: 2.0.0
+  content_sha256: ca79c1c033b96dfd0b38598b8a2d09280545d586492d2f10e176d0e33b939c75
+  files_scanned: 4
+  skill_md_lines: 404
+  skill_md_bytes: 21762
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'code-review-and-quality' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (38 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (17 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (404 lines) (+6)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (123,033 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 123033
+    license: MIT
+    last_pushed_at: 2026-12-03T05:46:19Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

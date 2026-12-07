@@ -1,0 +1,134 @@
+slug: remotion-shorts-skill
+name: Remotion Vertical Shorts Generator
+pillar: video-audio-production
+subcategory: short-form-video
+lifecycle_stage: launch
+summary: Independent community skill turning articles, changelogs, or product ideas into 1080x1920
+  vertical kinetic-text videos with social safe zones.
+why_gold: Lets a solo founder turn every feature launch or blog post into a polished vertical
+  Reel/TikTok/Short in minutes from a single JSON script.
+best_for: Turning text, changelogs, or product metrics into 9:16 vertical kinetic-text Shorts/Reels/TikToks.
+tags:
+  - shorts
+  - tiktok
+  - reels
+  - remotion
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: social-media-skills/remotion-shorts-skill
+  ref: main
+  path: skills/remotion-shorts-skill
+  skill_file: skills/remotion-shorts-skill/SKILL.md
+  pinned_sha: 6a09634c4f81cd011568543fac5960083714bfee
+  license: MIT
+  author: Social Media Skills
+  author_type: independent
+install:
+  npx_skills: npx skills add social-media-skills/remotion-shorts-skill --skill remotion-shorts-skill
+  manual_url: https://github.com/social-media-skills/remotion-shorts-skill/tree/6a09634c4f81cd011568543fac5960083714bfee/skills/remotion-shorts-skill
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:28.114Z
+  scanner_version: 2.0.0
+  content_sha256: 35afc8c29eddb81721460ed250a14ecf100832f60d7486fc0b8f442fbf6d18a7
+  files_scanned: 26
+  skill_md_lines: 192
+  skill_md_bytes: 10614
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/setup.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: template/remotion.config.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: template/render.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: template/src/index.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: template/src/layout.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: template/src/theme.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 85
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 13
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'remotion-shorts-skill' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (11 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (14 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (192 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 30 days (25d ago) (+7)"
+      - "Adoption: Early adoption (30 stars) (+2)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 30
+    license: MIT
+    last_pushed_at: 2026-11-11T09:13:51Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

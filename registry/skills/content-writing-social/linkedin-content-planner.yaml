@@ -1,0 +1,172 @@
+slug: linkedin-content-planner
+name: LinkedIn Voice, Posts & Cadence Studio
+pillar: content-writing-social
+subcategory: short-form-social
+lifecycle_stage: launch
+summary: Full LinkedIn content engineering system for writing natural human posts, crafting
+  high-visibility comments, and running a consistent cadence.
+why_gold: 6.4k+ stars from a 16-year veteran engineer, replaces cringe corporate LinkedIn templates
+  with grounded, conversational founder posts.
+best_for: Writing natural LinkedIn posts, strategic comments, and weekly publishing calendars
+  directly from your workspace.
+tags:
+  - linkedin
+  - personal-brand
+  - social-media
+  - writing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: sergebulaev/linkedin-skills
+  ref: main
+  path: .codex-marketplace/linkedin-skills
+  skill_file: .codex-marketplace/linkedin-skills/SKILL.md
+  pinned_sha: 5fee38cb1736ff6e28d6cb2360fd04239622517f
+  license: MIT
+  author: Serge Bulaev
+  author_type: independent
+install:
+  npx_skills: npx skills add sergebulaev/linkedin-skills --skill linkedin-skills
+  manual_url: https://github.com/sergebulaev/linkedin-skills/tree/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:27.757Z
+  scanner_version: 2.0.0
+  content_sha256: c9d6a569c64da146e53770fc59865329eec364c30db673d552693674073cd7fa
+  files_scanned: 26
+  skill_md_lines: 61
+  skill_md_bytes: 5200
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/__init__.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/_env.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/apify_client.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/approval.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/backend_selector.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/grounding.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/judge.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/memory.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/pixfaro_client.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/publora_client.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/url_parser.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: lib/voice_stats.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 98
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'linkedin-marketing' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (5 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (48 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (61 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (6,451 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 6451
+    license: MIT
+    last_pushed_at: 2026-12-04T17:18:17Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

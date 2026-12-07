@@ -1,0 +1,100 @@
+slug: audit-context-building
+name: Trail of Bits Audit Context Building
+pillar: security-hardening
+subcategory: appsec-audits
+lifecycle_stage: harden
+summary: Trail of Bits deep architectural security methodology for mapping trust boundaries,
+  invariants, and attack surfaces before auditing code.
+why_gold: Elevates security reviews from superficial regex checks to deep invariant and
+  trust-boundary analysis crafted by a premier security research firm.
+best_for: Ideal for a deep architectural security audit of critical code paths (billing,
+  multi-tenancy, auth, data isolation).
+tags:
+  - security
+  - appsec
+  - invariants
+  - trail-of-bits
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: trailofbits/skills
+  ref: main
+  path: plugins/audit-context-building/skills/audit-context-building
+  skill_file: plugins/audit-context-building/skills/audit-context-building/SKILL.md
+  pinned_sha: 149d7b21f4067765b82e67029730b42d228ef4b4
+  license: CC-BY-SA-4.0
+  author: Trail of Bits
+  author_type: official
+install:
+  npx_skills: npx skills add trailofbits/skills --skill audit-context-building
+  manual_url: https://github.com/trailofbits/skills/tree/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/audit-context-building/skills/audit-context-building
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:32.147Z
+  scanner_version: 2.0.0
+  content_sha256: 4e01e699a245de61761c75d5b90758763f8cfef198a77a7372beb6344d469af6
+  files_scanned: 5
+  skill_md_lines: 73
+  skill_md_bytes: 3991
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 27
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'audit-context-building' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (6 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (73 lines) (+8)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (8,674 stars) (+6)"
+      - "Provenance: Open-source license (CC-BY-SA-4.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 8674
+    license: CC-BY-SA-4.0
+    last_pushed_at: 2026-12-02T16:36:49Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

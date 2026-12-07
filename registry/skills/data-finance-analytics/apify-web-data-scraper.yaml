@@ -1,0 +1,99 @@
+slug: apify-web-data-scraper
+name: Apify Official Web Scraping & Data Extraction
+pillar: data-finance-analytics
+subcategory: etl-data-cleaning
+lifecycle_stage: scale
+summary: Official Apify skill (2.5k+ stars) for scraping structured data from e-commerce,
+  directories, social platforms, and JS-rendered websites.
+why_gold: Official Apify playbook covering reliable headless extraction, pagination, and structured
+  JSON/CSV dataset exports.
+best_for: Extracting structured web datasets, marketplace listings, and lead data cleanly at scale
+  with Apify.
+tags:
+  - apify
+  - scraping
+  - data-extraction
+  - etl
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: apify/agent-skills
+  ref: main
+  path: skills/apify-ultimate-scraper
+  skill_file: skills/apify-ultimate-scraper/SKILL.md
+  pinned_sha: 64aa987a6c6d1609a09aa6ed717c5ba8687e1392
+  license: Apache-2.0
+  author: Apify
+  author_type: official
+install:
+  npx_skills: npx skills add apify/agent-skills --skill apify-ultimate-scraper
+  manual_url: https://github.com/apify/agent-skills/tree/64aa987a6c6d1609a09aa6ed717c5ba8687e1392/skills/apify-ultimate-scraper
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:42.781Z
+  scanner_version: 2.0.0
+  content_sha256: 851f79350dcaf56814ca0c4221c91b04ba41471aed6cc7709c30d76e0a51197d
+  files_scanned: 17
+  skill_md_lines: 112
+  skill_md_bytes: 5594
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 95
+    grade: S
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'apify-ultimate-scraper' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich structured examples & templates (68 sections) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (112 lines) (+8)"
+      - "Context: Deep modular disclosure (16 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (2,537 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2537
+    license: null
+    last_pushed_at: 2026-12-03T15:33:09Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

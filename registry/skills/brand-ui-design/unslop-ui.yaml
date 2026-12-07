@@ -1,0 +1,117 @@
+slug: unslop-ui
+name: Unslop UI Redesign
+pillar: brand-ui-design
+subcategory: ui-design
+lifecycle_stage: create
+summary: Audits vibecoded, generic AI-looking interfaces and refactors typography, spacing,
+  hierarchy, and visual rhythm into bespoke product design.
+why_gold: Surged past 26k stars in weeks by systematically eliminating telltale AI purple gradients,
+  cramped cards, and generic layout tropes.
+best_for: Transforming rough vibecoded prototypes into clean, intentional, designer-grade web interfaces.
+tags:
+  - ui-polish
+  - anti-slop
+  - typography
+  - frontend
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: heydamir/unslop
+  ref: main
+  path: skills/unslop
+  skill_file: skills/unslop/SKILL.md
+  pinned_sha: 8091f22aaf303843caf45528541f746b4767e3de
+  license: CC-BY-4.0
+  author: heydamir
+  author_type: independent
+install:
+  npx_skills: npx skills add heydamir/unslop --skill unslop
+  manual_url: https://github.com/heydamir/unslop/tree/8091f22aaf303843caf45528541f746b4767e3de/skills/unslop
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:11.282Z
+  scanner_version: 2.0.0
+  content_sha256: 7dec76769431a0d9f46119cf4d84e7b87a6efbaf516987d836bb8318410a438f
+  files_scanned: 12
+  skill_md_lines: 238
+  skill_md_bytes: 32353
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/snapshot.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/story-path.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/story.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 89
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'unslop' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (16 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (238 lines) (+8)"
+      - "Context: Deep modular disclosure (11 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (26,897 stars) (+7)"
+      - "Provenance: Open-source license (CC-BY-4.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 26897
+    license: CC-BY-4.0
+    last_pushed_at: 2026-12-04T23:47:59Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

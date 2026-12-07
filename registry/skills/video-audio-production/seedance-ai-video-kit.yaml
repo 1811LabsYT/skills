@@ -1,0 +1,97 @@
+slug: seedance-ai-video-kit
+name: Seedance AI Video Prompting
+pillar: video-audio-production
+subcategory: ai-video-media
+lifecycle_stage: launch
+summary: Craft cinematic camera moves, blocking, and temporal transitions for Seedance video generation.
+why_gold: Structured director guide for Seedance video models covering shot geometry, subject motion
+  choreography, and audio-ready scene pacing.
+best_for: Creators producing high-motion commercial clips and narrative scenes with Seedance.
+tags:
+  - seedance
+  - ai-video
+  - camera-moves
+  - filmmaking
+  - creative-studio
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: SlavaSexton/ComfyUI-Agent-Kit
+  ref: master
+  path: claude-code/skills/seedance
+  skill_file: claude-code/skills/seedance/SKILL.md
+  pinned_sha: 0d259059b55b0cc57ae45b232dbc03281621de35
+  license: Apache-2.0
+  author: SlavaSexton
+  author_type: verified-community
+install:
+  npx_skills: npx skills add SlavaSexton/ComfyUI-Agent-Kit --skill seedance
+  manual_url: https://github.com/SlavaSexton/ComfyUI-Agent-Kit/tree/0d259059b55b0cc57ae45b232dbc03281621de35/claude-code/skills/seedance
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:17:21.892Z
+  scanner_version: 2.0.0
+  content_sha256: 40ab4375d03c6b74fba14a3978546df5a3e711ba93a1e6706f3b49d31cefd951
+  files_scanned: 3
+  skill_md_lines: 138
+  skill_md_bytes: 8469
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 77
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 12
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'seedance' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (4 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (138 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (33d ago) (+5)"
+      - "Adoption: Growing adoption (127 stars) (+3)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 127
+    license: Apache-2.0
+    last_pushed_at: 2026-11-02T21:48:27Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

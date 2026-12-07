@@ -1,0 +1,97 @@
+slug: extract-design-system-live
+name: Extract Design System from Live Sites
+pillar: brand-ui-design
+subcategory: design-systems
+lifecycle_stage: create
+summary: Reverse-engineer typography scales, color palettes, spacing tokens, and component specs
+  into DESIGN.md.
+why_gold: High-adoption design-engineering skill (133k installs) for capturing structured visual
+  tokens and layout rules from reference products.
+best_for: Design engineers and founders documenting cohesive design systems from live references.
+tags:
+  - design-systems
+  - design-tokens
+  - typography
+  - ui-design
+  - css
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: arvindrk/extract-design-system
+  ref: main
+  path: skills/extract-design-system
+  skill_file: skills/extract-design-system/SKILL.md
+  pinned_sha: 1873741ba8dea755e35e6e15134f7918cd58e036
+  license: MIT
+  author: arvindrk
+  author_type: verified-community
+install:
+  npx_skills: npx skills add arvindrk/extract-design-system --skill extract-design-system
+  manual_url: https://github.com/arvindrk/extract-design-system/tree/1873741ba8dea755e35e6e15134f7918cd58e036/skills/extract-design-system
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T07:31:04.181Z
+  scanner_version: 2.0.0
+  content_sha256: 9fae0415fdfd33a8f67e9200e2e25671fa1a4a161740b4905993ac805f26defc
+  files_scanned: 3
+  skill_md_lines: 68
+  skill_md_bytes: 2056
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 29
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 9
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'extract-design-system' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (3 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (68 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 180 days (93d ago) (+1)"
+      - "Adoption: Proven community adoption (374 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 374
+    license: MIT
+    last_pushed_at: 2026-09-05T00:23:05Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

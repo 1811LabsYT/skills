@@ -1,0 +1,97 @@
+slug: anthropic-data-visualization
+name: Anthropic Data Visualization Craft
+pillar: data-finance-analytics
+subcategory: bi-dashboards-charts
+lifecycle_stage: scale
+summary: Design accurate, publication-ready charts and BI views using Anthropic knowledge-work standards.
+why_gold: Official Anthropic plugin skill for selecting honest chart geometries, clean visual
+  hierarchies, accessible color scales, and annotated takeaway callouts.
+best_for: Data analysts and operators producing clear BI charts and stakeholder reports.
+tags:
+  - data-visualization
+  - bi
+  - charts
+  - anthropic
+  - analytics
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: anthropics/knowledge-work-plugins
+  ref: main
+  path: data/skills/data-visualization
+  skill_file: data/skills/data-visualization/SKILL.md
+  pinned_sha: 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6
+  license: Apache-2.0
+  author: Anthropic
+  author_type: official
+install:
+  npx_skills: npx skills add anthropics/knowledge-work-plugins --skill data-visualization
+  manual_url: https://github.com/anthropics/knowledge-work-plugins/tree/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/data/skills/data-visualization
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:41.003Z
+  scanner_version: 2.0.0
+  content_sha256: 5cef1b9e58baae79be80d10b88b92934781b881bbd0ef88c159766ab531fe3ab
+  files_scanned: 1
+  skill_md_lines: 306
+  skill_md_bytes: 11051
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 79
+    grade: A
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 22
+      progressive_disclosure: 12
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'data-visualization' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (34 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (8 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Moderate SKILL.md budget (306 lines) (+6)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (37,676 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 37676
+    license: Apache-2.0
+    last_pushed_at: 2026-12-05T00:13:24Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

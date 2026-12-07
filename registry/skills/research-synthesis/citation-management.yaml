@@ -1,0 +1,146 @@
+slug: citation-management
+name: Citation Verification & BibTeX Management
+pillar: research-synthesis
+subcategory: fact-checking-citations
+lifecycle_stage: harden
+summary: Validates DOIs, checks metadata accuracy, formats BibTeX/APA/IEEE references, and audits
+  claims against primary sources.
+why_gold: "Eliminates the #1 risk of AI-assisted research and whitepapers, fabricated or mismatched
+  references."
+best_for: Verifying DOIs, auditing factual citations, or formatting reference lists cleanly.
+tags:
+  - citations
+  - fact-checking
+  - bibtex
+  - research
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: K-Dense-AI/scientific-agent-skills
+  ref: main
+  path: skills/citation-management
+  skill_file: skills/citation-management/SKILL.md
+  pinned_sha: 4c84072e38c381581b8217a314211d24cc20a4d3
+  license: MIT
+  author: K-Dense Community
+  author_type: verified-community
+install:
+  npx_skills: npx skills add K-Dense-AI/scientific-agent-skills --skill citation-management
+  manual_url: https://github.com/K-Dense-AI/scientific-agent-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3/skills/citation-management
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:08.713Z
+  scanner_version: 2.0.0
+  content_sha256: d90f73488ef93a3cd76a4857faf1dc66f200e7d3e11eb16d99fcb6c54f46bebd
+  files_scanned: 21
+  skill_md_lines: 360
+  skill_md_bytes: 16630
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/_common.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/doi_to_bibtex.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/extract_metadata.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/format_bibtex.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/search_google_scholar.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/search_openalex.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/search_pubmed.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/validate_citations.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'citation-management' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (28 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (294 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (360 lines) (+6)"
+      - "Context: Deep modular disclosure (20 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (6d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (59,741 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 59741
+    license: MIT
+    last_pushed_at: 2026-11-30T09:18:39Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

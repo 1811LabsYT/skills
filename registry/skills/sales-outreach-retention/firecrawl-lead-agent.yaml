@@ -1,0 +1,94 @@
+slug: firecrawl-lead-agent
+name: Firecrawl Autonomous Web & Lead Research
+pillar: sales-outreach-retention
+subcategory: lead-research
+lifecycle_stage: launch
+summary: Autonomous multi-page web extraction skill for researching target companies, pricing tiers,
+  directories, and prospect lists into structured JSON.
+why_gold: Empowers solo founders to build clean, enriched ICP prospect lists and pre-call briefs
+  straight from live company websites.
+best_for: Extracting structured prospect lists, company profiles, or directory data from live websites.
+tags:
+  - lead-research
+  - scraping
+  - prospecting
+  - firecrawl
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: firecrawl/cli
+  ref: main
+  path: skills/firecrawl-agent
+  skill_file: skills/firecrawl-agent/SKILL.md
+  pinned_sha: 606c265f7cff9960bc3c4e44b0758b7b53da559c
+  license: MIT
+  author: Firecrawl
+  author_type: official
+install:
+  npx_skills: npx skills add firecrawl/cli --skill firecrawl-agent
+  manual_url: https://github.com/firecrawl/cli/tree/606c265f7cff9960bc3c4e44b0758b7b53da559c/skills/firecrawl-agent
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:12:23.093Z
+  scanner_version: 2.0.0
+  content_sha256: 6dd9ceac8feee47239daa6e3e9c0aacb2a2454c5ed1155fe19e4b86921be0089
+  files_scanned: 1
+  skill_md_lines: 74
+  skill_md_bytes: 4836
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 66
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 13
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'firecrawl-agent' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (13 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (3 blocks) (+8)"
+      - "Context: Optimal SKILL.md token budget (74 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Established adoption (710 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 710
+    license: null
+    last_pushed_at: 2026-12-04T15:41:51Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

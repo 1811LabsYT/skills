@@ -1,0 +1,98 @@
+slug: testdino-playwright
+name: Playwright Test Suite & Flake Prevention
+pillar: testing-qa
+subcategory: browser-e2e-qa
+lifecycle_stage: harden
+summary: Community Playwright engineering guide covering resilient locators, test fixtures, network
+  mocking, trace debugging, and zero-flake CI suites.
+why_gold: Focuses on writing permanent, maintainable Playwright E2E suites that stay green in GitHub
+  Actions instead of flaking randomly.
+best_for: Authoring or stabilizing a permanent Playwright E2E test suite in CI.
+tags:
+  - playwright
+  - fixtures
+  - e2e-suite
+  - ci-testing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: testdino-hq/playwright-skill
+  ref: main
+  path: core
+  skill_file: core/SKILL.md
+  pinned_sha: 301af1e4f068147251832e9c8c85935c1a23d46a
+  license: MIT
+  author: TestDino
+  author_type: independent
+install:
+  npx_skills: npx skills add testdino-hq/playwright-skill --skill core
+  manual_url: https://github.com/testdino-hq/playwright-skill/tree/301af1e4f068147251832e9c8c85935c1a23d46a/core
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:55.923Z
+  scanner_version: 2.0.0
+  content_sha256: 663d7f583875da2fb17ae1027adfd269ed355970393b81a0a55ba31faca1bf99
+  files_scanned: 26
+  skill_md_lines: 105
+  skill_md_bytes: 6045
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'playwright-core' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (672 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (105 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (11d ago) (+9)"
+      - "Adoption: Proven community adoption (431 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 431
+    license: MIT
+    last_pushed_at: 2026-11-25T13:22:04Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,117 @@
+slug: blender-core-workflows
+name: Blender 5.3 Production Workflows
+pillar: visual-assets-diagrams
+subcategory: generative-imagery
+lifecycle_stage: create
+summary: Production-tested Blender 5.3 agent workflows covering scene setup, clean modeling, UV
+  unwrapping, PBR materials, and export QA.
+why_gold: 4.9k+ stars since mid-Oct 2026, turns coding agents into reliable 3D technical artists
+  with reproducible Blender Python pipelines.
+best_for: Automating 3D product renders, clean geometry, PBR shading, and game/web asset exports in Blender.
+tags:
+  - blender
+  - 3d
+  - pbr
+  - rendering
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: EL4CTEO/blender-skills
+  ref: main
+  path: skills/blender-core
+  skill_file: skills/blender-core/SKILL.md
+  pinned_sha: 9e2c3aa216bafc7561287b1dcd3a40a09e69f508
+  license: MIT
+  author: EL4CTEO
+  author_type: independent
+install:
+  npx_skills: npx skills add EL4CTEO/blender-skills --skill blender-core
+  manual_url: https://github.com/EL4CTEO/blender-skills/tree/9e2c3aa216bafc7561287b1dcd3a40a09e69f508/skills/blender-core
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:48.990Z
+  scanner_version: 2.0.0
+  content_sha256: 2a45c2f9aed25a1d222df944a856c3f38e2482cfb1480e382e50ee38ded5d215
+  files_scanned: 6
+  skill_md_lines: 89
+  skill_md_bytes: 8463
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/_bpyx.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/env_report.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/run_in_blender.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 90
+    grade: A+
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 33
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'blender-core' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (17 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (89 lines) (+8)"
+      - "Context: Deep modular disclosure (5 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (5,046 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 5046
+    license: MIT
+    last_pushed_at: 2026-12-04T22:36:07Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

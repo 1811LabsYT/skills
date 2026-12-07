@@ -1,0 +1,98 @@
+slug: react-email
+name: React Email Component Templates
+pillar: backend-data-ai
+subcategory: email-messaging
+lifecycle_stage: create
+summary: Builds clean, cross-client HTML email templates (welcome, receipts, digests, invites) in
+  React and Tailwind without 1999 table hacks.
+why_gold: Lets solo builders ship crisp, dark-mode-safe transactional and lifecycle emails using the
+  exact React + Tailwind workflow they already know.
+best_for: Designing and coding responsive HTML email templates in React.
+tags:
+  - react-email
+  - templates
+  - html-email
+  - onboarding
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: resend/react-email
+  ref: canary
+  path: skills/react-email
+  skill_file: skills/react-email/SKILL.md
+  pinned_sha: 1952515961956dcb5f9fa5ea7d644459f65e87b9
+  license: MIT
+  author: Resend
+  author_type: official
+install:
+  npx_skills: npx skills add resend/react-email --skill react-email
+  manual_url: https://github.com/resend/react-email/tree/1952515961956dcb5f9fa5ea7d644459f65e87b9/skills/react-email
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:32.160Z
+  scanner_version: 2.0.0
+  content_sha256: 02923b33e8fea456819c810027753a2d3de8de3c28fd4eb40d9377eba0cc9846
+  files_scanned: 9
+  skill_md_lines: 401
+  skill_md_bytes: 14424
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 94
+    grade: S
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'react-email' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (25 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (154 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (401 lines) (+6)"
+      - "Context: Deep modular disclosure (8 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (20,041 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 20041
+    license: MIT
+    last_pushed_at: 2026-12-06T00:12:06Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

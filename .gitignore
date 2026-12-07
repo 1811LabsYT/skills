@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+drift-report.md
+drift-report.json
+.env
+.env.*

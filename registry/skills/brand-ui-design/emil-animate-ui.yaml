@@ -1,0 +1,99 @@
+slug: emil-animate-ui
+name: Emil Kowalski UI Animation Craft
+pillar: brand-ui-design
+subcategory: motion-scroll
+lifecycle_stage: create
+summary: Motion engineering principles by Emil Kowalski for purposeful springs, tactile
+  micro-interactions, and interruptible UI transitions.
+why_gold: 63k+ GitHub stars, encodes the subtle timing, spring physics, and restraint behind
+  Linear/Vercel-grade interfaces.
+best_for: Crafting fluid drawers, popovers, button states, and micro-interactions that feel fast and
+  physically grounded.
+tags:
+  - micro-interactions
+  - springs
+  - ui-motion
+  - design-engineering
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: emilkowalski/skills
+  ref: main
+  path: skills/animate
+  skill_file: skills/animate/SKILL.md
+  pinned_sha: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  license: MIT
+  author: Emil Kowalski
+  author_type: independent
+install:
+  npx_skills: npx skills add emilkowalski/skills --skill animate
+  manual_url: https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animate
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:47.069Z
+  scanner_version: 2.0.0
+  content_sha256: de7b2edf01a5b4ded3659959482afc48b7e4f9a70223c654db9b192cc13bc310
+  files_scanned: 2
+  skill_md_lines: 210
+  skill_md_bytes: 12122
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 86
+    grade: A
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 24
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'animate' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (16 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (22 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (210 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (63,230 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 63230
+    license: MIT
+    last_pushed_at: 2026-12-02T15:34:18Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

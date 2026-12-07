@@ -1,0 +1,98 @@
+slug: avoid-ai-writing
+name: Anti-AI-Slop Human Prose Editor
+pillar: content-writing-social
+subcategory: human-editing
+lifecycle_stage: launch
+summary: Ruthless editorial filter that strips robotic LLM clichés ('delve', 'elevate',
+  'game-changer', bloated rhythm) so founder writing sounds genuinely human.
+why_gold: Instantly makes landing pages, Launch posts, and emails read like a sharp founder wrote
+  them rather than an obvious ChatGPT template.
+best_for: Best used as a final editorial pass on any landing page, blog post, or launch announcement
+  to remove AI-sounding phrasing.
+tags:
+  - editing
+  - human-writing
+  - copy-polish
+  - anti-slop
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: wshobson/agents
+  ref: main
+  path: plugins/avoid-ai-writing/skills/avoid-ai-writing
+  skill_file: plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md
+  pinned_sha: e66c24f24d475dff3d34cc3042038b4003ced44e
+  license: MIT
+  author: Seth Hobson (wshobson)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add wshobson/agents --skill avoid-ai-writing
+  manual_url: https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/avoid-ai-writing/skills/avoid-ai-writing
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:20.195Z
+  scanner_version: 2.0.0
+  content_sha256: d33b3b1d73459e50f24333850b6bdb9034a8892f954cfead852b84d4c2b61139
+  files_scanned: 4
+  skill_md_lines: 65
+  skill_md_bytes: 7666
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 85
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'avoid-ai-writing' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (65 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (43,279 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 43279
+    license: MIT
+    last_pushed_at: 2026-12-02T15:11:02Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,98 @@
+slug: banner-design
+name: Social Banners, OG Images & Launch Graphics
+pillar: visual-assets-diagrams
+subcategory: visual-social-assets
+lifecycle_stage: launch
+summary: Community visual-asset skill for generating crisp Open Graph images, X/LinkedIn headers,
+  Product Hunt gallery cards, and announcement banners.
+why_gold: Gives solo founders cohesive, legible launch graphics sized for every social platform
+  without spending hours nudging boxes in Canva.
+best_for: Creating OG images, Product Hunt gallery visuals, or social media announcement banners.
+tags:
+  - banners
+  - og-image
+  - social-graphics
+  - launch-assets
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: nextlevelbuilder/ui-ux-pro-max-skill
+  ref: main
+  path: .claude/skills/banner-design
+  skill_file: .claude/skills/banner-design/SKILL.md
+  pinned_sha: d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f
+  license: MIT
+  author: NextLevelBuilder
+  author_type: verified-community
+install:
+  npx_skills: npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill banner-design
+  manual_url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f/.claude/skills/banner-design
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:47.612Z
+  scanner_version: 2.0.0
+  content_sha256: 735877aefc3ebcc192ffa88115490d7effaf4ffca354124cfe8e1cf9b6f92947
+  files_scanned: 2
+  skill_md_lines: 146
+  skill_md_bytes: 7071
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 85
+    grade: A
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 29
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'banner-design' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (13 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (146 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (159,855 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 159855
+    license: MIT
+    last_pushed_at: 2026-12-06T13:04:29Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

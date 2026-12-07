@@ -1,0 +1,176 @@
+slug: exploratory-data-analysis
+name: Exploratory Data Analysis (EDA) & Profiling
+pillar: data-finance-analytics
+subcategory: etl-data-cleaning
+lifecycle_stage: create
+summary: Systematic dataset profiling workflow checking missingness, outliers, distributions, schema
+  anomalies, and correlations before modeling.
+why_gold: Catches dirty data, skew, and leakage early so analysts and data scientists don't draw
+  wrong conclusions from broken CSVs.
+best_for: Inspecting, cleaning, and profiling a fresh CSV, Parquet, or SQL dataset.
+tags:
+  - eda
+  - data-cleaning
+  - pandas
+  - statistics
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: K-Dense-AI/scientific-agent-skills
+  ref: main
+  path: skills/exploratory-data-analysis
+  skill_file: skills/exploratory-data-analysis/SKILL.md
+  pinned_sha: 4c84072e38c381581b8217a314211d24cc20a4d3
+  license: MIT
+  author: K-Dense Community
+  author_type: verified-community
+install:
+  npx_skills: npx skills add K-Dense-AI/scientific-agent-skills --skill exploratory-data-analysis
+  manual_url: https://github.com/K-Dense-AI/scientific-agent-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3/skills/exploratory-data-analysis
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:49.371Z
+  scanner_version: 2.0.0
+  content_sha256: 14928cb84b617859d4283bd42c680201aa0d7a04d7730356fa6237991bcf057a
+  files_scanned: 21
+  skill_md_lines: 312
+  skill_md_bytes: 14722
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/__init__.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/_capabilities.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/_common.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/_structured.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/_tabular.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/capability_manifest.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/distribution_sensitivity.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/eda_analyzer.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/image_inspector.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/missingness_leakage_audit.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/report_scaffold.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/sequence_inspector.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/tabular_profile.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'exploratory-data-analysis' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (15 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (17 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (312 lines) (+6)"
+      - "Context: Deep modular disclosure (20 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (6d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (59,741 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 59741
+    license: MIT
+    last_pushed_at: 2026-11-30T09:18:39Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

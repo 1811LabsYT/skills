@@ -1,0 +1,97 @@
+slug: anthropic-design-critique
+name: Anthropic Design Critique Framework
+pillar: brand-ui-design
+subcategory: ui-design
+lifecycle_stage: create
+summary: Conduct structured UI/UX design critiques across hierarchy, usability, edge states, and craft.
+why_gold: Official Anthropic design skill that reviews flows and screens against user goals, visual
+  clarity, accessibility, error handling, and copy consistency.
+best_for: Product designers and founders sharpening interface craft before engineering handoff.
+tags:
+  - design-critique
+  - ux
+  - ui-review
+  - product-design
+  - anthropic
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: anthropics/knowledge-work-plugins
+  ref: main
+  path: design/skills/design-critique
+  skill_file: design/skills/design-critique/SKILL.md
+  pinned_sha: 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6
+  license: Apache-2.0
+  author: Anthropic
+  author_type: official
+install:
+  npx_skills: npx skills add anthropics/knowledge-work-plugins --skill design-critique
+  manual_url: https://github.com/anthropics/knowledge-work-plugins/tree/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/design/skills/design-critique
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:08:41.322Z
+  scanner_version: 2.0.0
+  content_sha256: 02405a2fe15a44ed4908c0d82b15dba4e3fd94522597fa92bc4b3132406f8603
+  files_scanned: 1
+  skill_md_lines: 119
+  skill_md_bytes: 3923
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 75
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 18
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'design-critique' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (21 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (119 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (37,676 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 37676
+    license: Apache-2.0
+    last_pushed_at: 2026-12-05T00:13:24Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

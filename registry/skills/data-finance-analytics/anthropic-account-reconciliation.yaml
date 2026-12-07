@@ -1,0 +1,96 @@
+slug: anthropic-account-reconciliation
+name: Anthropic Account Reconciliation
+pillar: data-finance-analytics
+subcategory: financial-modeling
+lifecycle_stage: scale
+summary: Run month-end balance sheet reconciliations, spot timing variances, and document audit trails.
+why_gold: Official Anthropic accounting skill for matching general ledger balances against
+  sub-ledgers and bank feeds, classifying reconciling items, and preparing clean close workpapers.
+best_for: Controllers, finance leads, and ops teams tightening monthly close and audit readiness.
+tags:
+  - accounting
+  - reconciliation
+  - month-end-close
+  - finance
+  - anthropic
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: anthropics/knowledge-work-plugins
+  ref: main
+  path: finance/skills/reconciliation
+  skill_file: finance/skills/reconciliation/SKILL.md
+  pinned_sha: 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6
+  license: Apache-2.0
+  author: Anthropic
+  author_type: official
+install:
+  npx_skills: npx skills add anthropics/knowledge-work-plugins --skill reconciliation
+  manual_url: https://github.com/anthropics/knowledge-work-plugins/tree/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/finance/skills/reconciliation
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:40.984Z
+  scanner_version: 2.0.0
+  content_sha256: e2034cfa26f3916e1e0b9d8a30654dbe256b62c94e059b1a872cbae69940801c
+  files_scanned: 1
+  skill_md_lines: 176
+  skill_md_bytes: 8144
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 75
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 18
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'reconciliation' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (14 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (176 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (37,676 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 37676
+    license: Apache-2.0
+    last_pushed_at: 2026-12-05T00:13:24Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

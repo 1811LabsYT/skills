@@ -1,0 +1,99 @@
+slug: mjml-email-newsletter-html
+name: MJML Cross-Client Newsletter HTML
+pillar: content-writing-social
+subcategory: newsletters-substack
+lifecycle_stage: launch
+summary: Generates responsive, Outlook-safe, Gmail-tested, WCAG 2.1 AA accessible HTML newsletters
+  and lifecycle emails using MJML.
+why_gold: Saves builders from notorious Outlook table-rendering breaks while keeping newsletters
+  accessible and dark-mode resilient.
+best_for: Coding responsive, rock-solid HTML newsletters and marketing email templates that render
+  cleanly in Outlook and Gmail.
+tags:
+  - mjml
+  - newsletters
+  - html-email
+  - accessibility
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: framix-team/skill-email-html-mjml
+  ref: master
+  path: email-html-mjml
+  skill_file: email-html-mjml/SKILL.md
+  pinned_sha: c756db33010abf1d3e19153c56f78ece7f79cda4
+  license: MIT
+  author: Framix Team
+  author_type: verified-community
+install:
+  npx_skills: npx skills add framix-team/skill-email-html-mjml --skill email-html-mjml
+  manual_url: https://github.com/framix-team/skill-email-html-mjml/tree/c756db33010abf1d3e19153c56f78ece7f79cda4/email-html-mjml
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:29.370Z
+  scanner_version: 2.0.0
+  content_sha256: 1b5e6e4b9c7eb983e78c085d15772bcc4aca7d00103c9238a23e786504dd0c02
+  files_scanned: 9
+  skill_md_lines: 180
+  skill_md_bytes: 10898
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 81
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 8
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'email-html-mjml' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (44 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (180 lines) (+8)"
+      - "Context: Deep modular disclosure (8 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 180 days (117d ago) (+1)"
+      - "Adoption: Growing adoption (88 stars) (+3)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 88
+    license: MIT
+    last_pushed_at: 2026-08-10T20:45:18Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

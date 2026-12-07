@@ -1,0 +1,95 @@
+slug: to-tickets
+name: Spec to Actionable Tickets
+pillar: knowledge-meetings-ops
+subcategory: product-specs-planning
+lifecycle_stage: create
+summary: Breaks down a product specification into vertically sliced, independently shippable
+  engineering tickets with crisp acceptance criteria.
+why_gold: Helps solo founders avoid giant never-ending PRs by slicing work into small, demoable
+  vertical increments that ship every day.
+best_for: Slicing a spec into small vertical GitHub issues or milestone tickets before starting a sprint.
+tags:
+  - tickets
+  - milestones
+  - scoping
+  - planning
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mattpocock/skills
+  ref: main
+  path: skills/engineering/to-tickets
+  skill_file: skills/engineering/to-tickets/SKILL.md
+  pinned_sha: f72828b1963140a33111a18bb3c4c64ebac305bc
+  license: MIT
+  author: Matt Pocock
+  author_type: independent
+install:
+  npx_skills: npx skills add mattpocock/skills --skill to-tickets
+  manual_url: https://github.com/mattpocock/skills/tree/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/to-tickets
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:30.660Z
+  scanner_version: 2.0.0
+  content_sha256: 3fefdb357d1fe1731b5b13e79548443a4200a869ec95656fd1b59d22b2c10c0f
+  files_scanned: 2
+  skill_md_lines: 106
+  skill_md_bytes: 5775
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 71
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 17
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'to-tickets' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (12 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (106 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (341,138 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 341138
+    license: MIT
+    last_pushed_at: 2026-12-06T19:35:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

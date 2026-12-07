@@ -1,0 +1,97 @@
+slug: youtube-seo-discovery
+name: YouTube Search & Suggested Video SEO
+pillar: video-audio-production
+subcategory: youtube-workflow
+lifecycle_stage: launch
+summary: Optimizes YouTube video topics, search-intent titles, chapter markers, descriptions, and
+  spoken hook alignment for evergreen discovery.
+why_gold: 2.3k+ star SEO toolkit tailored to YouTube search and browse algorithms so tutorials
+  compound views long after upload week.
+best_for: Optimizing YouTube titles, chapters, descriptions, and keyword targeting for evergreen
+  search traffic.
+tags:
+  - youtube-seo
+  - youtube
+  - video-growth
+  - seo
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Illyism/seo-skills
+  ref: main
+  path: content/youtube-seo
+  skill_file: content/youtube-seo/SKILL.md
+  pinned_sha: 8611e46c9252823953d743c0ba5dc55e9d8c4649
+  license: MIT
+  author: Ilias Ism
+  author_type: independent
+install:
+  npx_skills: npx skills add Illyism/seo-skills --skill youtube-seo
+  manual_url: https://github.com/Illyism/seo-skills/tree/8611e46c9252823953d743c0ba5dc55e9d8c4649/content/youtube-seo
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:13:38.046Z
+  scanner_version: 2.0.0
+  content_sha256: d99766b3d00c125e4c55353d260914dec3b44ce67869dce99e8a474e0ec6cfcc
+  files_scanned: 1
+  skill_md_lines: 228
+  skill_md_bytes: 11043
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 75
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 22
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'youtube-seo' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (15 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (10 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Context: Optimal SKILL.md token budget (228 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Established adoption (2,329 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2329
+    license: MIT
+    last_pushed_at: 2026-12-03T13:11:02Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

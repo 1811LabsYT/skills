@@ -1,0 +1,121 @@
+slug: blender-animation-workflows
+name: Blender 5.3 Animation & Keyframe Rigging
+pillar: visual-assets-diagrams
+subcategory: generative-imagery
+lifecycle_stage: create
+summary: Keyframing, F-curve easing, camera animation, and character/product motion workflows
+  tailored for Blender 5.3.
+why_gold: 5k+ stars since Oct 2026, pairs cleanly with Blender Core so agents animate smooth camera
+  orbits and product reveals in Python.
+best_for: Automating 3D product turntables, camera flythroughs, and keyframed animations inside Blender.
+tags:
+  - blender
+  - 3d-animation
+  - keyframes
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: EL4CTEO/blender-skills
+  ref: main
+  path: skills/blender-animation
+  skill_file: skills/blender-animation/SKILL.md
+  pinned_sha: 9e2c3aa216bafc7561287b1dcd3a40a09e69f508
+  license: MIT
+  author: EL4CTEO
+  author_type: independent
+install:
+  npx_skills: npx skills add EL4CTEO/blender-skills --skill blender-animation
+  manual_url: https://github.com/EL4CTEO/blender-skills/tree/9e2c3aa216bafc7561287b1dcd3a40a09e69f508/skills/blender-animation
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:48.344Z
+  scanner_version: 2.0.0
+  content_sha256: 20979a695d8ae7887336ff72469ea5950f372e87d0ca01c7906f05fbef430d26
+  files_scanned: 5
+  skill_md_lines: 63
+  skill_md_bytes: 7267
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/_bpyx.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/bake_action.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/loop_check.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/retarget.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 83
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'blender-animation' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (63 lines) (+8)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (5,046 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 5046
+    license: MIT
+    last_pushed_at: 2026-12-04T22:36:07Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

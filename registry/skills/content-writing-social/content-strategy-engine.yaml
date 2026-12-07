@@ -1,0 +1,97 @@
+slug: content-strategy-engine
+name: Full-Funnel Long-Form Content Strategy
+pillar: content-writing-social
+subcategory: long-form-content
+lifecycle_stage: scale
+summary: Builds topic clusters, pillar-and-spoke editorial calendars, bottom-of-funnel comparison
+  pages, and high-intent distribution loops.
+why_gold: 64.7k+ stars, aligns long-form editorial calendars with real buyer intent and search
+  demand instead of vanity blog traffic.
+best_for: Planning SaaS blogs, topic clusters, comparison guides, and long-form organic content roadmaps.
+tags:
+  - content-strategy
+  - long-form
+  - editorial
+  - gtm
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: coreyhaines31/marketingskills
+  ref: main
+  path: skills/content-strategy
+  skill_file: skills/content-strategy/SKILL.md
+  pinned_sha: 7f27586ad939437a79600c5643278073cdbc089d
+  license: MIT
+  author: Corey Haines
+  author_type: verified-community
+install:
+  npx_skills: npx skills add coreyhaines31/marketingskills --skill content-strategy
+  manual_url: https://github.com/coreyhaines31/marketingskills/tree/7f27586ad939437a79600c5643278073cdbc089d/skills/content-strategy
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:21.803Z
+  scanner_version: 2.0.0
+  content_sha256: 27716b52a14f847dd2384a07be1ab94e243c254053b6e106d22a6f7b7222de93
+  files_scanned: 4
+  skill_md_lines: 445
+  skill_md_bytes: 19040
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 84
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'content-strategy' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (46 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (2 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (445 lines) (+4)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (64,751 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 64751
+    license: MIT
+    last_pushed_at: 2026-12-06T11:04:09Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

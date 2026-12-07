@@ -1,0 +1,124 @@
+slug: brainstorming
+name: Brainstorming & Design Discovery
+pillar: knowledge-meetings-ops
+subcategory: brainstorming-ideation
+lifecycle_stage: create
+summary: Structured Q&A discovery workflow that turns vague product ideas into validated
+  requirements and clear technical designs before coding begins.
+why_gold: Stops solo builders and coding agents from jumping into premature implementation by
+  forcing clarifying questions, option comparison, and incremental design sign-off.
+best_for: Starting a net-new feature or greenfield idea and you want a structured multi-turn design
+  interview.
+tags:
+  - ideation
+  - discovery
+  - requirements
+  - design
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: obra/superpowers
+  ref: main
+  path: skills/brainstorming
+  skill_file: skills/brainstorming/SKILL.md
+  pinned_sha: 22f0b463e7a5e579904dd6211a520321035526f7
+  license: MIT
+  author: Obra (Jesse Vincent)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add obra/superpowers --skill brainstorming
+  manual_url: https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:17.525Z
+  scanner_version: 2.0.0
+  content_sha256: b2fe228aadf7393b865479e0304db3ad307f2c06df3a422caa4ba0385bfb4df6
+  files_scanned: 7
+  skill_md_lines: 317
+  skill_md_bytes: 15190
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/helper.js
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/server.cjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/start-server.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/stop-server.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'brainstorming' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (18 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (317 lines) (+6)"
+      - "Context: Deep modular disclosure (6 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (8d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (333,813 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 333813
+    license: MIT
+    last_pushed_at: 2026-11-28T05:13:56Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

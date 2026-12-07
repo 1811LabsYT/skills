@@ -1,0 +1,123 @@
+slug: threejs-3d-scenes
+name: Three.js 3D Web Scenes & Exploded Views
+pillar: brand-ui-design
+subcategory: motion-scroll
+lifecycle_stage: launch
+summary: Builds interactive Three.js 3D product scenes, lighting rigs, camera paths, and smooth
+  60fps web showcases directly in code.
+why_gold: Launched Oct 31, 2026, makes WebGL lighting, camera easing, and responsive canvas framing
+  reliable for flagship product sites.
+best_for: Adding interactive 3D product heroes, exploded views, and Three.js motion scenes to modern
+  marketing sites.
+tags:
+  - threejs
+  - webgl
+  - 3d-web
+  - motion
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Moh4696/open-3d-skills
+  ref: main
+  path: skills/threejs-scene
+  skill_file: skills/threejs-scene/SKILL.md
+  pinned_sha: abb53d2322de84e18c644c4fb43bbddd2cb6ca7e
+  license: MIT
+  author: Moh4696
+  author_type: independent
+install:
+  npx_skills: npx skills add Moh4696/open-3d-skills --skill threejs-scene
+  manual_url: https://github.com/Moh4696/open-3d-skills/tree/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/threejs-scene
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:07.436Z
+  scanner_version: 2.0.0
+  content_sha256: b8997346d70001095c52d067e3ae6581ec6e19da441a4ba1c0565cb2c72d6e7a
+  files_scanned: 10
+  skill_md_lines: 105
+  skill_md_bytes: 9643
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/starter/env.js
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/starter/kit.js
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/starter/main.js
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/starter/scene.js
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'threejs-scene' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (11 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (105 lines) (+8)"
+      - "Context: Deep modular disclosure (9 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (6d ago) (+9)"
+      - "Adoption: Established adoption (679 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 679
+    license: MIT
+    last_pushed_at: 2026-11-30T17:25:54Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,103 @@
+slug: graphify-knowledge-graph
+name: Graphify Deterministic Code & Doc Graph
+pillar: backend-data-ai
+subcategory: rag-agents
+lifecycle_stage: scale
+summary: Turns any codebase along with its docs, SQL schemas, configs, and PDFs into a local,
+  deterministic AST knowledge graph with zero vector store.
+why_gold: 157k+ GitHub stars, replaces fuzzy vector-chunk guesswork with explainable, exact
+  dependency edges across code and documentation.
+best_for: Building deterministic codebase/document retrieval and architectural Q&A without
+  maintaining a vector database.
+tags:
+  - knowledge-graph
+  - ast
+  - rag
+  - code-search
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Graphify-Labs/graphify
+  ref: v8
+  path: skills/graphify
+  skill_file: skills/graphify/SKILL.md
+  pinned_sha: 0d369afe6710eb9dd22366fcca1ee28024083235
+  license: Apache-2.0
+  author: Graphify Labs
+  author_type: verified-community
+install:
+  npx_skills: npx skills add Graphify-Labs/graphify --skill graphify
+  manual_url: https://github.com/Graphify-Labs/graphify/tree/0d369afe6710eb9dd22366fcca1ee28024083235/skills/graphify
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:15.665Z
+  scanner_version: 2.0.0
+  content_sha256: 228363b1c413d4f59f505352c6af4c1ab59b282963ddb20cc095ad2abf7a9adf
+  files_scanned: 9
+  skill_md_lines: 837
+  skill_md_bytes: 52253
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 1
+    warnings:
+      - id: HYG-001
+        severity: medium
+        rule: context-budget-oversized
+        file: SKILL.md
+        message: SKILL.md is 837 lines (51 KB), above the 500–650 line progressive-disclosure target.
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 14
+      safety_hygiene: 8
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'graphify' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (94 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (62 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Deep modular disclosure (8 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (157,755 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 157755
+    license: Apache-2.0
+    last_pushed_at: 2026-12-06T12:16:56Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

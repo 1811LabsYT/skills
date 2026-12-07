@@ -1,0 +1,98 @@
+slug: ab-testing
+name: A/B Testing & Experimentation Design
+pillar: launch-seo-distribution
+subcategory: conversion-cro
+lifecycle_stage: scale
+summary: Rigorous experimentation playbook covering hypothesis framing, minimum detectable effect,
+  sample sizing, guardrails, and avoiding peeking bias.
+why_gold: Helps solo builders run disciplined pricing, onboarding, and landing-page experiments that
+  yield real signal instead of false-positive noise.
+best_for: Designing statistically sound A/B tests with sample sizes and guardrail metrics.
+tags:
+  - ab-testing
+  - experimentation
+  - statistics
+  - cro
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: coreyhaines31/marketingskills
+  ref: main
+  path: skills/ab-testing
+  skill_file: skills/ab-testing/SKILL.md
+  pinned_sha: 7f27586ad939437a79600c5643278073cdbc089d
+  license: MIT
+  author: Corey Haines
+  author_type: verified-community
+install:
+  npx_skills: npx skills add coreyhaines31/marketingskills --skill ab-testing
+  manual_url: https://github.com/coreyhaines31/marketingskills/tree/7f27586ad939437a79600c5643278073cdbc089d/skills/ab-testing
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:31.419Z
+  scanner_version: 2.0.0
+  content_sha256: 335d5aa828efc93ffca9bc8c8a60b2347619da125bddcdb53ca1c3b293303d94
+  files_scanned: 4
+  skill_md_lines: 362
+  skill_md_bytes: 12881
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 89
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'ab-testing' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (49 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (11 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (362 lines) (+6)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (64,751 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 64751
+    license: MIT
+    last_pushed_at: 2026-12-06T11:04:09Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

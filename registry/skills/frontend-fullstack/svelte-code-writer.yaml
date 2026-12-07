@@ -1,0 +1,95 @@
+slug: svelte-code-writer
+name: Svelte 5 Runes & SvelteKit Official
+pillar: frontend-fullstack
+subcategory: component-architecture
+lifecycle_stage: create
+summary: Write modern Svelte 5 Runes components and SvelteKit load functions using official guidance.
+why_gold: Official Svelte team skill teaching Svelte 5 runes ($state, $derived, $effect, $props),
+  snippets, fine-grained reactivity, and SvelteKit server actions.
+best_for: Web developers building high-speed reactive apps with Svelte 5 and SvelteKit.
+tags:
+  - svelte
+  - svelte5
+  - runes
+  - sveltekit
+  - frontend
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: sveltejs/ai-tools
+  ref: main
+  path: plugins/claude/svelte/skills/svelte-code-writer
+  skill_file: plugins/claude/svelte/skills/svelte-code-writer/SKILL.md
+  pinned_sha: 5c3ad9bac30f332e3e539d0a36a2c7822c44def2
+  license: MIT
+  author: sveltejs
+  author_type: official
+install:
+  npx_skills: npx skills add sveltejs/ai-tools --skill svelte-code-writer
+  manual_url: https://github.com/sveltejs/ai-tools/tree/5c3ad9bac30f332e3e539d0a36a2c7822c44def2/plugins/claude/svelte/skills/svelte-code-writer
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:30.326Z
+  scanner_version: 2.0.0
+  content_sha256: 3b36aceb438f5d742d9df4fc444cfb9d62a4e9bf1ba8637b85379e3b1aa1a751
+  files_scanned: 1
+  skill_md_lines: 65
+  skill_md_bytes: 2093
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 68
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 16
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'svelte-code-writer' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (8 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (5 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Context: Optimal SKILL.md token budget (65 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Proven community adoption (351 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 351
+    license: MIT
+    last_pushed_at: 2026-12-05T21:38:28Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

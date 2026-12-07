@@ -1,0 +1,98 @@
+slug: stripe-agent-payments
+name: Stripe Official Checkout & Agent Payments
+pillar: backend-data-ai
+subcategory: payments-billing
+lifecycle_stage: launch
+summary: Official Stripe skill covering modern payment links, Checkout sessions, subscriptions,
+  Connect flows, and agentic payment APIs.
+why_gold: Official Stripe engineering skill (2.1k+ stars) kept continuously up to date with current
+  Stripe API versions and idempotency rules.
+best_for: Shipping Stripe Checkout, subscriptions, and payment flows with verified webhooks and
+  clean error handling.
+tags:
+  - stripe
+  - payments
+  - checkout
+  - billing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: stripe/ai
+  ref: main
+  path: providers/agent-plugins/plugin/skills/stripe-pay
+  skill_file: providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md
+  pinned_sha: 6a71a48307fbae89b1b8dc414c2e040a9e633606
+  license: MIT
+  author: Stripe
+  author_type: official
+install:
+  npx_skills: npx skills add stripe/ai --skill stripe-pay
+  manual_url: https://github.com/stripe/ai/tree/6a71a48307fbae89b1b8dc414c2e040a9e633606/providers/agent-plugins/plugin/skills/stripe-pay
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:08:33.148Z
+  scanner_version: 2.0.0
+  content_sha256: 0bf6b8b74bec2294b87566755d8cbbacee3535461fb05dbc6aee53c8ef555704
+  files_scanned: 1
+  skill_md_lines: 66
+  skill_md_bytes: 5268
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 18
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'stripe-pay' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (66 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Established adoption (2,115 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2115
+    license: MIT
+    last_pushed_at: 2026-12-04T21:32:46Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

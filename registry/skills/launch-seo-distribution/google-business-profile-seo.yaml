@@ -1,0 +1,99 @@
+slug: google-business-profile-seo
+name: Google Business Profile & Local SEO
+pillar: launch-seo-distribution
+subcategory: launch-directories
+lifecycle_stage: launch
+summary: Local search playbook covering Google Business Profile categories, service descriptions,
+  review velocity, and local map-pack ranking.
+why_gold: Launched Nov 2026, gives local businesses, agencies, and clinics a concrete map-pack
+  checklist most tech-focused SEO skills miss.
+best_for: Optimizing Google Business Profiles, local citations, and map-pack rankings for local
+  service businesses.
+tags:
+  - local-seo
+  - google-business
+  - directories
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: boringmarketer/boring-marketing-skills
+  ref: main
+  path: skills/google-business-profile
+  skill_file: skills/google-business-profile/SKILL.md
+  pinned_sha: bd5aaedab44368d76326d98d488697158b886679
+  license: MIT
+  author: Boring Marketer
+  author_type: independent
+install:
+  npx_skills: npx skills add boringmarketer/boring-marketing-skills --skill google-business-profile
+  manual_url: https://github.com/boringmarketer/boring-marketing-skills/tree/bd5aaedab44368d76326d98d488697158b886679/skills/google-business-profile
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:43.908Z
+  scanner_version: 2.0.0
+  content_sha256: 14d7b24d56b9a5828795c77b10c8a94534a1388e3e3c3b90449f92d85ed99b59
+  files_scanned: 4
+  skill_md_lines: 147
+  skill_md_bytes: 13947
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'google-business-profile' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (11 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (147 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (18d ago) (+7)"
+      - "Adoption: Established adoption (990 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 990
+    license: MIT
+    last_pushed_at: 2026-11-17T22:53:58Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

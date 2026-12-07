@@ -1,0 +1,98 @@
+slug: bama-swift-macos
+name: BAMA Native macOS & SwiftUI
+pillar: frontend-fullstack
+subcategory: mobile-crossplatform
+lifecycle_stage: create
+summary: End-to-end Swift and SwiftUI skill for designing, building, optimizing, and testing native
+  macOS desktop applications.
+why_gold: 2.1k+ stars in six weeks, bridges web-first solo builders into shipping crisp, native Mac
+  apps without Electron bloat.
+best_for: Building fast native macOS menu-bar utilities, desktop studios, and SwiftUI apps from scratch.
+tags:
+  - macos
+  - swift
+  - swiftui
+  - native-apps
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: daveebbelaar/bama
+  ref: main
+  path: skills/code/swift-swiftui
+  skill_file: skills/code/swift-swiftui/SKILL.md
+  pinned_sha: 22dc792ea040a35270c219c669f626594267aa1f
+  license: MIT
+  author: Dave Ebbelaar
+  author_type: independent
+install:
+  npx_skills: npx skills add daveebbelaar/bama --skill swift-swiftui
+  manual_url: https://github.com/daveebbelaar/bama/tree/22dc792ea040a35270c219c669f626594267aa1f/skills/code/swift-swiftui
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:10.958Z
+  scanner_version: 2.0.0
+  content_sha256: 273d3a3af19a9373cadf6cfed81149faeb095c008400b54d79d708f09c9f047e
+  files_scanned: 2
+  skill_md_lines: 153
+  skill_md_bytes: 7558
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 72
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 20
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 14
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'swift-swiftui' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (153 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (31d ago) (+5)"
+      - "Adoption: Established adoption (2,157 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2157
+    license: MIT
+    last_pushed_at: 2026-11-05T13:09:56Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

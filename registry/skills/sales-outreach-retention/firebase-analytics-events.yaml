@@ -1,0 +1,100 @@
+slug: firebase-analytics-events
+name: Firebase Official App Analytics & Event Tracking
+pillar: sales-outreach-retention
+subcategory: analytics-funnels
+lifecycle_stage: launch
+summary: Official Firebase Analytics skill for instrumenting clean cross-platform web, iOS, and
+  Android conversion events and user properties.
+why_gold: Official Firebase release ensuring mobile and web apps log clean, consistent GA4/Firebase
+  event taxonomies from day one.
+best_for: Instrumenting Firebase Analytics event tracking and conversion funnels across iOS,
+  Android, and web.
+tags:
+  - firebase
+  - analytics
+  - mobile-analytics
+  - events
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: firebase/agent-skills
+  ref: main
+  path: skills/firebase-analytics
+  skill_file: skills/firebase-analytics/SKILL.md
+  pinned_sha: 2651897b88c2dd3313f4f1b348d46f42ec0b420f
+  license: Apache-2.0
+  author: Firebase
+  author_type: official
+install:
+  npx_skills: npx skills add firebase/agent-skills --skill firebase-analytics
+  manual_url: https://github.com/firebase/agent-skills/tree/2651897b88c2dd3313f4f1b348d46f42ec0b420f/skills/firebase-analytics
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:22.589Z
+  scanner_version: 2.0.0
+  content_sha256: 800db6bc5b1551f70feea3bd2f39a9fb02faf7242068a15e89f8647fc15113e0
+  files_scanned: 5
+  skill_md_lines: 65
+  skill_md_bytes: 3134
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 98
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'firebase-analytics' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (47 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (65 lines) (+8)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Established adoption (537 stars) (+5)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 537
+    license: Apache-2.0
+    last_pushed_at: 2026-12-04T20:47:33Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

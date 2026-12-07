@@ -1,0 +1,98 @@
+slug: dbt-analytics-engineering
+name: dbt Official Semantic Layer & Data Modeling
+pillar: data-finance-analytics
+subcategory: etl-data-cleaning
+lifecycle_stage: scale
+summary: Official dbt Labs workflow for building governed dbt models, metric definitions, tests, and
+  consistent semantic layers across warehouses.
+why_gold: Official dbt Labs release (779+ stars) bringing clean staging/mart modeling and metric
+  governance to analytics engineering.
+best_for: Structuring dbt transformation models, data quality tests, and consistent BI semantic layers.
+tags:
+  - dbt
+  - etl
+  - data-engineering
+  - analytics
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: dbt-labs/dbt-agent-skills
+  ref: main
+  path: skills/dbt/skills/building-dbt-semantic-layer
+  skill_file: skills/dbt/skills/building-dbt-semantic-layer/SKILL.md
+  pinned_sha: b8facde20b7a92c40ce3e6b86b71c4b92aa44040
+  license: Apache-2.0
+  author: dbt Labs
+  author_type: official
+install:
+  npx_skills: npx skills add dbt-labs/dbt-agent-skills --skill building-dbt-semantic-layer
+  manual_url: https://github.com/dbt-labs/dbt-agent-skills/tree/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/building-dbt-semantic-layer
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:47.380Z
+  scanner_version: 2.0.0
+  content_sha256: c408ac5de6404efcc68b4f013ccf812eb7516fe364dbf0b09ed5fef42fc7328c
+  files_scanned: 5
+  skill_md_lines: 248
+  skill_md_bytes: 10864
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'building-dbt-semantic-layer' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (24 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (54 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (248 lines) (+8)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (30d ago) (+7)"
+      - "Adoption: Established adoption (779 stars) (+5)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 779
+    license: Apache-2.0
+    last_pushed_at: 2026-11-06T10:17:14Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

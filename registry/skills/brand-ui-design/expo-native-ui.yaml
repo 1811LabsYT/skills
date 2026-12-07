@@ -1,0 +1,98 @@
+slug: expo-native-ui
+name: Expo & React Native UI Craft
+pillar: brand-ui-design
+subcategory: mobile-native-ui
+lifecycle_stage: create
+summary: Official Expo guide for crafting genuinely native iOS and Android UI patterns, navigation
+  chrome, gestures, and platform-idiomatic layouts.
+why_gold: Prevents mobile apps from feeling like clunky wrapped web pages by teaching agents native
+  navigation, safe areas, and tactile mobile ergonomics.
+best_for: Designing and implementing native iOS/Android screens in Expo / React Native.
+tags:
+  - expo
+  - react-native
+  - ios
+  - mobile-ui
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: expo/skills
+  ref: main
+  path: plugins/expo/skills/expo-native-ui
+  skill_file: plugins/expo/skills/expo-native-ui/SKILL.md
+  pinned_sha: 1223b9b2e3e2081f6728369472601990515d9c58
+  license: MIT
+  author: Expo
+  author_type: official
+install:
+  npx_skills: npx skills add expo/skills --skill expo-native-ui
+  manual_url: https://github.com/expo/skills/tree/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/expo-native-ui
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:49.427Z
+  scanner_version: 2.0.0
+  content_sha256: 25b0776323125b579dc351d3883a6027cd30fe2043083277899ddeedf3fbb454
+  files_scanned: 9
+  skill_md_lines: 198
+  skill_md_bytes: 13219
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 90
+    grade: A+
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 32
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'expo-native-ui' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (15 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (73 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (198 lines) (+8)"
+      - "Context: Deep modular disclosure (8 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (4,314 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 4314
+    license: MIT
+    last_pushed_at: 2026-12-04T23:50:20Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

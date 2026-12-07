@@ -1,0 +1,98 @@
+slug: frontend-slides
+name: Interactive HTML/Web Presentation Slides
+pillar: visual-assets-diagrams
+subcategory: decks-presentations
+lifecycle_stage: launch
+summary: Creates sleek, browser-native interactive slide decks with live code demos, keyboard
+  navigation, and crisp typography.
+why_gold: Ideal for developer-tool demos, conference talks, and live investor walkthroughs where
+  static PowerPoint falls flat.
+best_for: When you want a live, web-hosted interactive HTML slide deck with embedded product demos.
+tags:
+  - slides
+  - html-decks
+  - demos
+  - presentations
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: affaan-m/everything-claude-code
+  ref: main
+  path: .agents/skills/frontend-slides
+  skill_file: .agents/skills/frontend-slides/SKILL.md
+  pinned_sha: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+  license: MIT
+  author: Affaan Mustafa (ECC)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add affaan-m/everything-claude-code --skill frontend-slides
+  manual_url: https://github.com/affaan-m/everything-claude-code/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/.agents/skills/frontend-slides
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:14:02.002Z
+  scanner_version: 2.0.0
+  content_sha256: ea67d87cca9434a564fd2f3d302602a93a5274923640006b6e4238ef4b68f9e5
+  files_scanned: 3
+  skill_md_lines: 185
+  skill_md_bytes: 6559
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'frontend-slides' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (20 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (4 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (185 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (317,622 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 317622
+    license: MIT
+    last_pushed_at: 2026-12-01T22:33:12Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

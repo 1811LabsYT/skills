@@ -1,0 +1,105 @@
+slug: ads-incrementality-check
+name: Paid Ads Incrementality & Holdout Check
+pillar: launch-seo-distribution
+subcategory: paid-ads-creative
+lifecycle_stage: scale
+summary: Designs lightweight geo-holdouts and lift tests to verify whether Meta, Google, or LinkedIn
+  ads are generating net-new revenue.
+why_gold: Launched Nov 2026, saves startups from trusting inflated platform-reported ROAS by proving
+  true incremental lift before raising spend.
+best_for: Testing whether paid ad channels truly drive incremental signups and revenue instead of
+  claiming organic conversions.
+tags:
+  - incrementality
+  - attribution
+  - roas
+  - paid-media
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: boringmarketer/boring-marketing-skills
+  ref: main
+  path: skills/ads-incrementality-check
+  skill_file: skills/ads-incrementality-check/SKILL.md
+  pinned_sha: bd5aaedab44368d76326d98d488697158b886679
+  license: MIT
+  author: Boring Marketer
+  author_type: independent
+install:
+  npx_skills: npx skills add boringmarketer/boring-marketing-skills --skill ads-incrementality-check
+  manual_url: https://github.com/boringmarketer/boring-marketing-skills/tree/bd5aaedab44368d76326d98d488697158b886679/skills/ads-incrementality-check
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:33.576Z
+  scanner_version: 2.0.0
+  content_sha256: 687cdfbff1f8f096135846b889132376f4599e2c498c04cbfffe475101d35777
+  files_scanned: 3
+  skill_md_lines: 248
+  skill_md_bytes: 14918
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/call_log.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 80
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'ads-incrementality-check' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (248 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 30 days (18d ago) (+7)"
+      - "Adoption: Established adoption (990 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 990
+    license: MIT
+    last_pushed_at: 2026-11-17T22:53:58Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

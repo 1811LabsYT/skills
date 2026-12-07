@@ -1,0 +1,80 @@
+name: PR Registry Vetting Gate
+
+on:
+  pull_request:
+    paths:
+      - "registry/**"
+      - "scripts/**"
+      - "skills/**"
+      - "builderkit.config.json"
+  push:
+    branches:
+      - main
+    paths:
+      - "registry/**"
+      - "scripts/**"
+      - "skills/**"
+      - "builderkit.config.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: pr-vetting-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  vet-and-verify:
+    name: Stage 1 Security Gate & Rubric v2.0 CI
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ENABLE_LLM_AUDIT: "false"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck vetting scripts
+        run: npm run typecheck
+
+      - name: Run deterministic security scanner & Rubric v2.0 unit tests
+        run: npm run test:scripts
+
+      - name: Offline check across entire registry (schema, duplicates, freshness, scores)
+        run: npm run vet:offline
+
+      - name: Live-vet changed skill YAMLs against pinned GitHub SHAs
+        if: github.event_name == 'pull_request'
+        run: |
+          CHANGED=$(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD -- 'registry/skills/**/*.yaml' || true)
+          if [ -z "$CHANGED" ]; then
+            echo "No skill YAMLs added or modified in this PR."
+            exit 0
+          fi
+          for f in $CHANGED; do
+            slug=$(basename "$f" .yaml)
+            echo "Live-vetting changed skill: $slug"
+            npx tsx scripts/vet-registry.ts --check --slug "$slug"
+          done
+
+      - name: Rebuild deterministic dist/ artifacts & CATALOG.md and verify clean diff
+        run: |
+          npm run build:index
+          git diff --exit-code dist/ CATALOG.md || {
+            echo "::error::Generated dist/ or CATALOG.md artifacts are out of sync with registry/. Run 'npm run build:index' and commit the changes."
+            exit 1
+          }

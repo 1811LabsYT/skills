@@ -1,0 +1,98 @@
+slug: firebase-firestore-nosql
+name: Firebase Official Cloud Firestore NoSQL Patterns
+pillar: backend-data-ai
+subcategory: databases-sql
+lifecycle_stage: create
+summary: Official Firebase guide for Firestore document modeling, subcollections, composite indexes,
+  real-time listeners, and read-cost optimization.
+why_gold: Official Google Firebase release (537+ stars) stopping runaway Firestore read bills and
+  poorly structured NoSQL collections.
+best_for: Modeling Cloud Firestore NoSQL collections, composite indexes, and real-time sync in web
+  and mobile apps.
+tags:
+  - firebase
+  - firestore
+  - nosql
+  - mobile-backend
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: firebase/agent-skills
+  ref: main
+  path: skills/firebase-firestore
+  skill_file: skills/firebase-firestore/SKILL.md
+  pinned_sha: 2651897b88c2dd3313f4f1b348d46f42ec0b420f
+  license: Apache-2.0
+  author: Firebase
+  author_type: official
+install:
+  npx_skills: npx skills add firebase/agent-skills --skill firebase-firestore
+  manual_url: https://github.com/firebase/agent-skills/tree/2651897b88c2dd3313f4f1b348d46f42ec0b420f/skills/firebase-firestore
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:13.913Z
+  scanner_version: 2.0.0
+  content_sha256: b1ff6807046b0722536f7a2911047937242470c6b776f9f248a02c74b02500ac
+  files_scanned: 15
+  skill_md_lines: 116
+  skill_md_bytes: 5546
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 90
+    grade: A+
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 29
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'firebase-firestore' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (91 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (116 lines) (+8)"
+      - "Context: Deep modular disclosure (14 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Established adoption (537 stars) (+5)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 537
+    license: Apache-2.0
+    last_pushed_at: 2026-12-04T20:47:33Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

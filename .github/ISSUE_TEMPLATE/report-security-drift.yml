@@ -1,0 +1,34 @@
+name: Report Security or Upstream Drift Issue
+description: Flag a compromised upstream skill, scanner bypass, stale repo, or broken install command.
+title: "[Security/Drift]: "
+labels: ["security", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For sensitive zero-day scanner bypasses or active exploit payloads, please use GitHub's private Security Advisory tab instead of a public issue.
+  - type: input
+    id: slug
+    attributes:
+      label: Affected Skill Slug
+      placeholder: e.g. cloudflare-security-audit
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Category
+      options:
+        - Malicious or suspicious upstream commit
+        - Stage 1 scanner false negative or bypass
+        - Archived or stale (>180d) upstream repository
+        - Broken install command or misclassified attribution
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence & Details
+      placeholder: Include commit SHA, affected file path, or reproduction steps.
+    validations:
+      required: true

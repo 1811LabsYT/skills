@@ -1,0 +1,103 @@
+slug: shark-pitch-grill
+name: Shark Tank / VC Pitch Stress-Tester
+pillar: business-legal-hiring
+subcategory: pitch-fundraising
+lifecycle_stage: scale
+summary: Independent founder skill that brutally stress-tests your pitch narrative, business model,
+  moat, and unit economics like a sharp seed investor.
+why_gold: Exposes weak slides and tough Q&A objections privately before you ever step into a real
+  angel or accelerator pitch.
+best_for: When you want a tough, honest investor critique of your startup pitch, deck, or positioning.
+tags:
+  - fundraising
+  - pitch-critique
+  - vc
+  - founder-ops
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: alexyc9381/shark-skill
+  ref: main
+  path: skills/shark
+  skill_file: skills/shark/SKILL.md
+  pinned_sha: 9800fb3b13be67a0ab49ea05d120c6a90b3e2b6d
+  license: MIT
+  author: alexyc9381
+  author_type: independent
+install:
+  npx_skills: npx skills add alexyc9381/shark-skill --skill shark
+  manual_url: https://github.com/alexyc9381/shark-skill/tree/9800fb3b13be67a0ab49ea05d120c6a90b3e2b6d/skills/shark
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:18.217Z
+  scanner_version: 2.0.0
+  content_sha256: d14d5cefa37e3bc5cbefe836d6a2e2a897c79aa1dcf87acf7ff9ea1d3f0d41a1
+  files_scanned: 3
+  skill_md_lines: 113
+  skill_md_bytes: 4848
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: shark.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 69
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 22
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 9
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'shark' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (3 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (113 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 90 days (63d ago) (+3)"
+      - "Adoption: Early adoption (35 stars) (+2)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 35
+    license: MIT
+    last_pushed_at: 2026-10-04T00:49:51Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

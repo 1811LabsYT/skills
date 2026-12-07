@@ -1,0 +1,102 @@
+slug: flux-product-ad-visuals
+name: FLUX Official Commercial Product Ad Photography
+pillar: launch-seo-distribution
+subcategory: paid-ads-creative
+lifecycle_stage: launch
+summary: Official Black Forest Labs workflow for producing commercial product ad shots, packshots,
+  and studio campaign visuals with FLUX.
+why_gold: Replaces costly studio reshoots and manual Photoshop retouching for e-commerce and SaaS
+  paid social ad creatives.
+best_for: Creating high-converting product packshots, lifestyle ad visuals, and commercial campaign
+  creatives with FLUX.
+tags:
+  - flux
+  - product-ads
+  - ecommerce-visuals
+  - paid-ads
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: black-forest-labs/skills
+  ref: master
+  path: skills/flux-3-product-ads
+  skill_file: skills/flux-3-product-ads/SKILL.md
+  pinned_sha: 8907d515b0ac270a988ec7a239add81ee13d6cba
+  license: MIT
+  author: Black Forest Labs
+  author_type: official
+install:
+  npx_skills: npx skills add black-forest-labs/skills --skill flux-3-product-ads
+  manual_url: https://github.com/black-forest-labs/skills/tree/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-product-ads
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:42.501Z
+  scanner_version: 2.0.0
+  content_sha256: fcc4f5819de46f6a308124d6dbc05ff6bfdf00e7d91a62a6777d0651d01ba518
+  files_scanned: 3
+  skill_md_lines: 687
+  skill_md_bytes: 39331
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 1
+    warnings:
+      - id: HYG-001
+        severity: medium
+        rule: context-budget-oversized
+        file: SKILL.md
+        message: SKILL.md is 687 lines (38 KB), above the 500–650 line progressive-disclosure target.
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 76
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 12
+      safety_hygiene: 8
+      provenance_maintenance: 10
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'flux-3-product-ads' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (14 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 90 days (87d ago) (+3)"
+      - "Adoption: Growing adoption (147 stars) (+3)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 147
+    license: MIT
+    last_pushed_at: 2026-09-09T20:54:01Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

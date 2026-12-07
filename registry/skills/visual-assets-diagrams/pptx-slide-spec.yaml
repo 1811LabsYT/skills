@@ -1,0 +1,96 @@
+slug: pptx-slide-spec
+name: Slide Architecture & Narrative Specification
+pillar: visual-assets-diagrams
+subcategory: decks-presentations
+lifecycle_stage: launch
+summary: Community presentation-architect skill that structures slide-by-slide headlines, visual
+  evidence, and pacing before rendering slides.
+why_gold: Fixes the root cause of boring decks, turning raw notes into crisp action-titled slides
+  where every slide makes one unmistakable point.
+best_for: Planning the slide-by-slide narrative outline and visual layout of a presentation before
+  building it.
+tags:
+  - slides
+  - deck-design
+  - storyboarding
+  - presentations
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: wshobson/agents
+  ref: main
+  path: plugins/pptx-deck-creation/skills/pptx-slide-specification
+  skill_file: plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md
+  pinned_sha: e66c24f24d475dff3d34cc3042038b4003ced44e
+  license: MIT
+  author: Seth Hobson (wshobson)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add wshobson/agents --skill pptx-slide-specification
+  manual_url: https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/pptx-deck-creation/skills/pptx-slide-specification
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:14:08.578Z
+  scanner_version: 2.0.0
+  content_sha256: 8fc475c6c4fa1ef19199c43f4374649a81aed0894d0f424259dc6c467ef2d87b
+  files_scanned: 2
+  skill_md_lines: 32
+  skill_md_bytes: 1954
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 20
+      progressive_disclosure: 12
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'pptx-slide-specification' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Compact SKILL.md (32 lines) (+5)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (43,279 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 43279
+    license: MIT
+    last_pushed_at: 2026-12-02T15:11:02Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,98 @@
+slug: better-auth-best-practices
+name: Better Auth TypeScript Authentication
+pillar: backend-data-ai
+subcategory: authentication
+lifecycle_stage: create
+summary: Official Better Auth skill for configuring TypeScript authentication, database adapters,
+  sessions, OAuth providers, and multi-tenant organizations.
+why_gold: Guides coding agents through idiomatic modern TypeScript auth wiring without hallucinating
+  legacy middleware or insecure session defaults.
+best_for: Implementing self-hosted TypeScript auth, OAuth, 2FA, or multi-tenant organizations with
+  Better Auth.
+tags:
+  - authentication
+  - typescript
+  - oauth
+  - sessions
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: better-auth/skills
+  ref: main
+  path: better-auth/best-practices
+  skill_file: better-auth/best-practices/SKILL.md
+  pinned_sha: 20c9e88a5c007461a703f1c213572b073196113e
+  license: MIT
+  author: Better Auth
+  author_type: official
+install:
+  npx_skills: npx skills add better-auth/skills --skill best-practices
+  manual_url: https://github.com/better-auth/skills/tree/20c9e88a5c007461a703f1c213572b073196113e/better-auth/best-practices
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:08:05.764Z
+  scanner_version: 2.0.0
+  content_sha256: d9843e3a4358ce4d19a5660a5d986f579ed76dfe795a34fcd12d8aa7f82c7c7f
+  files_scanned: 1
+  skill_md_lines: 193
+  skill_md_bytes: 8231
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 71
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 21
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 13
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'better-auth-best-practices' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (19 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (193 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (48d ago) (+5)"
+      - "Adoption: Proven community adoption (234 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 234
+    license: null
+    last_pushed_at: 2026-10-19T08:39:22Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,99 @@
+slug: fusion-motion-design
+name: DaVinci Fusion Motion Design
+pillar: brand-ui-design
+subcategory: motion-scroll
+lifecycle_stage: create
+summary: Build node-based 2D/3D motion graphics, compositing, and VFX inside DaVinci Resolve Fusion.
+why_gold: Node-graph motion design skill for DaVinci Resolve Fusion covering spline easing,
+  Merge/Transform compositing, title animations, and procedural VFX trees.
+best_for: Motion designers and video teams automating node-based Fusion graphics and VFX composites.
+tags:
+  - fusion
+  - motion-design
+  - vfx
+  - compositing
+  - davinci-resolve
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: legionsound/open-fusion-mcp
+  ref: main
+  path: skills/fusion-motion-design
+  skill_file: skills/fusion-motion-design/SKILL.md
+  pinned_sha: f0b20ca2caaf93fde88515fce3569511d9170d78
+  license: MIT
+  author: legionsound
+  author_type: independent
+install:
+  npx_skills: npx skills add legionsound/open-fusion-mcp --skill fusion-motion-design
+  manual_url: https://github.com/legionsound/open-fusion-mcp/tree/f0b20ca2caaf93fde88515fce3569511d9170d78/skills/fusion-motion-design
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:53.400Z
+  scanner_version: 2.0.0
+  content_sha256: 8b240b7a650fcb1f3486ac339df44660bdcbdf9dca15672856ffbe42918ece86
+  files_scanned: 26
+  skill_md_lines: 224
+  skill_md_bytes: 18837
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 9
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'fusion-motion-design' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (8 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (53 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (224 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 90 days (65d ago) (+3)"
+      - "Adoption: Early adoption (20 stars) (+2)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 20
+    license: MIT
+    last_pushed_at: 2026-10-02T03:21:48Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

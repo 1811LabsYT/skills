@@ -1,0 +1,98 @@
+slug: obsidian-markdown
+name: Obsidian Vault & Second-Brain Markdown
+pillar: knowledge-meetings-ops
+subcategory: notion-obsidian-pkm
+lifecycle_stage: create
+summary: Official Obsidian skill by Obsidian CEO Steph Ango teaching agents native wikilinks,
+  callouts, embeds, properties, and clean vault hygiene.
+why_gold: Turns your Obsidian vault into an AI-native second brain without agents breaking wikilinks
+  or mangling YAML frontmatter properties.
+best_for: Reading, organizing, or writing notes inside an Obsidian personal knowledge vault.
+tags:
+  - obsidian
+  - pkm
+  - second-brain
+  - markdown
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: kepano/obsidian-skills
+  ref: main
+  path: plugins/obsidian/skills/obsidian-markdown
+  skill_file: plugins/obsidian/skills/obsidian-markdown/SKILL.md
+  pinned_sha: 9c9560a870fd490b0e1a847f2c8401a50e2d931d
+  license: MIT
+  author: Steph Ango (kepano)
+  author_type: independent
+install:
+  npx_skills: npx skills add kepano/obsidian-skills --skill obsidian-markdown
+  manual_url: https://github.com/kepano/obsidian-skills/tree/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:28.132Z
+  scanner_version: 2.0.0
+  content_sha256: 362d4e7294a6d4ccc3fe3806283308f741a37d118195bc32269adf22aa3f203d
+  files_scanned: 4
+  skill_md_lines: 203
+  skill_md_bytes: 6120
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'obsidian-markdown' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (17 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (31 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (203 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (10d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (56,735 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 56735
+    license: MIT
+    last_pushed_at: 2026-11-26T17:50:16Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,53 @@
+name: Nominate an Agent Skill
+description: Suggest an open-source SKILL.md package for Stage 1 security vetting and Rubric v2.0 inclusion.
+title: "[Nomination]: "
+labels: ["skill-nomination"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nominate any active open-source `SKILL.md` package (independent community gems and official vendor repos are scored on the exact same merit-first Rubric v2.0). Prefer opening a PR directly if you want instant CI feedback.
+  - type: input
+    id: repo
+    attributes:
+      label: Upstream GitHub Repository
+      placeholder: owner/repo
+    validations:
+      required: true
+  - type: input
+    id: skill_path
+    attributes:
+      label: Path to SKILL.md
+      placeholder: skills/my-skill/SKILL.md
+    validations:
+      required: true
+  - type: dropdown
+    id: world
+    attributes:
+      label: Target World
+      options:
+        - Build & Engineering
+        - Creator Studio & Media
+        - Design & Visual Craft
+        - Growth, Marketing & Sales
+        - Research, Data & Finance
+        - Office, Docs & Productivity
+        - Business, Legal & Education
+    validations:
+      required: true
+  - type: textarea
+    id: why_gold
+    attributes:
+      label: Why should agents and builders trust this skill?
+      placeholder: Describe what makes its instructions concrete, verifiable, and distinct from existing entries in the subcategory.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-Submission Checks
+      options:
+        - label: Repository is public, open-source, not archived, and updated within the last 180 days.
+          required: true
+        - label: SKILL.md contains valid agentskills.io YAML frontmatter and zero curl | sh installers.
+          required: true

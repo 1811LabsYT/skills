@@ -1,0 +1,99 @@
+slug: huashu-launch-film
+name: Huashu Commercial Launch Film
+pillar: video-audio-production
+subcategory: video-direction
+lifecycle_stage: launch
+summary: Produces commercial product launch films with original background scores and frame-by-frame
+  visual revision control.
+why_gold: 3.5k+ stars in under 60 days, lets creators point at any frame to revise pacing, visuals,
+  and music without starting over.
+best_for: Directing commercial-grade product launch films with synchronized music and visual frame revisions.
+tags:
+  - launch-film
+  - commercial-video
+  - motion
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: alchaincyf/huashu-motion
+  ref: main
+  path: skills/huashu-motion
+  skill_file: skills/huashu-motion/SKILL.md
+  pinned_sha: 69b91953e2e895c5bc1326f2012f635ced481136
+  license: MIT
+  author: alchaincyf
+  author_type: independent
+install:
+  npx_skills: npx skills add alchaincyf/huashu-motion --skill huashu-motion
+  manual_url: https://github.com/alchaincyf/huashu-motion/tree/69b91953e2e895c5bc1326f2012f635ced481136/skills/huashu-motion
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:12.694Z
+  scanner_version: 2.0.0
+  content_sha256: 32c97480946e24d0a747cc25f1e855f7fe9e761cdac299b30f1a4b1a5f56221c
+  files_scanned: 26
+  skill_md_lines: 159
+  skill_md_bytes: 29585
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 94
+    grade: S
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 32
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'huashu-motion' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (159 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,500 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3500
+    license: MIT
+    last_pushed_at: 2026-12-05T08:59:30Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

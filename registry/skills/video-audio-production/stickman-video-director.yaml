@@ -1,0 +1,95 @@
+slug: stickman-video-director
+name: Stickman Faceless Video Director
+pillar: video-audio-production
+subcategory: youtube-workflow
+lifecycle_stage: launch
+summary: Turns any script into animated stickman explainers for YouTube, Shorts, and TikTok across
+  20+ visual styles with voiceover, captions, and SFX.
+why_gold: 10k+ stars, gives faceless YouTube and Shorts creators an end-to-end animated pipeline
+  with zero camera setup.
+best_for: Producing animated explainer videos and faceless YouTube or TikTok channels from a plain
+  text script.
+tags:
+  - youtube
+  - faceless-video
+  - animation
+  - shorts
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: kaomei/stickman-video-director
+  ref: main
+  path: skills/directing-stickman-videos
+  skill_file: skills/directing-stickman-videos/SKILL.md
+  pinned_sha: a54ecaa5eb5442a663371f48de18c69579308300
+  license: MIT
+  author: kaomei
+  author_type: independent
+install:
+  npx_skills: npx skills add kaomei/stickman-video-director --skill directing-stickman-videos
+  manual_url: https://github.com/kaomei/stickman-video-director/tree/a54ecaa5eb5442a663371f48de18c69579308300/skills/directing-stickman-videos
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:31.320Z
+  scanner_version: 2.0.0
+  content_sha256: a010f39da33f11b33c4c1ec084c242a72f46f59e65638ff87fdfe1bf0513cb6b
+  files_scanned: 26
+  skill_md_lines: 51
+  skill_md_bytes: 20000
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 81
+    grade: A
+    breakdown:
+      spec_conformance: 10
+      instructional_clarity: 26
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'directing-stickman-videos' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Compact SKILL.md (51 lines) (+5)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (10,203 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 10203
+    license: MIT
+    last_pushed_at: 2026-12-06T11:25:38Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

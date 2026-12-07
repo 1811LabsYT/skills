@@ -1,0 +1,100 @@
+slug: swiftui-expert-ios
+name: SwiftUI Expert iOS & macOS
+pillar: brand-ui-design
+subcategory: mobile-native-ui
+lifecycle_stage: create
+summary: Build native Apple apps with modern SwiftUI Observation, NavigationStack, and Liquid Glass
+  ergonomics.
+why_gold: Widely adopted SwiftUI engineering skill by Antoine van der Lee covering @Observable
+  state, concurrency safety, layout performance, and modern Apple HIG patterns.
+best_for: iOS and macOS engineers shipping crisp, crash-free native SwiftUI applications.
+tags:
+  - swiftui
+  - ios
+  - macos
+  - apple
+  - native-mobile
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: AvdLee/SwiftUI-Agent-Skill
+  ref: main
+  path: skills/swiftui-expert-skill
+  skill_file: skills/swiftui-expert-skill/SKILL.md
+  pinned_sha: 62bd760f005093d1e2e4de5db156e456a5f96400
+  license: MIT
+  author: AvdLee
+  author_type: verified-community
+install:
+  npx_skills: npx skills add AvdLee/SwiftUI-Agent-Skill --skill swiftui-expert-skill
+  manual_url: https://github.com/AvdLee/SwiftUI-Agent-Skill/tree/62bd760f005093d1e2e4de5db156e456a5f96400/skills/swiftui-expert-skill
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:03.517Z
+  scanner_version: 2.0.0
+  content_sha256: d58659f051a53d7d4e849023f31ddcbc12ee8fd13852c055cba88d5c6d0fe4b0
+  files_scanned: 26
+  skill_md_lines: 159
+  skill_md_bytes: 11976
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 97
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'swiftui-expert-skill' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (322 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (159 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (30d ago) (+7)"
+      - "Adoption: Strong ecosystem adoption (3,956 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3956
+    license: MIT
+    last_pushed_at: 2026-11-06T08:39:49Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

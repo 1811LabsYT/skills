@@ -1,0 +1,109 @@
+slug: interactive-explainers
+name: Interactive Web Explainers & Visual Demos
+pillar: education-learning
+subcategory: interactive-explainers
+lifecycle_stage: launch
+summary: Builds self-contained interactive HTML/React visual explainers, calculators, and hands-on
+  concept simulators that teach complex ideas visually.
+why_gold: Turns abstract technical or financial concepts into interactive playground explainers that
+  drive massive organic shares and learner retention.
+best_for: Building an interactive web explainer, ROI calculator, or visual concept simulator.
+tags:
+  - explainers
+  - interactive
+  - education
+  - prototypes
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: anthropics/skills
+  ref: main
+  path: skills/web-artifacts-builder
+  skill_file: skills/web-artifacts-builder/SKILL.md
+  pinned_sha: c82f95bc9d46711013adb11f692bcd915f559ce0
+  license: Apache-2.0
+  author: Anthropic
+  author_type: official
+install:
+  npx_skills: npx skills add anthropics/skills --skill web-artifacts-builder
+  manual_url: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/web-artifacts-builder
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:59.051Z
+  scanner_version: 2.0.0
+  content_sha256: 2e0ea9e954c91c40e956c6f6f2e70b6bbc7e984ecb432fb4fcc8a804b89ffca9
+  files_scanned: 4
+  skill_md_lines: 74
+  skill_md_bytes: 3087
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/bundle-artifact.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/init-artifact.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 83
+    grade: A
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 23
+      progressive_disclosure: 16
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'web-artifacts-builder' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (74 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (205,092 stars) (+7)"
+      - "Provenance: Open-source license (Complete terms in LICENSE.txt) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 205092
+    license: null
+    last_pushed_at: 2026-12-04T17:29:03Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

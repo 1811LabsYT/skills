@@ -1,0 +1,95 @@
+slug: anthropic-financial-statements
+name: Anthropic Financial Statements & Analysis
+pillar: data-finance-analytics
+subcategory: financial-modeling
+lifecycle_stage: scale
+summary: Prepare and interpret P&L, balance sheet, and cash flow statements with institutional discipline.
+why_gold: Official Anthropic finance skill covering three-statement linkages, margin waterfalls,
+  working-capital drivers, and executive commentary on financial performance.
+best_for: Finance operators, CFOs, and founders preparing clean P&L and board financial packets.
+tags:
+  - finance
+  - financial-statements
+  - p-and-l
+  - accounting
+  - anthropic
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: anthropics/knowledge-work-plugins
+  ref: main
+  path: finance/skills/financial-statements
+  skill_file: finance/skills/financial-statements/SKILL.md
+  pinned_sha: 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6
+  license: Apache-2.0
+  author: Anthropic
+  author_type: official
+install:
+  npx_skills: npx skills add anthropics/knowledge-work-plugins --skill financial-statements
+  manual_url: https://github.com/anthropics/knowledge-work-plugins/tree/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/finance/skills/financial-statements
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:41.023Z
+  scanner_version: 2.0.0
+  content_sha256: 46c6aefd310c02626418dd1765aa52d2a49cdf048f3f09cd258059d09d120907
+  files_scanned: 1
+  skill_md_lines: 336
+  skill_md_bytes: 14699
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 71
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 18
+      progressive_disclosure: 12
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'financial-statements' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (19 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (5 blocks) (+8)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Moderate SKILL.md budget (336 lines) (+6)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (37,676 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 37676
+    license: Apache-2.0
+    last_pushed_at: 2026-12-05T00:13:24Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

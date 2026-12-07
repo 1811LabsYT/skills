@@ -1,0 +1,100 @@
+slug: elevenlabs-realtime-voice
+name: ElevenLabs Official Realtime Voice & Audio
+pillar: video-audio-production
+subcategory: podcast-audio
+lifecycle_stage: create
+summary: Official ElevenLabs skill for low-latency realtime spoken voice streaming, browser audio
+  pipelines, and live conversational audio sessions.
+why_gold: Official ElevenLabs release (612+ stars) that passes full Stage 1 security checks while
+  covering real-time WebSocket audio and browser playback cleanly.
+best_for: Building real-time spoken voice interfaces, live narration streams, and browser audio
+  playback with ElevenLabs.
+tags:
+  - elevenlabs
+  - voice-ai
+  - audio
+  - realtime-speech
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: elevenlabs/skills
+  ref: main
+  path: realtime
+  skill_file: realtime/SKILL.md
+  pinned_sha: 2a0bc1b03965fc70e6ae1990ccb877da4e2187fe
+  license: MIT
+  author: ElevenLabs
+  author_type: official
+install:
+  npx_skills: npx skills add elevenlabs/skills --skill realtime
+  manual_url: https://github.com/elevenlabs/skills/tree/2a0bc1b03965fc70e6ae1990ccb877da4e2187fe/realtime
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:08.468Z
+  scanner_version: 2.0.0
+  content_sha256: 5b786fee6c5ba1a9a7baa63c748928af37a90d5a2317aa6c51c98e61d0fd098c
+  files_scanned: 3
+  skill_md_lines: 360
+  skill_md_bytes: 24064
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 32
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'realtime' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (20 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (14 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (360 lines) (+6)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Established adoption (612 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 612
+    license: MIT
+    last_pushed_at: 2026-12-04T20:54:12Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

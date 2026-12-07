@@ -1,0 +1,97 @@
+slug: competitor-profiling
+name: Competitor Battlecards & Messaging
+pillar: research-synthesis
+subcategory: competitor-intel
+lifecycle_stage: launch
+summary: Marketing-focused competitor profiling playbook for crafting honest 'vs' comparison pages,
+  win/loss narratives, and positioning statements.
+why_gold: Directly powers high-intent BOFU comparison pages ('Alternative to X') that convert
+  founders and teams actively evaluating tools.
+best_for: Writing competitor comparison pages, sales battlecards, or alternative-to landing page messaging.
+tags:
+  - competitors
+  - messaging
+  - alternative-pages
+  - gtm
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: coreyhaines31/marketingskills
+  ref: main
+  path: skills/competitor-profiling
+  skill_file: skills/competitor-profiling/SKILL.md
+  pinned_sha: 7f27586ad939437a79600c5643278073cdbc089d
+  license: MIT
+  author: Corey Haines
+  author_type: verified-community
+install:
+  npx_skills: npx skills add coreyhaines31/marketingskills --skill competitor-profiling
+  manual_url: https://github.com/coreyhaines31/marketingskills/tree/7f27586ad939437a79600c5643278073cdbc089d/skills/competitor-profiling
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:10.063Z
+  scanner_version: 2.0.0
+  content_sha256: 8bc003bb480d1ad774ba844ac0e48de2d28c806d902138afcb51e2e229156d8f
+  files_scanned: 4
+  skill_md_lines: 443
+  skill_md_bytes: 17396
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 84
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'competitor-profiling' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (40 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (15 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (443 lines) (+4)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (64,751 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 64751
+    license: MIT
+    last_pushed_at: 2026-12-06T11:04:09Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

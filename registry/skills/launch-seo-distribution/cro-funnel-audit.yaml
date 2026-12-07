@@ -1,0 +1,98 @@
+slug: cro-funnel-audit
+name: Conversion Rate Optimization (CRO) Teardown
+pillar: launch-seo-distribution
+subcategory: conversion-cro
+lifecycle_stage: launch
+summary: Systematic conversion teardown covering landing pages, signup friction, pricing tables,
+  upgrade paywalls, and checkout drop-offs.
+why_gold: Finds immediate 20 to 40% signup and paid-conversion wins without waiting for huge A/B
+  test traffic volumes.
+best_for: Auditing a landing page, signup flow, or pricing page for immediate conversion friction.
+tags:
+  - cro
+  - conversion
+  - onboarding
+  - paywalls
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: coreyhaines31/marketingskills
+  ref: main
+  path: skills/cro
+  skill_file: skills/cro/SKILL.md
+  pinned_sha: 7f27586ad939437a79600c5643278073cdbc089d
+  license: MIT
+  author: Corey Haines
+  author_type: verified-community
+install:
+  npx_skills: npx skills add coreyhaines31/marketingskills --skill cro
+  manual_url: https://github.com/coreyhaines31/marketingskills/tree/7f27586ad939437a79600c5643278073cdbc089d/skills/cro
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:40.883Z
+  scanner_version: 2.0.0
+  content_sha256: 5d97771d9a554c2b60afa582df06a04d7de1dccb59e79a40f4eaee64a94e485e
+  files_scanned: 4
+  skill_md_lines: 199
+  skill_md_bytes: 6815
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'cro' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (26 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (2 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (199 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (64,751 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 64751
+    license: MIT
+    last_pushed_at: 2026-12-06T11:04:09Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

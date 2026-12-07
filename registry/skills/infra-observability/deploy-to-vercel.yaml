@@ -1,0 +1,97 @@
+slug: deploy-to-vercel
+name: Deploy to Vercel
+pillar: infra-observability
+subcategory: cloud-deployment
+lifecycle_stage: launch
+summary: Official Vercel deployment workflow for zero-friction production and shareable preview
+  deployments directly from your workspace.
+why_gold: Streamlines going from local prototype to live HTTPS URL with clean framework detection
+  and build validation.
+best_for: Deploying Next.js, React, or full-stack web apps to Vercel.
+tags:
+  - vercel
+  - deployment
+  - hosting
+  - nextjs
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: vercel-labs/agent-skills
+  ref: main
+  path: skills/deploy-to-vercel
+  skill_file: skills/deploy-to-vercel/SKILL.md
+  pinned_sha: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+  license: MIT
+  author: Vercel Labs
+  author_type: official
+install:
+  npx_skills: npx skills add vercel-labs/agent-skills --skill deploy-to-vercel
+  manual_url: https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/deploy-to-vercel
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:46.907Z
+  scanner_version: 2.0.0
+  content_sha256: 706ef3d1b330253e3d1c6d15f644afd3e0240b1bd0325690c884a08a1a57cf5b
+  files_scanned: 1
+  skill_md_lines: 231
+  skill_md_bytes: 9721
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 81
+    grade: A
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 24
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'deploy-to-vercel' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (21 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (17 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (231 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (16d ago) (+7)"
+      - "Adoption: Flagship ecosystem adoption (35,534 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 35534
+    license: null
+    last_pushed_at: 2026-11-20T19:20:13Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,100 @@
+slug: impeccable-design-vocab
+name: Impeccable Design Vocabulary
+pillar: brand-ui-design
+subcategory: design-systems
+lifecycle_stage: create
+summary: Shared design steering vocabulary (polish, bolder, critique, audit) that lets builders give
+  precise creative direction and catch AI slop.
+why_gold: 122k+ GitHub stars, replaces vague "make it prettier" prompts with repeatable design
+  critique commands that actually elevate UI craft.
+best_for: Iterating on visual hierarchy, polish, and design-system coherence with crisp, repeatable
+  creative steering.
+tags:
+  - design-critique
+  - design-systems
+  - ui-craft
+  - anti-slop
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: pbakaus/impeccable
+  ref: main
+  path: plugin/skills/impeccable
+  skill_file: plugin/skills/impeccable/SKILL.md
+  pinned_sha: 2c8eadfe116fd49e53ac8bc7e0b90495758335e5
+  license: Apache-2.0
+  author: Paul Bakaus
+  author_type: independent
+install:
+  npx_skills: npx skills add pbakaus/impeccable --skill impeccable
+  manual_url: https://github.com/pbakaus/impeccable/tree/2c8eadfe116fd49e53ac8bc7e0b90495758335e5/plugin/skills/impeccable
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:56.421Z
+  scanner_version: 2.0.0
+  content_sha256: cfbd9891c612240bb700ed434bc1f0901863245f6baaaf30c8e019ee509b9285
+  files_scanned: 26
+  skill_md_lines: 90
+  skill_md_bytes: 12704
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 98
+    grade: S
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'impeccable' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (26 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (90 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (122,950 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 122950
+    license: Apache-2.0
+    last_pushed_at: 2026-12-06T18:08:32Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

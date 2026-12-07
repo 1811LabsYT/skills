@@ -1,0 +1,97 @@
+slug: figma-code-connect
+name: Figma Code Connect Mapping
+pillar: brand-ui-design
+subcategory: design-systems
+lifecycle_stage: create
+summary: Map Figma library components to live repository components with official Code Connect bindings.
+why_gold: Official Figma skill for authoring and maintaining Code Connect mappings so agents and
+  engineers pull exact production component APIs directly from Figma frames.
+best_for: Design system teams keeping Figma component libraries synchronized with production React codebases.
+tags:
+  - figma
+  - code-connect
+  - design-systems
+  - component-library
+  - mcp
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: figma/mcp-server-guide
+  ref: main
+  path: skills/figma-code-connect
+  skill_file: skills/figma-code-connect/SKILL.md
+  pinned_sha: 32148902b8b40873145127839ed5bd8df8d48e4f
+  license: Unknown
+  author: Figma
+  author_type: official
+install:
+  npx_skills: npx skills add figma/mcp-server-guide --skill figma-code-connect
+  manual_url: https://github.com/figma/mcp-server-guide/tree/32148902b8b40873145127839ed5bd8df8d48e4f/skills/figma-code-connect
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:50.055Z
+  scanner_version: 2.0.0
+  content_sha256: 4568bf72f7d9bbfa36caaf80d1c20a9ccb9ddc1c2e67e36815495a946dc09483
+  files_scanned: 3
+  skill_md_lines: 529
+  skill_md_bytes: 26669
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 86
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'figma-code-connect' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (27 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (94 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (529 lines) (+4)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Established adoption (2,480 stars) (+5)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2480
+    license: null
+    last_pushed_at: 2026-12-03T14:28:26Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

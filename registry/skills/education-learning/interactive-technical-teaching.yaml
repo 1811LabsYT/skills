@@ -1,0 +1,98 @@
+slug: interactive-technical-teaching
+name: Interactive Technical Teaching (Matt Pocock)
+pillar: education-learning
+subcategory: coaching-mentorship
+lifecycle_stage: launch
+summary: Teach complex programming concepts through progressive mental models, exercises, and
+  Socratic feedback.
+why_gold: Matt Pocock's 1M+ install pedagogy skill turning AI agents into structured technical
+  mentors instead of answer-dumping code generators.
+best_for: Educators, DevRel engineers, and self-learners mastering unfamiliar technical stacks.
+tags:
+  - teaching
+  - mentorship
+  - education
+  - learning
+  - pedagogy
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mattpocock/skills
+  ref: main
+  path: skills/productivity/teach
+  skill_file: skills/productivity/teach/SKILL.md
+  pinned_sha: 3e16bfae7f8810fc16e49adce5e7fe0773c79762
+  license: MIT
+  author: Matt Pocock
+  author_type: verified-community
+install:
+  npx_skills: npx skills add mattpocock/skills --skill teach
+  manual_url: https://github.com/mattpocock/skills/tree/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/productivity/teach
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T07:31:08.826Z
+  scanner_version: 2.0.0
+  content_sha256: fb336d46e0bffceff0c742a2edd2438a44c840667171789055bb4c19ef14e22d
+  files_scanned: 5
+  skill_md_lines: 141
+  skill_md_bytes: 9733
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 85
+    grade: A
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 24
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'teach' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (12 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (3 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (141 lines) (+8)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (341,492 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 341492
+    license: MIT
+    last_pushed_at: 2026-12-06T19:35:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

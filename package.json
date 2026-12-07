@@ -1,0 +1,33 @@
+{
+  "name": "@1811labs/builderkit-skills",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "description": "BuilderKit Skills: Open-source, security-gated, SHA-pinned directory of vetted SKILL.md agent skills scored on Rubric v2.0.",
+  "homepage": "https://builderkit.ai/skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1811LabsYT/skills.git"
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "vet": "tsx scripts/vet-registry.ts --write",
+    "vet:check": "tsx scripts/vet-registry.ts --check",
+    "vet:offline": "tsx scripts/vet-registry.ts --check --offline",
+    "check:upstream": "tsx scripts/check-upstream.ts",
+    "build:index": "tsx scripts/build-index.ts",
+    "test:scripts": "tsx --test scripts/__tests__/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "verify": "npm run typecheck && npm run test:scripts && npm run vet:offline && npm run build:index"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

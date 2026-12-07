@@ -1,0 +1,99 @@
+slug: semgrep-llm-security
+name: Semgrep Official LLM & AI App Security
+pillar: security-hardening
+subcategory: threat-modeling
+lifecycle_stage: harden
+summary: Official Semgrep playbook for auditing AI apps against prompt injection, insecure tool
+  execution, data leakage, and OWASP LLM Top 10.
+why_gold: Official AI-specific security skill covering modern LLM attack surfaces that traditional
+  web AppSec scanners completely miss.
+best_for: Hardening AI agents, RAG pipelines, and LLM tool calls against prompt injection and data
+  exfiltration.
+tags:
+  - semgrep
+  - llm-security
+  - owasp-llm
+  - ai-safety
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: semgrep/skills
+  ref: main
+  path: skills/llm-security
+  skill_file: skills/llm-security/SKILL.md
+  pinned_sha: 68177b8830f96cd9d10dacbb14dde2566360503d
+  license: MIT
+  author: Semgrep
+  author_type: official
+install:
+  npx_skills: npx skills add semgrep/skills --skill llm-security
+  manual_url: https://github.com/semgrep/skills/tree/68177b8830f96cd9d10dacbb14dde2566360503d/skills/llm-security
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:41.395Z
+  scanner_version: 2.0.0
+  content_sha256: 5dc192e6f1d33ebd9eff3a369069aeb3245496392c5bbf0ab160a48f62c5aeb1
+  files_scanned: 14
+  skill_md_lines: 81
+  skill_md_bytes: 5121
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 15
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'llm-security' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (163 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (81 lines) (+8)"
+      - "Context: Deep modular disclosure (13 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (25d ago) (+7)"
+      - "Adoption: Proven community adoption (355 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 355
+    license: null
+    last_pushed_at: 2026-11-11T00:31:33Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

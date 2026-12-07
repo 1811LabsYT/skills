@@ -1,0 +1,100 @@
+slug: diagram-design-editorial
+name: Editorial Diagram Design (54 Types)
+pillar: visual-assets-diagrams
+subcategory: architecture-diagrams
+lifecycle_stage: launch
+summary: Editorial diagramming system with 54 distinct layouts rendered as clean, self-contained
+  HTML + SVG with zero Mermaid clutter.
+why_gold: 79k+ GitHub stars, elevates essays, strategy docs, and decks with publication-grade
+  typography and crisp geometric clarity.
+best_for: Creating New York Times / Stripe-caliber editorial diagrams, frameworks, and visual
+  explainers in HTML+SVG.
+tags:
+  - editorial-diagrams
+  - svg
+  - visual-storytelling
+  - infographics
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: cathrynlavery/diagram-design
+  ref: main
+  path: skills/diagram-design
+  skill_file: skills/diagram-design/SKILL.md
+  pinned_sha: d493a68c765801dc4dd656f023d30534df41f51a
+  license: MIT
+  author: Cathryn Lavery
+  author_type: independent
+install:
+  npx_skills: npx skills add cathrynlavery/diagram-design --skill diagram-design
+  manual_url: https://github.com/cathrynlavery/diagram-design/tree/d493a68c765801dc4dd656f023d30534df41f51a/skills/diagram-design
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:56.659Z
+  scanner_version: 2.0.0
+  content_sha256: cf7e85734666adefd317849382be69b6e3bcd981b41271af5a8cd88cdc4d1062
+  files_scanned: 26
+  skill_md_lines: 404
+  skill_md_bytes: 36120
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 96
+    grade: S
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'diagram-design' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (24 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (142 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (404 lines) (+6)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (79,860 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 79860
+    license: MIT
+    last_pushed_at: 2026-12-06T17:35:54Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

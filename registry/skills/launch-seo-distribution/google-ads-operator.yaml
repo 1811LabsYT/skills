@@ -1,0 +1,97 @@
+slug: google-ads-operator
+name: Google Ads Search, PMax & Shopping
+pillar: launch-seo-distribution
+subcategory: paid-ads-creative
+lifecycle_stage: scale
+summary: Structured Google Ads playbook for Search, Performance Max, and Shopping campaigns covering
+  match types, negative keyword hygiene, and Quality Score.
+why_gold: 11.5k+ star paid-media suite that eliminates broad-match bleed and PMax cannibalization
+  with deterministic account audit rules.
+best_for: Building and auditing high-intent Google Search, Performance Max, and Shopping campaigns
+  without wasting ad spend.
+tags:
+  - google-ads
+  - pmax
+  - search-ads
+  - paid-media
+  - ppc
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: AgriciDaniel/claude-ads
+  ref: main
+  path: plugins/paid-ads/skills/ads-google
+  skill_file: plugins/paid-ads/skills/ads-google/SKILL.md
+  pinned_sha: 660b53340df3a0fb58347d3b4ea5bd4feff3145b
+  license: MIT
+  author: Daniel Agrici
+  author_type: independent
+install:
+  npx_skills: npx skills add AgriciDaniel/claude-ads --skill ads-google
+  manual_url: https://github.com/AgriciDaniel/claude-ads/tree/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads/skills/ads-google
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:43.243Z
+  scanner_version: 2.0.0
+  content_sha256: dfc5b64ae26955286859a173a2225b601c3254949e86b20e2a3bf904a25c057f
+  files_scanned: 1
+  skill_md_lines: 57
+  skill_md_bytes: 3390
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 72
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 19
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'ads-google' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (57 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (11,586 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 11586
+    license: MIT
+    last_pushed_at: 2026-12-02T00:01:44Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

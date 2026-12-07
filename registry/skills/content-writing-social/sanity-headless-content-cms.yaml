@@ -1,0 +1,97 @@
+slug: sanity-headless-content-cms
+name: Sanity Official Headless CMS & Content Modeling
+pillar: content-writing-social
+subcategory: long-form-content
+lifecycle_stage: scale
+summary: Official Sanity toolkit for structured content schemas, Portable Text, editorial workflows,
+  and multi-channel publishing across web and mobile.
+why_gold: Official Sanity release keeping editorial CMS schemas clean and queryable across blogs,
+  landing pages, and docs.
+best_for: Modeling structured headless CMS content, blogs, and multi-channel editorial pipelines with Sanity.
+tags:
+  - sanity
+  - cms
+  - content-modeling
+  - publishing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: sanity-io/agent-toolkit
+  ref: main
+  path: skills/content-modeling-best-practices
+  skill_file: skills/content-modeling-best-practices/SKILL.md
+  pinned_sha: c4ab758a3aaff34052a8d50efd064127a6c3cc1e
+  license: MIT
+  author: Sanity
+  author_type: official
+install:
+  npx_skills: npx skills add sanity-io/agent-toolkit --skill content-modeling-best-practices
+  manual_url: https://github.com/sanity-io/agent-toolkit/tree/c4ab758a3aaff34052a8d50efd064127a6c3cc1e/skills/content-modeling-best-practices
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:30.267Z
+  scanner_version: 2.0.0
+  content_sha256: 084b6a25ba7db13d8a7a12498ac3937b0056ab4e803aed78b66b5d342c7d00ba
+  files_scanned: 5
+  skill_md_lines: 33
+  skill_md_bytes: 1865
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 82
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 27
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'content-modeling-best-practices' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (16 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Compact SKILL.md (33 lines) (+5)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Proven community adoption (203 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 203
+    license: MIT
+    last_pushed_at: 2026-12-04T20:11:38Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

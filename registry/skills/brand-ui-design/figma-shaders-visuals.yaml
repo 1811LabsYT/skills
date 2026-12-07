@@ -1,0 +1,96 @@
+slug: figma-shaders-visuals
+name: Figma Shaders & Creative Visuals
+pillar: brand-ui-design
+subcategory: ui-design
+lifecycle_stage: create
+summary: Craft custom WebGL/GLSL shaders and procedural surface effects inspired by Figma designs.
+why_gold: Official Figma guide for translating layered gradients, glass refraction, grain, and
+  procedural visual effects into performant GPU shaders.
+best_for: Creative developers adding tactile shader backgrounds and bespoke visual surfaces to web apps.
+tags:
+  - figma
+  - shaders
+  - glsl
+  - webgl
+  - creative-coding
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: figma/mcp-server-guide
+  ref: main
+  path: skills/figma-shaders
+  skill_file: skills/figma-shaders/SKILL.md
+  pinned_sha: 32148902b8b40873145127839ed5bd8df8d48e4f
+  license: Unknown
+  author: Figma
+  author_type: official
+install:
+  npx_skills: npx skills add figma/mcp-server-guide --skill figma-shaders
+  manual_url: https://github.com/figma/mcp-server-guide/tree/32148902b8b40873145127839ed5bd8df8d48e4f/skills/figma-shaders
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:51.884Z
+  scanner_version: 2.0.0
+  content_sha256: 80ed959ba01071ccd5848f6a38c87f3c982c8df4d69929fd3bb44d936806e71a
+  files_scanned: 2
+  skill_md_lines: 66
+  skill_md_bytes: 6292
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 83
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'figma-shaders' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (6 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (66 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Established adoption (2,480 stars) (+5)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2480
+    license: null
+    last_pushed_at: 2026-12-03T14:28:26Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,99 @@
+slug: semgrep-code-security
+name: Semgrep Official AppSec Code Scanner
+pillar: security-hardening
+subcategory: appsec-audits
+lifecycle_stage: harden
+summary: Official Semgrep workflow for scanning codebases against OWASP Top 10 rules, writing custom
+  rules, and fixing verified findings cleanly.
+why_gold: Official Semgrep release giving developers fast, low-noise static security scanning right
+  inside their coding agent loop.
+best_for: Running Semgrep SAST scans for OWASP Top 10 bugs, SQLi, XSS, and insecure auth before merging code.
+tags:
+  - semgrep
+  - owasp
+  - sast
+  - appsec
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: semgrep/skills
+  ref: main
+  path: skills/code-security
+  skill_file: skills/code-security/SKILL.md
+  pinned_sha: 68177b8830f96cd9d10dacbb14dde2566360503d
+  license: MIT
+  author: Semgrep
+  author_type: official
+install:
+  npx_skills: npx skills add semgrep/skills --skill code-security
+  manual_url: https://github.com/semgrep/skills/tree/68177b8830f96cd9d10dacbb14dde2566360503d/skills/code-security
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:39.994Z
+  scanner_version: 2.0.0
+  content_sha256: bc5aa8ab68b168be6e14dd9d9635f98e4c566d9060514174ced509deaa0e8db5
+  files_scanned: 26
+  skill_md_lines: 83
+  skill_md_bytes: 5001
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 95
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 15
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'code-security' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (619 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (83 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (25d ago) (+7)"
+      - "Adoption: Proven community adoption (355 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 355
+    license: null
+    last_pushed_at: 2026-11-11T00:31:33Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

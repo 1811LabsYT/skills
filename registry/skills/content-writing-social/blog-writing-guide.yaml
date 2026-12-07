@@ -1,0 +1,96 @@
+slug: blog-writing-guide
+name: Engineering Blog & Product Announcement Guide
+pillar: content-writing-social
+subcategory: long-form-content
+lifecycle_stage: launch
+summary: Sentry's battle-tested editorial playbook for developer product announcements, postmortems,
+  and technical blog posts that respect readers' time.
+why_gold: Keeps release blogs concrete, developer-credible, and free of corporate marketing fluff.
+best_for: Writing a product release blog post, technical deep dive, or transparent incident postmortem.
+tags:
+  - blog
+  - changelog
+  - product-marketing
+  - writing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: getsentry/skills
+  ref: main
+  path: skills/blog-writing-guide
+  skill_file: skills/blog-writing-guide/SKILL.md
+  pinned_sha: a582c51ee29d0f35e6ac321340796f77d43da733
+  license: Apache-2.0
+  author: Sentry
+  author_type: official
+install:
+  npx_skills: npx skills add getsentry/skills --skill blog-writing-guide
+  manual_url: https://github.com/getsentry/skills/tree/a582c51ee29d0f35e6ac321340796f77d43da733/skills/blog-writing-guide
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:20.518Z
+  scanner_version: 2.0.0
+  content_sha256: 6ca8a36d00d236c23d0ec774c5d33b8af66b86c6b08d30f63999978838f7e89b
+  files_scanned: 1
+  skill_md_lines: 216
+  skill_md_bytes: 12004
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 75
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 22
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'blog-writing-guide' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (16 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich structured examples & templates (4 sections) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (216 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (22d ago) (+7)"
+      - "Adoption: Established adoption (1,229 stars) (+5)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 1229
+    license: Apache-2.0
+    last_pushed_at: 2026-11-14T19:39:01Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

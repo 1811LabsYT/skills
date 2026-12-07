@@ -1,0 +1,104 @@
+slug: figma-design-system-rules
+name: Figma Design System Rules
+pillar: brand-ui-design
+subcategory: design-systems
+lifecycle_stage: create
+summary: Generates repository-level design system rules from Figma files so AI coding agents
+  faithfully map components, tokens, and styles to code.
+why_gold: Ideal for founders collaborating with a freelance designer in Figma, keeps generated React
+  components locked to real Figma tokens.
+best_for: When your source of truth for design tokens and components lives in Figma.
+tags:
+  - figma
+  - design-systems
+  - code-connect
+  - tokens
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: openai/skills
+  ref: main
+  path: skills/.curated/figma-create-design-system-rules
+  skill_file: skills/.curated/figma-create-design-system-rules/SKILL.md
+  pinned_sha: 49f948faa9258a0c61caceaf225e179651397431
+  license: Apache-2.0
+  author: OpenAI Curated
+  author_type: verified-community
+install:
+  npx_skills: npx skills add openai/skills --skill figma-create-design-system-rules
+  manual_url: https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-create-design-system-rules
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:50.781Z
+  scanner_version: 2.0.0
+  content_sha256: 484b40fe1ec7a8d5ef361af39a42d6fc4affa4fc91fbe9a4f7b413828d4af206
+  files_scanned: 5
+  skill_md_lines: 538
+  skill_md_bytes: 18221
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/check_agents_md.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 16
+      safety_hygiene: 9
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'figma-create-design-system-rules' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (54 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (20 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (538 lines) (+4)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 60 days (39d ago) (+5)"
+      - "Adoption: Flagship ecosystem adoption (29,348 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 29348
+    license: null
+    last_pushed_at: 2026-10-28T17:31:41Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

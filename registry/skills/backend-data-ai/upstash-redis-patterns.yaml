@@ -1,0 +1,97 @@
+slug: upstash-redis-patterns
+name: Upstash Official Serverless Redis Patterns
+pillar: backend-data-ai
+subcategory: databases-sql
+lifecycle_stage: scale
+summary: Official Upstash playbook for HTTP-based serverless Redis caching, TTL strategies,
+  pipelining, atomic counters, and edge state.
+why_gold: Official Upstash maintainer skill built for serverless and edge runtimes where traditional
+  TCP Redis pools break down.
+best_for: Adding fast serverless Redis caching, session storage, and edge state with Upstash.
+tags:
+  - upstash
+  - redis
+  - caching
+  - serverless
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: upstash/skills
+  ref: main
+  path: claude-plugin/skills/redis-best-practices
+  skill_file: claude-plugin/skills/redis-best-practices/SKILL.md
+  pinned_sha: 31f46f73d73a65e960f398d0d990096f952131aa
+  license: MIT
+  author: Upstash
+  author_type: official
+install:
+  npx_skills: npx skills add upstash/skills --skill redis-best-practices
+  manual_url: https://github.com/upstash/skills/tree/31f46f73d73a65e960f398d0d990096f952131aa/claude-plugin/skills/redis-best-practices
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:08:36.857Z
+  scanner_version: 2.0.0
+  content_sha256: 6bf8ece5d00077da897ec5924bcddd8034097bb48ff09ef087a850e9cb50a061
+  files_scanned: 1
+  skill_md_lines: 199
+  skill_md_bytes: 19702
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 71
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 19
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 15
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'redis-best-practices' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (11 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (199 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Early adoption (37 stars) (+2)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 37
+    license: MIT
+    last_pushed_at: 2026-12-06T12:37:38Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

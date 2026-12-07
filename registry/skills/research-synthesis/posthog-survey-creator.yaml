@@ -1,0 +1,99 @@
+slug: posthog-survey-creator
+name: PostHog In-App User Surveys
+pillar: research-synthesis
+subcategory: user-research
+lifecycle_stage: create
+summary: Launch targeted in-product PostHog surveys to capture PMF, NPS, and churn reasons at the
+  right moment.
+why_gold: Official PostHog skill for designing concise behavioral surveys with cohort targeting,
+  display triggers, and structured analysis of open-ended product feedback.
+best_for: Product teams collecting contextual in-app feedback and PMF signals with PostHog.
+tags:
+  - posthog
+  - surveys
+  - user-research
+  - nps
+  - product-feedback
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: PostHog/skills
+  ref: main
+  path: skills/team/customer-success/posthog-survey-creator
+  skill_file: skills/team/customer-success/posthog-survey-creator/SKILL.md
+  pinned_sha: a80f5e937ace812731674bc5be1ffc3d6e080db6
+  license: MIT
+  author: PostHog
+  author_type: official
+install:
+  npx_skills: npx skills add PostHog/skills --skill posthog-survey-creator
+  manual_url: https://github.com/PostHog/skills/tree/a80f5e937ace812731674bc5be1ffc3d6e080db6/skills/team/customer-success/posthog-survey-creator
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:16.497Z
+  scanner_version: 2.0.0
+  content_sha256: af828eea78057486d83598536c98df773d02b4c53f3ebd4dd52f67c38e8d4c52
+  files_scanned: 4
+  skill_md_lines: 414
+  skill_md_bytes: 11427
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 85
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'posthog-survey-creator' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (20 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (61 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (414 lines) (+6)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Growing adoption (82 stars) (+3)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 82
+    license: MIT
+    last_pushed_at: 2026-12-03T05:20:33Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

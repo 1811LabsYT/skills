@@ -1,0 +1,98 @@
+slug: otel-semantic-conventions
+name: OpenTelemetry Semantic Conventions
+pillar: infra-observability
+subcategory: observability-otel
+lifecycle_stage: scale
+summary: Ensures HTTP, database, queue, and LLM spans follow official OpenTelemetry naming
+  conventions so dashboards and alerts work out-of-the-box.
+why_gold: Keeps telemetry clean and queryable as your product grows instead of creating an
+  unsearchable soup of inconsistent log keys.
+best_for: Standardizing span/metric attribute names across HTTP, DB, and AI calls.
+tags:
+  - opentelemetry
+  - telemetry-schema
+  - observability
+  - standards
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: dash0hq/agent-skills
+  ref: main
+  path: skills/otel-semantic-conventions
+  skill_file: skills/otel-semantic-conventions/SKILL.md
+  pinned_sha: 845df26b4c740839442050c99f6739bedcaec3e0
+  license: Apache-2.0
+  author: Dash0 (OpenTelemetry)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add dash0hq/agent-skills --skill otel-semantic-conventions
+  manual_url: https://github.com/dash0hq/agent-skills/tree/845df26b4c740839442050c99f6739bedcaec3e0/skills/otel-semantic-conventions
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:00.422Z
+  scanner_version: 2.0.0
+  content_sha256: 834e90b7aca42401140ccbd6322ccc5c5ca0f72d161ca7424dda39a818353be0
+  files_scanned: 4
+  skill_md_lines: 79
+  skill_md_bytes: 5100
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'otel-semantic-conventions' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (15 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (3 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (79 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Growing adoption (104 stars) (+3)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 104
+    license: Apache-2.0
+    last_pushed_at: 2026-12-03T17:18:14Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

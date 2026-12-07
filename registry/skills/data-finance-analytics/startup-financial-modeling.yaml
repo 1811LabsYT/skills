@@ -1,0 +1,97 @@
+slug: startup-financial-modeling
+name: Startup Financial Modeling & Unit Economics
+pillar: data-finance-analytics
+subcategory: financial-modeling
+lifecycle_stage: scale
+summary: Community financial-modeling playbook covering 3-statement projections, SaaS MRR/ARR
+  cohorts, CAC/LTV, burn rate, and scenario sensitivity.
+why_gold: Helps founders and finance operators build investor-grade financial models that actually
+  tie revenue drivers to headcount and cash runway.
+best_for: Building a startup operating model, SaaS cohort forecast, or fundraising financial projection.
+tags:
+  - financial-modeling
+  - saas-metrics
+  - runway
+  - unit-economics
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: wshobson/agents
+  ref: main
+  path: plugins/startup-business-analyst/skills/startup-financial-modeling
+  skill_file: plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md
+  pinned_sha: e66c24f24d475dff3d34cc3042038b4003ced44e
+  license: MIT
+  author: Seth Hobson (wshobson)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add wshobson/agents --skill startup-financial-modeling
+  manual_url: https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/startup-business-analyst/skills/startup-financial-modeling
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:57.727Z
+  scanner_version: 2.0.0
+  content_sha256: f118f197eed785c8823d0342120bfb3e46b7eb58013587cd4911ad957c9d6064
+  files_scanned: 2
+  skill_md_lines: 329
+  skill_md_bytes: 7735
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 86
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 13
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'startup-financial-modeling' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (22 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (9 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (329 lines) (+6)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (43,279 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 43279
+    license: MIT
+    last_pushed_at: 2026-12-02T15:11:02Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

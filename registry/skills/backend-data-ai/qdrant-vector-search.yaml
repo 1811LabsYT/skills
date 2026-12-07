@@ -1,0 +1,95 @@
+slug: qdrant-vector-search
+name: Qdrant Official Vector Database & Hybrid Search
+pillar: backend-data-ai
+subcategory: rag-agents
+lifecycle_stage: scale
+summary: Official Qdrant advisor for collection configuration, quantization, payload filtering,
+  dense+sparse hybrid search, and RAG scaling.
+why_gold: Official Qdrant release (271+ stars) covering memory-efficient binary/scalar quantization
+  and filtered vector search at scale.
+best_for: Architecting fast vector search, hybrid dense+BM25 retrieval, and filtered RAG on Qdrant.
+tags:
+  - qdrant
+  - vector-db
+  - nosql
+  - rag
+  - hybrid-search
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: qdrant/skills
+  ref: main
+  path: plugins/qdrant-advisor/skills/qdrant-advisor
+  skill_file: plugins/qdrant-advisor/skills/qdrant-advisor/SKILL.md
+  pinned_sha: 1611c064bb5274ca52ea608401a89452bdb3ab13
+  license: Apache-2.0
+  author: Qdrant
+  author_type: official
+install:
+  npx_skills: npx skills add qdrant/skills --skill qdrant-advisor
+  manual_url: https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/plugins/qdrant-advisor/skills/qdrant-advisor
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:08:30.733Z
+  scanner_version: 2.0.0
+  content_sha256: 802e8fdd163f4eb4f3dd2305f40085461cb71cea98703ec206353166c4ca54e2
+  files_scanned: 1
+  skill_md_lines: 79
+  skill_md_bytes: 7730
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 68
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 16
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'qdrant-advisor' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (11 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (79 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Proven community adoption (271 stars) (+4)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 271
+    license: Apache-2.0
+    last_pushed_at: 2026-12-04T14:25:15Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

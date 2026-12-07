@@ -1,0 +1,99 @@
+slug: cloudflare-wrangler-cli
+name: Cloudflare Wrangler CLI & Deployments
+pillar: infra-observability
+subcategory: cloud-deployment
+lifecycle_stage: launch
+summary: Official Wrangler CLI workflow covering wrangler.jsonc config, local dev emulation,
+  secrets, preview URLs, tail logs, and production rollouts.
+why_gold: Official Cloudflare CLI manual that keeps Wrangler configs modern (jsonc), secrets safe,
+  and preview deployments predictable.
+best_for: Managing Cloudflare Workers deployments, wrangler.jsonc configs, secrets, and local
+  emulation via Wrangler CLI.
+tags:
+  - cloudflare
+  - wrangler
+  - cli
+  - deployment
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: cloudflare/skills
+  ref: main
+  path: skills/wrangler
+  skill_file: skills/wrangler/SKILL.md
+  pinned_sha: 47dfc2ce969bf62acf8bc231198ade4bb02712e0
+  license: Apache-2.0
+  author: Cloudflare
+  author_type: official
+install:
+  npx_skills: npx skills add cloudflare/skills --skill wrangler
+  manual_url: https://github.com/cloudflare/skills/tree/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/wrangler
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:46.536Z
+  scanner_version: 2.0.0
+  content_sha256: 35eb11d732bfd13e3a8b7a5189fee43c1d581657ff87dc98da2b48700ea395ab
+  files_scanned: 2
+  skill_md_lines: 76
+  skill_md_bytes: 11813
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 32
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'wrangler' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (76 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,607 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3607
+    license: Apache-2.0
+    last_pushed_at: 2026-12-02T22:39:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

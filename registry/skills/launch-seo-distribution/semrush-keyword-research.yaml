@@ -1,0 +1,99 @@
+slug: semrush-keyword-research
+name: Semrush Official Keyword & Intent Research
+pillar: launch-seo-distribution
+subcategory: seo-ai-search
+lifecycle_stage: launch
+summary: Official Semrush skill for mapping search intent, keyword clusters, commercial difficulty,
+  and SERP opportunity sizing.
+why_gold: Official Semrush org release bringing structured keyword clustering and buyer-intent
+  classification directly into agent workflows.
+best_for: Running Semrush keyword research, search-intent clustering, and organic topic prioritization.
+tags:
+  - semrush
+  - seo
+  - keywords
+  - search-intent
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: semrush/skills
+  ref: main
+  path: keyword-research
+  skill_file: keyword-research/SKILL.md
+  pinned_sha: 019ab369403c0e816707edae6194fa3bb47dfcd0
+  license: Apache-2.0
+  author: Semrush
+  author_type: official
+install:
+  npx_skills: npx skills add semrush/skills --skill keyword-research
+  manual_url: https://github.com/semrush/skills/tree/019ab369403c0e816707edae6194fa3bb47dfcd0/keyword-research
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:51.973Z
+  scanner_version: 2.0.0
+  content_sha256: 80d4886c95ddc347c3b8ac50892d71bd16828e63750a52f8169d80e5e93da9c1
+  files_scanned: 1
+  skill_md_lines: 259
+  skill_md_bytes: 20932
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 79
+    grade: A
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 27
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 11
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'keyword-research' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (21 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (259 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (47d ago) (+5)"
+      - "Adoption: Early adoption (16 stars) (+2)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 16
+    license: Apache-2.0
+    last_pushed_at: 2026-10-20T13:58:43Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

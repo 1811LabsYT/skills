@@ -1,0 +1,97 @@
+slug: browser-use-automation
+name: Browser Use Autonomous Web Agents
+pillar: testing-qa
+subcategory: browser-e2e-qa
+lifecycle_stage: harden
+summary: Orchestrate multi-step browser tasks, form workflows, and autonomous web QA with Browser Use.
+why_gold: Official skill from the 122k+ star Browser Use repo covering resilient DOM interaction,
+  session persistence, and structured extraction.
+best_for: AI builders and automation engineers running reliable browser-based web agent workflows.
+tags:
+  - browser-use
+  - web-agents
+  - browser-automation
+  - qa
+  - scraping
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: browser-use/browser-use
+  ref: main
+  path: skills/browser-use
+  skill_file: skills/browser-use/SKILL.md
+  pinned_sha: 51b3cf3062e88fb3aec5223ef8ec6e47bf58dac9
+  license: MIT
+  author: Browser Use
+  author_type: official
+install:
+  npx_skills: npx skills add browser-use/browser-use --skill browser-use
+  manual_url: https://github.com/browser-use/browser-use/tree/51b3cf3062e88fb3aec5223ef8ec6e47bf58dac9/skills/browser-use
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T07:31:35.580Z
+  scanner_version: 2.0.0
+  content_sha256: 73aa22f6e203915191f4ca85d6df15a632551061d9afef74a320bc5ca06320d8
+  files_scanned: 1
+  skill_md_lines: 166
+  skill_md_bytes: 10896
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 79
+    grade: A
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 22
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'browser-use' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (3 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (166 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (122,926 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 122926
+    license: MIT
+    last_pushed_at: 2026-12-07T05:26:20Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

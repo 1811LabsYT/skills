@@ -1,0 +1,98 @@
+slug: json-canvas-diagrams
+name: JSON Canvas & Visual Mind Maps
+pillar: visual-assets-diagrams
+subcategory: architecture-diagrams
+lifecycle_stage: create
+summary: Official JSON Canvas skill by Obsidian's CEO for generating open-format spatial diagrams,
+  concept boards, and node-and-edge canvases.
+why_gold: Creates portable, editable infinite-canvas visual boards that open natively in Obsidian
+  and any JSON Canvas compatible editor.
+best_for: Generating editable spatial mind maps, concept boards, or Obsidian `.canvas` files.
+tags:
+  - json-canvas
+  - mind-maps
+  - obsidian
+  - diagrams
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: kepano/obsidian-skills
+  ref: main
+  path: plugins/obsidian/skills/json-canvas
+  skill_file: plugins/obsidian/skills/json-canvas/SKILL.md
+  pinned_sha: 9c9560a870fd490b0e1a847f2c8401a50e2d931d
+  license: MIT
+  author: Steph Ango (kepano)
+  author_type: independent
+install:
+  npx_skills: npx skills add kepano/obsidian-skills --skill json-canvas
+  manual_url: https://github.com/kepano/obsidian-skills/tree/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/json-canvas
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:14:04.201Z
+  scanner_version: 2.0.0
+  content_sha256: 1013d90ae2f13510f0c5c921227c4cc5916e40cd02c42e393ef0046d0a68c844
+  files_scanned: 2
+  skill_md_lines: 254
+  skill_md_bytes: 8748
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 93
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'json-canvas' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (20 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (11 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (254 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (10d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (56,735 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 56735
+    license: MIT
+    last_pushed_at: 2026-11-26T17:50:16Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

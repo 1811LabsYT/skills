@@ -1,0 +1,108 @@
+slug: shopify-profit-margin-calc
+name: Shopify Unit Economics & Margin Modeler
+pillar: data-finance-analytics
+subcategory: financial-modeling
+lifecycle_stage: scale
+summary: Models true Shopify store profitability across COGS, payment fees, shipping, returns, CAC,
+  and discount tiers.
+why_gold: 1.6k+ star e-commerce suite that keeps Shopify founders from scaling unprofitable SKUs
+  when ad costs and return rates fluctuate.
+best_for: Calculating real Shopify contribution margins, break-even ROAS, and SKU-level
+  profitability before scaling ads.
+tags:
+  - shopify
+  - ecommerce
+  - unit-economics
+  - margins
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: nexscope-ai/eCommerce-Skills
+  ref: main
+  path: profit-margin-calculator/profit-margin-calculator-shopify
+  skill_file: profit-margin-calculator/profit-margin-calculator-shopify/SKILL.md
+  pinned_sha: 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a
+  license: MIT
+  author: Nexscope AI
+  author_type: verified-community
+install:
+  npx_skills: npx skills add nexscope-ai/eCommerce-Skills --skill profit-margin-calculator-shopify
+  manual_url: https://github.com/nexscope-ai/eCommerce-Skills/tree/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/profit-margin-calculator/profit-margin-calculator-shopify
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:55.781Z
+  scanner_version: 2.0.0
+  content_sha256: cf72d91e47402de9ba5c83dd8e4202d165108d38efd555eaaac65aeddf428df4
+  files_scanned: 3
+  skill_md_lines: 105
+  skill_md_bytes: 4001
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/calculator.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: tests/test_documented_example.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 19
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'profit-margin-calculator-shopify' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Rich executable examples (4 blocks) (+8)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (105 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Established adoption (1,638 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 1638
+    license: MIT
+    last_pushed_at: 2026-12-04T08:12:58Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

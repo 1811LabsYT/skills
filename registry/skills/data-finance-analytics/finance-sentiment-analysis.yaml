@@ -1,0 +1,98 @@
+slug: finance-sentiment-analysis
+name: Market & Equity Sentiment Research
+pillar: data-finance-analytics
+subcategory: market-earnings-research
+lifecycle_stage: scale
+summary: Structured equity and market sentiment workflow combining news catalysts, filings, and
+  institutional data signals for financial analysis.
+why_gold: 3.6k+ stars from an 11-year GitHub veteran with 6.3k followers, brings disciplined
+  evidence structure to market research.
+best_for: Synthesizing market sentiment, earnings catalysts, and public-company news signals with
+  clear source attribution.
+tags:
+  - finance
+  - equities
+  - sentiment
+  - market-research
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: himself65/finance-skills
+  ref: main
+  path: plugins/data-providers/skills/finance-sentiment
+  skill_file: plugins/data-providers/skills/finance-sentiment/SKILL.md
+  pinned_sha: a0850786e72aa23b92862f9f1635b0de506fe206
+  license: MIT
+  author: himself65
+  author_type: independent
+install:
+  npx_skills: npx skills add himself65/finance-skills --skill finance-sentiment
+  manual_url: https://github.com/himself65/finance-skills/tree/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/data-providers/skills/finance-sentiment
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:50.271Z
+  scanner_version: 2.0.0
+  content_sha256: aa3f3c33e5df9a1350ea83d19f9a38f04bdf3d7ecf37676ef4e8605e663c6cf6
+  files_scanned: 3
+  skill_md_lines: 165
+  skill_md_bytes: 5395
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 81
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 27
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 15
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'finance-sentiment' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (18 blocks) (+8)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (165 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (32d ago) (+5)"
+      - "Adoption: Strong ecosystem adoption (3,650 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3650
+    license: MIT
+    last_pushed_at: 2026-11-04T06:45:41Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

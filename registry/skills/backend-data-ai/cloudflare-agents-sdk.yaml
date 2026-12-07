@@ -1,0 +1,98 @@
+slug: cloudflare-agents-sdk
+name: Stateful AI Agents SDK (Edge)
+pillar: backend-data-ai
+subcategory: ai-engineering
+lifecycle_stage: create
+summary: Official Cloudflare Agents SDK skill for building stateful, real-time, WebSocket-connected
+  AI agents with built-in SQLite memory and scheduling.
+why_gold: Gives solo founders a low-ops foundation for shipping persistent, multi-step AI agents
+  inside their product without managing worker fleets.
+best_for: Building persistent, real-time, stateful AI agents inside your own web product on Cloudflare.
+tags:
+  - ai-agents
+  - websockets
+  - edge
+  - stateful
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: cloudflare/skills
+  ref: main
+  path: skills/agents-sdk
+  skill_file: skills/agents-sdk/SKILL.md
+  pinned_sha: 47dfc2ce969bf62acf8bc231198ade4bb02712e0
+  license: Apache-2.0
+  author: Cloudflare
+  author_type: official
+install:
+  npx_skills: npx skills add cloudflare/skills --skill agents-sdk
+  manual_url: https://github.com/cloudflare/skills/tree/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:08.953Z
+  scanner_version: 2.0.0
+  content_sha256: 34997ef0031b7ed2d5389e1305066c10d9c4343de8a1e23d0805efc6f9a1fa58
+  files_scanned: 21
+  skill_md_lines: 207
+  skill_md_bytes: 12275
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 93
+    grade: A+
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'agents-sdk' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (16 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (52 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (207 lines) (+8)"
+      - "Context: Deep modular disclosure (20 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,607 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3607
+    license: Apache-2.0
+    last_pushed_at: 2026-12-02T22:39:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

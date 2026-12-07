@@ -1,0 +1,98 @@
+slug: test-driven-development
+name: Test-Driven Development (Red-Green-Refactor)
+pillar: testing-qa
+subcategory: tdd-unit
+lifecycle_stage: harden
+summary: Strict Red-Green-Refactor discipline requiring a failing automated test before any
+  production implementation code is written.
+why_gold: Breaks the number-one failure mode of AI coding agents, writing untested code and
+  backfitting weak assertions, so solo builders ship confidently.
+best_for: When you want strict Red-Green-Refactor enforcement on core business logic, billing, or data code.
+tags:
+  - tdd
+  - testing
+  - unit-tests
+  - reliability
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: obra/superpowers
+  ref: main
+  path: skills/test-driven-development
+  skill_file: skills/test-driven-development/SKILL.md
+  pinned_sha: 22f0b463e7a5e579904dd6211a520321035526f7
+  license: MIT
+  author: Obra (Jesse Vincent)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add obra/superpowers --skill test-driven-development
+  manual_url: https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:53.337Z
+  scanner_version: 2.0.0
+  content_sha256: 92d2f69321102812cb7cb35382e98ff1e4cf7155fd6130c8f02e1fff2be6503e
+  files_scanned: 2
+  skill_md_lines: 331
+  skill_md_bytes: 9578
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 84
+    grade: A
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 30
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'test-driven-development' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (19 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (19 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Moderate SKILL.md budget (331 lines) (+6)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (8d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (333,813 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 333813
+    license: MIT
+    last_pushed_at: 2026-11-28T05:13:56Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

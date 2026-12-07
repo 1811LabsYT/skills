@@ -1,0 +1,97 @@
+slug: matt-tdd
+name: Pragmatic Behavior-Driven TDD
+pillar: testing-qa
+subcategory: tdd-unit
+lifecycle_stage: harden
+summary: Independent TypeScript TDD skill emphasizing testing public behavior over brittle
+  implementation mocks with vertical red-green slices.
+why_gold: Prevents the dreaded brittle-mock test suite that breaks on every refactor, keeping
+  solo-builder tests fast and genuinely protective.
+best_for: Testing TypeScript/React apps and you want anti-mock, behavior-focused vertical TDD slices.
+tags:
+  - tdd
+  - behavior-tests
+  - typescript
+  - testing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mattpocock/skills
+  ref: main
+  path: skills/engineering/tdd
+  skill_file: skills/engineering/tdd/SKILL.md
+  pinned_sha: f72828b1963140a33111a18bb3c4c64ebac305bc
+  license: MIT
+  author: Matt Pocock
+  author_type: independent
+install:
+  npx_skills: npx skills add mattpocock/skills --skill tdd
+  manual_url: https://github.com/mattpocock/skills/tree/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/tdd
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:48.985Z
+  scanner_version: 2.0.0
+  content_sha256: 4696275cbcc4bbdebecef5fef6af37126d9cb76b11e72e2fa8c9b72c07284484
+  files_scanned: 4
+  skill_md_lines: 39
+  skill_md_bytes: 3629
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 30
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'tdd' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (5 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (6 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (39 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (341,138 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 341138
+    license: MIT
+    last_pushed_at: 2026-12-06T19:35:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

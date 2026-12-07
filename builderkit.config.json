@@ -1,0 +1,17 @@
+{
+  "brand": "BuilderKit",
+  "tagline": "The merit-first, security-gated SKILL.md directory for anyone building software, media, audiences, research, or businesses.",
+  "domain": "https://builderkit.ai",
+  "repository": "1811LabsYT/skills",
+  "defaultBranch": "main",
+  "metaSkillPath": "skills/builderkit",
+  "metaSkillName": "builderkit",
+  "specUrl": "https://agentskills.io",
+  "vetting": {
+    "scannerVersion": "2.0.0",
+    "minVerifiedScore": 65,
+    "minGoldScore": 80,
+    "maxRepoAgeDays": 180,
+    "llmAuditEnabled": false
+  }
+}

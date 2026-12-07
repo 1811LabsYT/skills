@@ -1,0 +1,460 @@
+# BuilderKit Universal 2-Tier Architecture
+# 7 Worlds (Personas/Domains) -> 18 Universal Pillars -> 100 Subcategories
+# Plus curated Persona Starter Kits for instant role-based onboarding.
+
+worlds:
+  - id: build-engineering
+    name: Build & Engineering
+    short_name: Engineering
+    order: 1
+    tagline: Ship full-stack web & mobile apps, AI pipelines, agent plugins, QA, security, and observability.
+    icon: code
+
+  - id: creator-studio
+    name: Creator Studio & Media
+    short_name: Creator Studio
+    order: 2
+    tagline: Produce launch films, YouTube & short-form videos, podcasts, newsletters, and audience content.
+    icon: film
+
+  - id: design-visual
+    name: Design & Visual Craft
+    short_name: Design & Visual
+    order: 3
+    tagline: Craft memorable brands, UI/UX design systems, motion, social banners, decks, and technical diagrams.
+    icon: palette
+
+  - id: growth-sales
+    name: Growth, Marketing & Sales
+    short_name: Growth & Sales
+    order: 4
+    tagline: Launch across directories, rank in AI search, enrich leads, run outreach, and prevent churn.
+    icon: megaphone
+
+  - id: research-data-finance
+    name: Research, Data & Finance
+    short_name: Research & Data
+    order: 5
+    tagline: Synthesize papers & markets, analyze SQL/BI data, build Excel financial models, and track earnings.
+    icon: bar-chart
+
+  - id: office-productivity
+    name: Office, Docs & Productivity
+    short_name: Office & Ops
+    order: 6
+    tagline: Master DOCX/PDF/slides, Obsidian & Notion second brains, meeting notes, and daily knowledge work.
+    icon: file-text
+
+  - id: business-legal-education
+    name: Business, Legal & Education
+    short_name: Business & Edu
+    order: 7
+    tagline: Raise capital, review contracts, stay compliant, hire great talent, and teach courses or talks.
+    icon: briefcase
+
+starter_kits:
+  - id: solo-founder
+    name: Solo Founder Year-1 Kit
+    persona: Indie Founders & Startups
+    tagline: Everything needed to validate, build, launch, observe, and monetize your first product.
+    world_ids: [build-engineering, growth-sales, design-visual, business-legal-education]
+    featured_slugs:
+      - brainstorming
+      - ui-ux-pro-max
+      - supabase-postgres-best-practices
+      - stripe-best-practices
+      - playwright-skill-community
+      - product-launch-playbook
+      - ai-seo
+      - shark-pitch-grill
+
+  - id: content-creator
+    name: Creator & Video Studio Kit
+    persona: YouTubers, Filmmakers & Writers
+    tagline: Script, direct AI and programmatic video, color-grade, voiceover, design thumbnails, and cross-post everywhere.
+    world_ids: [creator-studio, design-visual, growth-sales]
+    featured_slugs:
+      - hyperframes-video
+      - remotion-shorts-skill
+      - comfyui-film-director
+      - elevenlabs-realtime-voice
+      - youtube-talking-head-cut
+      - color-grade-lut-ai
+      - banner-design
+      - avoid-ai-writing
+
+  - id: knowledge-worker
+    name: Knowledge Worker & Office Kit
+    persona: Operators, PMs & Chiefs of Staff
+    tagline: Turn messy meetings, PDFs, spreadsheets, and Obsidian/Notion vaults into crisp executive output.
+    world_ids: [office-productivity, business-legal-education, research-data-finance]
+    featured_slugs:
+      - obsidian-markdown
+      - notion-meeting-intelligence
+      - office-docx
+      - office-xlsx
+      - office-pptx
+      - office-pdf
+      - doc-coauthoring
+
+  - id: researcher-analyst
+    name: Researcher & Data Analyst Kit
+    persona: Scientists, Analysts & Strategists
+    tagline: Conduct systematic literature reviews, deep web synthesis, SQL/BI analysis, and financial modeling.
+    world_ids: [research-data-finance, office-productivity]
+    featured_slugs:
+      - scientific-literature-review
+      - firecrawl-research-index
+      - deep-research-briefs
+      - office-xlsx
+      - competitor-profiling
+      - jupyter-notebook-analysis
+
+  - id: designer-creative
+    name: Designer & Creative Director Kit
+    persona: Product Designers & Brand Builders
+    tagline: Build brand identities, Figma-connected design systems, scroll-driven landing pages, and diagrams.
+    world_ids: [design-visual, creator-studio]
+    featured_slugs:
+      - brand-identity-pro
+      - design-system-architect
+      - figma-design-system-rules
+      - scroll-craft
+      - wcag-audit-patterns
+      - frontend-design
+      - banner-design
+
+  - id: software-engineer
+    name: Full-Stack & Agent Engineer Kit
+    persona: Software & AI Engineers
+    tagline: Ship fast React/Postgres/Edge apps with TDD, Playwright E2E, OpenTelemetry, AppSec, and MCP/Claude plugins.
+    world_ids: [build-engineering]
+    featured_slugs:
+      - react-best-practices
+      - test-driven-development
+      - systematic-debugging
+      - otel-instrumentation
+      - audit-context-building
+      - mcp-builder
+      - claude-automation-recommender
+      - using-git-worktrees
+
+  - id: growth-sales-operator
+    name: Growth, SEO & Outbound Sales Kit
+    persona: Marketers, SDRs & RevOps
+    tagline: Research ICP leads, craft human cold outreach, optimize funnels, list on directories, and cut churn.
+    world_ids: [growth-sales, creator-studio, research-data-finance]
+    featured_slugs:
+      - firecrawl-lead-agent
+      - cold-email-outreach
+      - conversion-copywriting
+      - directory-submissions
+      - product-analytics
+      - ab-testing
+      - churn-prevention
+
+pillars:
+  # --- WORLD 1: BUILD & ENGINEERING (6 pillars, 31 subcategories) ---
+  - id: frontend-fullstack
+    world: build-engineering
+    name: Frontend & App Engineering
+    short_name: Frontend & App
+    order: 1
+    lifecycle_stage: create
+    tagline: Ship fast React, Next.js, TypeScript, REST APIs, and cross-platform mobile apps cleanly.
+    description: React & Next.js performance, component architecture, Expo mobile apps, Core Web Vitals, and clean API patterns.
+    icon: code
+    subcategories:
+      - react-nextjs
+      - component-architecture
+      - mobile-crossplatform
+      - web-performance
+      - backend-apis
+
+  - id: backend-data-ai
+    world: build-engineering
+    name: Data, Auth, Billing & AI Systems
+    short_name: Backend & AI
+    order: 2
+    lifecycle_stage: create
+    tagline: Architect Postgres schemas, modern auth, Stripe billing, LLM evals, RAG agents, and transactional email.
+    description: Relational databases & RLS, TypeScript auth, Stripe payments, AI/LLM evaluation & agent SDKs, RAG, and email deliverability.
+    icon: database
+    subcategories:
+      - databases-sql
+      - authentication
+      - payments-billing
+      - ai-engineering
+      - rag-agents
+      - email-messaging
+
+  - id: agent-plugins-extensions
+    world: build-engineering
+    name: Agent Plugins, Skills & Extensions
+    short_name: Agent Plugins
+    order: 3
+    lifecycle_stage: scale
+    tagline: Build and distribute plugins for Claude Code, Codex, Cursor, MCP servers, CLIs, and browser extensions.
+    description: Creating Claude Code plugins, Codex/Cursor skills, MCP servers, Chrome/VS Code extensions, and AGENTS.md repo context.
+    icon: blocks
+    subcategories:
+      - claude-plugins
+      - codex-cursor-skills
+      - mcp-servers
+      - browser-ide-extensions
+      - repo-context
+
+  - id: testing-qa
+    world: build-engineering
+    name: Testing, Debugging & QA
+    short_name: Testing & QA
+    order: 4
+    lifecycle_stage: harden
+    tagline: Eliminate regressions with TDD discipline, Playwright browser QA, root-cause debugging, and code review.
+    description: Test-driven development, automated Playwright browser E2E testing, scientific debugging, and multi-perspective PR review.
+    icon: flask
+    subcategories:
+      - tdd-unit
+      - browser-e2e-qa
+      - debugging
+      - code-review
+
+  - id: security-hardening
+    world: build-engineering
+    name: Security & Hardening
+    short_name: Security
+    order: 5
+    lifecycle_stage: harden
+    tagline: Audit attack surfaces, lock down auth, harden agent permissions, and build pragmatic threat models.
+    description: AppSec trust-boundary audits, auth/CSRF/rate-limit security, differential review, agent supply-chain hygiene, and threat modeling.
+    icon: shield
+    subcategories:
+      - appsec-audits
+      - auth-session-security
+      - differential-review
+      - agent-supply-chain
+      - threat-modeling
+
+  - id: infra-observability
+    world: build-engineering
+    name: Cloud, DevOps & Observability
+    short_name: Infra & Observe
+    order: 6
+    lifecycle_stage: scale
+    tagline: Deploy globally and track every error, OpenTelemetry trace, CI failure, and parallel worktree.
+    description: Cloud & edge deployments, OpenTelemetry instrumentation, Sentry/PostHog error alerting, CI/CD diagnostics, and git worktrees.
+    icon: activity
+    subcategories:
+      - cloud-deployment
+      - edge-serverless
+      - observability-otel
+      - error-monitoring
+      - ci-cd-containers
+      - git-parallel-dev
+
+  # --- WORLD 2: CREATOR STUDIO & MEDIA (2 pillars, 12 subcategories) ---
+  - id: video-audio-production
+    world: creator-studio
+    name: Video, Audio & Podcast Production
+    short_name: Video & Audio
+    order: 7
+    lifecycle_stage: launch
+    tagline: Code launch films, cut viral short-form clips, direct YouTube videos, and produce podcasts/audio.
+    description: Remotion programmatic video, vertical Reels/TikTok/Shorts, video direction, YouTube workflows, podcasts/audio, and AI video generation.
+    icon: film
+    subcategories:
+      - programmatic-video
+      - short-form-video
+      - video-direction
+      - youtube-workflow
+      - podcast-audio
+      - ai-video-media
+
+  - id: content-writing-social
+    world: creator-studio
+    name: Writing, Newsletters & Social Media
+    short_name: Writing & Social
+    order: 8
+    lifecycle_stage: launch
+    tagline: Grow audiences with human-sounding social threads, essays, newsletters, landing copy, and storytelling.
+    description: Short-form X/LinkedIn social engines, long-form blogs/articles, Substack/newsletters, conversion copy, anti-AI-slop editing, and books.
+    icon: pen-tool
+    subcategories:
+      - short-form-social
+      - long-form-content
+      - newsletters-substack
+      - copywriting-pages
+      - human-editing
+      - book-storytelling
+
+  # --- WORLD 3: DESIGN & VISUAL CRAFT (2 pillars, 11 subcategories) ---
+  - id: brand-ui-design
+    world: design-visual
+    name: Brand, UI & Design Systems
+    short_name: Brand & UI
+    order: 9
+    lifecycle_stage: create
+    tagline: Build unforgettable brands, Figma-synced design systems, scroll motion, and accessible web/mobile UI.
+    description: Brand identity & voice, high-craft UI design, design tokens & Figma rules, scroll/motion animations, WCAG a11y, and native mobile UI.
+    icon: palette
+    subcategories:
+      - brand-identity
+      - ui-design
+      - design-systems
+      - motion-scroll
+      - accessibility-ux
+      - mobile-native-ui
+
+  - id: visual-assets-diagrams
+    world: design-visual
+    name: Visual Assets, Decks & Diagrams
+    short_name: Assets & Diagrams
+    order: 10
+    lifecycle_stage: launch
+    tagline: Create OG banners, pitch decks, Mermaid/Excalidraw architecture diagrams, generative imagery, and charts.
+    description: Social banners & canvases, presentation decks, technical diagrams, AI image generation, and visual data storytelling.
+    icon: image
+    subcategories:
+      - visual-social-assets
+      - decks-presentations
+      - architecture-diagrams
+      - generative-imagery
+      - data-storytelling
+
+  # --- WORLD 4: GROWTH, MARKETING & SALES (2 pillars, 12 subcategories) ---
+  - id: launch-seo-distribution
+    world: growth-sales
+    name: Launch, SEO & Distribution
+    short_name: Launch & SEO
+    order: 11
+    lifecycle_stage: launch
+    tagline: Launch on Product Hunt & directories, rank in Google & AI search, optimize ASO, ads, and conversions.
+    description: Product Hunt/HN/directory listings, technical SEO & GEO/AEO, App Store ASO, paid ads/creatives, community partnerships, and CRO.
+    icon: megaphone
+    subcategories:
+      - launch-directories
+      - seo-ai-search
+      - app-store-aso
+      - paid-ads-creative
+      - community-partnerships
+      - conversion-cro
+
+  - id: sales-outreach-retention
+    world: growth-sales
+    name: Sales, Outreach & Customer Success
+    short_name: Sales & Success
+    order: 12
+    lifecycle_stage: launch
+    tagline: Enrich ICP leads, write peer-to-peer cold outreach, close deals, track funnels, and prevent churn.
+    description: Lead research, cold email & outbound, sales proposals/CRM, analytics & attribution, retention/dunning, and customer support ops.
+    icon: target
+    subcategories:
+      - lead-research
+      - cold-outreach
+      - sales-proposals-crm
+      - analytics-funnels
+      - retention-lifecycle
+      - customer-support
+
+  # --- WORLD 5: RESEARCH, DATA & FINANCE (2 pillars, 11 subcategories) ---
+  - id: research-synthesis
+    world: research-data-finance
+    name: Deep Research & Academic Synthesis
+    short_name: Research
+    order: 13
+    lifecycle_stage: create
+    tagline: Run deep multi-source web research, academic literature reviews, user interviews, and competitive teardowns.
+    description: Multi-angle web synthesis, PubMed/arXiv academic papers, competitor intelligence, customer discovery, and citation verification.
+    icon: search
+    subcategories:
+      - deep-web-research
+      - academic-literature
+      - competitor-intel
+      - user-research
+      - fact-checking-citations
+
+  - id: data-finance-analytics
+    world: research-data-finance
+    name: Data Analysis, BI & Finance
+    short_name: Data & Finance
+    order: 14
+    lifecycle_stage: scale
+    tagline: Build Excel models, query SQL/warehouses, visualize BI insights, analyze earnings, and clean datasets.
+    description: Spreadsheet/XLSX financial modeling, SQL & Jupyter data analysis, charts/BI dashboards, SaaS/corporate finance, equity research, and ETL.
+    icon: bar-chart
+    subcategories:
+      - spreadsheets-excel
+      - sql-data-analysis
+      - bi-dashboards-charts
+      - financial-modeling
+      - market-earnings-research
+      - etl-data-cleaning
+
+  # --- WORLD 6: OFFICE, DOCS & PRODUCTIVITY (2 pillars, 12 subcategories) ---
+  - id: office-documents
+    world: office-productivity
+    name: Office Suite & Document Craft
+    short_name: Office & Docs
+    order: 15
+    lifecycle_stage: scale
+    tagline: Generate polished Word docs, extract & build PDFs, co-author technical docs, changelogs, and memos.
+    description: DOCX document creation, PDF parsing & generation, structured technical docs, release changelogs, and executive internal comms.
+    icon: file-text
+    subcategories:
+      - word-docx
+      - pdf-processing
+      - technical-docs
+      - changelogs-comms
+      - executive-memos
+
+  - id: knowledge-meetings-ops
+    world: office-productivity
+    name: Second Brain, Meetings & Productivity
+    short_name: PKM & Ops
+    order: 16
+    lifecycle_stage: create
+    tagline: Organize Obsidian & Notion vaults, distill meetings, triage inboxes, scope specs, and plan sprints.
+    description: Obsidian/Notion knowledge graphs, meeting notes & actions, inbox/calendar triage, Linear/project ops, brainstorming, and specs/planning.
+    icon: compass
+    subcategories:
+      - notion-obsidian-pkm
+      - meeting-intelligence
+      - inbox-calendar-triage
+      - project-sprint-ops
+      - brainstorming-ideation
+      - product-specs-planning
+      - personal-automations
+
+  # --- WORLD 7: BUSINESS, LEGAL, HIRING & EDUCATION (2 pillars, 11 subcategories) ---
+  - id: business-legal-hiring
+    world: business-legal-education
+    name: Fundraising, Legal, Hiring & SOPs
+    short_name: Business & Legal
+    order: 17
+    lifecycle_stage: scale
+    tagline: Stress-test pitches, model pricing, review contracts, stay compliant, hire talent, and codify SOPs.
+    description: Investor fundraising & memos, pricing psychology, contract legal review, privacy/GDPR/SOC2 readiness, recruiting/hiring, and team SOPs.
+    icon: briefcase
+    subcategories:
+      - pitch-fundraising
+      - pricing-strategy
+      - contract-legal-review
+      - privacy-compliance
+      - hiring-recruiting
+      - sops-playbooks
+
+  - id: education-learning
+    world: business-legal-education
+    name: Education, Courses & Talks
+    short_name: Education & Talks
+    order: 18
+    lifecycle_stage: launch
+    tagline: Design curricula, interactive visual explainers, conference talks, spaced-repetition study guides, and workshops.
+    description: Course & curriculum architecture, interactive concept explainers, conference keynotes, study/flashcard systems, and coaching playbooks.
+    icon: graduation-cap
+    subcategories:
+      - course-curriculum
+      - interactive-explainers
+      - conference-talks
+      - study-flashcards
+      - coaching-mentorship

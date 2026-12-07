@@ -1,0 +1,95 @@
+slug: snowflake-pipelines
+name: Snowflake Data Pipelines Official
+pillar: data-finance-analytics
+subcategory: etl-data-cleaning
+lifecycle_stage: scale
+summary: Design resilient Snowflake Dynamic Tables, Streams, Tasks, and incremental ingestion pipelines.
+why_gold: Official Snowflake Labs skill for building declarative ingestion and transformation
+  pipelines using Snowflake Streams, Tasks, Snowpipe, and Dynamic Tables.
+best_for: Analytics and data engineers building incremental warehouse pipelines in Snowflake.
+tags:
+  - snowflake
+  - data-pipelines
+  - dynamic-tables
+  - etl
+  - warehouse
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Snowflake-Labs/agent-skills
+  ref: main
+  path: plugins/snowflake-mcp-devin/skills/snowflake-pipelines
+  skill_file: plugins/snowflake-mcp-devin/skills/snowflake-pipelines/SKILL.md
+  pinned_sha: f0604242ee088c9dd31d858611d4e12e563e76b4
+  license: Apache-2.0
+  author: Snowflake-Labs
+  author_type: official
+install:
+  npx_skills: npx skills add Snowflake-Labs/agent-skills --skill snowflake-pipelines
+  manual_url: https://github.com/Snowflake-Labs/agent-skills/tree/f0604242ee088c9dd31d858611d4e12e563e76b4/plugins/snowflake-mcp-devin/skills/snowflake-pipelines
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:56.704Z
+  scanner_version: 2.0.0
+  content_sha256: d69e1abf6a1e571867ca437ac92678e81903c09239b2b211ef54c412abfdd8fc
+  files_scanned: 1
+  skill_md_lines: 109
+  skill_md_bytes: 3072
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 67
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 18
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'snowflake-pipelines' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (8 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Context: Optimal SKILL.md token budget (109 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Growing adoption (50 stars) (+3)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 50
+    license: Apache-2.0
+    last_pushed_at: 2026-12-03T14:21:45Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

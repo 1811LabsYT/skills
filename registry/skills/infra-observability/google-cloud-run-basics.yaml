@@ -1,0 +1,97 @@
+slug: google-cloud-run-basics
+name: Google Cloud Run Deployment
+pillar: infra-observability
+subcategory: cloud-deployment
+lifecycle_stage: scale
+summary: Deploy, autoscale, and secure containerized web services on Google Cloud Run.
+why_gold: Official Google Cloud skill for containerizing services, configuring Cloud Run
+  concurrency, VPC connectors, IAM invoker policies, and zero-downtime traffic splits.
+best_for: Backend engineers deploying serverless containers and APIs on Google Cloud Run.
+tags:
+  - gcp
+  - cloud-run
+  - containers
+  - serverless
+  - google-cloud
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: google/skills
+  ref: main
+  path: skills/cloud/cloud-run-basics
+  skill_file: skills/cloud/cloud-run-basics/SKILL.md
+  pinned_sha: 7507b18716900c8487958108079091f1fd7d86c2
+  license: Apache-2.0
+  author: Google
+  author_type: official
+install:
+  npx_skills: npx skills add google/skills --skill cloud-run-basics
+  manual_url: https://github.com/google/skills/tree/7507b18716900c8487958108079091f1fd7d86c2/skills/cloud/cloud-run-basics
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:52.787Z
+  scanner_version: 2.0.0
+  content_sha256: 04461331e32462061051d77321a4677cb5d76b1bc101aa36e25f3ca9f454d99b
+  files_scanned: 9
+  skill_md_lines: 346
+  skill_md_bytes: 13360
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 88
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'cloud-run-basics' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (15 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (51 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (346 lines) (+6)"
+      - "Context: Deep modular disclosure (8 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (25,684 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 25684
+    license: Apache-2.0
+    last_pushed_at: 2026-12-06T12:56:30Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

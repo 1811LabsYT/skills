@@ -1,0 +1,110 @@
+slug: mastra-ai-framework
+name: Mastra Official TypeScript Agent Framework
+pillar: backend-data-ai
+subcategory: rag-agents
+lifecycle_stage: create
+summary: Official Mastra skill for building TypeScript AI agents, durable multi-step workflows, RAG
+  pipelines, and memory stores.
+why_gold: Official Mastra maintainer guide keeping TypeScript agent workflows, tools, and memory
+  schemas aligned with current APIs.
+best_for: Building TypeScript AI agents, durable workflows, and RAG backends using the Mastra framework.
+tags:
+  - mastra
+  - typescript
+  - ai-agents
+  - workflows
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mastra-ai/skills
+  ref: main
+  path: skills/mastra
+  skill_file: skills/mastra/SKILL.md
+  pinned_sha: 5d713325d394fd3c8014ae5c3d1b47c4483e470a
+  license: Apache-2.0
+  author: Mastra
+  author_type: official
+install:
+  npx_skills: npx skills add mastra-ai/skills --skill mastra
+  manual_url: https://github.com/mastra-ai/skills/tree/5d713325d394fd3c8014ae5c3d1b47c4483e470a/skills/mastra
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:20.688Z
+  scanner_version: 2.0.0
+  content_sha256: 35450be481417879cbac0205f1af3179ac46f90b7709827ae74cfe54779a8f11
+  files_scanned: 15
+  skill_md_lines: 172
+  skill_md_bytes: 12678
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/provider-registry.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/provider-registry.test.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'mastra' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (18 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (110 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (172 lines) (+8)"
+      - "Context: Deep modular disclosure (14 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Growing adoption (108 stars) (+3)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 108
+    license: null
+    last_pushed_at: 2026-12-04T14:30:17Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

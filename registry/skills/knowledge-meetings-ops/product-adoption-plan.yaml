@@ -1,0 +1,98 @@
+slug: product-adoption-plan
+name: Feature Adoption & UX Click-Budget Planner
+pillar: knowledge-meetings-ops
+subcategory: product-specs-planning
+lifecycle_stage: launch
+summary: Maps happy-path click budgets, activation friction, empty states, and rollout telemetry so
+  shipped features actually get adopted.
+why_gold: 2k+ stars, bridges the gap between shipping code and getting real users past day-one
+  friction in your product.
+best_for: Planning feature rollouts, auditing onboarding click budgets, and instrumenting real
+  adoption signals.
+tags:
+  - product-management
+  - adoption
+  - ux-budget
+  - planning
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Trystan-SA/product-engineer-skills
+  ref: main
+  path: skills/adoption-plan
+  skill_file: skills/adoption-plan/SKILL.md
+  pinned_sha: 5e0534c97f29b82a5e2077000eb1cb8732f03296
+  license: MIT
+  author: Trystan
+  author_type: independent
+install:
+  npx_skills: npx skills add Trystan-SA/product-engineer-skills --skill adoption-plan
+  manual_url: https://github.com/Trystan-SA/product-engineer-skills/tree/5e0534c97f29b82a5e2077000eb1cb8732f03296/skills/adoption-plan
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:29.388Z
+  scanner_version: 2.0.0
+  content_sha256: a4796c8d360f9ee318d1f60e6ee7c2be015740d9b5bc8ef5945fb14ace7e9580
+  files_scanned: 1
+  skill_md_lines: 75
+  skill_md_bytes: 5722
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 72
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 17
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'adoption-plan' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (75 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (13d ago) (+9)"
+      - "Adoption: Established adoption (2,072 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2072
+    license: MIT
+    last_pushed_at: 2026-11-23T14:58:40Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

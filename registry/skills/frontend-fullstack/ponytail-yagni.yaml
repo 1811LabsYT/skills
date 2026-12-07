@@ -1,0 +1,98 @@
+slug: ponytail-yagni
+name: Ponytail Ruthless YAGNI Discipline
+pillar: frontend-fullstack
+subcategory: component-architecture
+lifecycle_stage: harden
+summary: "Trains coding agents to think like a pragmatic senior engineer: delete unnecessary
+  abstractions, question every dependency, and ship minimal code."
+why_gold: 205k+ GitHub stars, the single most effective antidote to AI agents over-engineering
+  simple features into thousands of fragile lines.
+best_for: Keeping agent-written codebases lean, readable, and free of premature abstractions or
+  boilerplate bloat.
+tags:
+  - yagni
+  - simplicity
+  - code-quality
+  - architecture
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: DietrichGebert/ponytail
+  ref: main
+  path: skills/ponytail
+  skill_file: skills/ponytail/SKILL.md
+  pinned_sha: ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10
+  license: MIT
+  author: Dietrich Gebert
+  author_type: independent
+install:
+  npx_skills: npx skills add DietrichGebert/ponytail --skill ponytail
+  manual_url: https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/skills/ponytail
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:27.068Z
+  scanner_version: 2.0.0
+  content_sha256: 44563879df3d5d0601868d4c7a1b3641ca92f92486a0c251cb41d92d538b57d7
+  files_scanned: 1
+  skill_md_lines: 53
+  skill_md_bytes: 3496
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 77
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 20
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'ponytail' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (53 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (14d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (205,873 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 205873
+    license: MIT
+    last_pushed_at: 2026-11-22T02:31:58Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,96 @@
+slug: upstash-ratelimit-api
+name: Upstash Official API Rate Limiting
+pillar: frontend-fullstack
+subcategory: backend-apis
+lifecycle_stage: harden
+summary: Official Upstash Ratelimit guide covering sliding-window, token-bucket, and fixed-window
+  protection for Next.js and edge APIs.
+why_gold: Official playbook for protecting expensive AI endpoints and public APIs against abuse with
+  minimal edge latency.
+best_for: Adding resilient sliding-window and token-bucket rate limiting to AI endpoints and public APIs.
+tags:
+  - upstash
+  - rate-limiting
+  - api-security
+  - edge
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: upstash/skills
+  ref: main
+  path: claude-plugin/skills/upstash-ratelimit-js
+  skill_file: claude-plugin/skills/upstash-ratelimit-js/SKILL.md
+  pinned_sha: 31f46f73d73a65e960f398d0d990096f952131aa
+  license: MIT
+  author: Upstash
+  author_type: official
+install:
+  npx_skills: npx skills add upstash/skills --skill upstash-ratelimit-js
+  manual_url: https://github.com/upstash/skills/tree/31f46f73d73a65e960f398d0d990096f952131aa/claude-plugin/skills/upstash-ratelimit-js
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:31.002Z
+  scanner_version: 2.0.0
+  content_sha256: fc6d9aed55005d3a4be312584cc14163e15bf11676066b9f0adef50dab3ccf5b
+  files_scanned: 6
+  skill_md_lines: 40
+  skill_md_bytes: 2212
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 22
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 15
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'upstash-ratelimit-js' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (24 blocks) (+8)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Compact SKILL.md (40 lines) (+5)"
+      - "Context: Deep modular disclosure (5 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Early adoption (37 stars) (+2)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 37
+    license: MIT
+    last_pushed_at: 2026-12-06T12:37:38Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

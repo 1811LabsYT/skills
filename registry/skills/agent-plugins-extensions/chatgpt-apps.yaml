@@ -1,0 +1,103 @@
+slug: chatgpt-apps
+name: ChatGPT & Codex App Extension Builder
+pillar: agent-plugins-extensions
+subcategory: codex-cursor-skills
+lifecycle_stage: scale
+summary: Official guide for building interactive apps and tool extensions inside the ChatGPT /
+  OpenAI ecosystem with clean schemas and UI widgets.
+why_gold: Opens a massive AI-native distribution channel, letting founders expose their SaaS
+  directly inside ChatGPT conversations.
+best_for: Building an interactive ChatGPT App or OpenAI ecosystem integration for user distribution.
+tags:
+  - chatgpt-apps
+  - extensions
+  - distribution
+  - openai
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: openai/skills
+  ref: main
+  path: skills/.curated/chatgpt-apps
+  skill_file: skills/.curated/chatgpt-apps/SKILL.md
+  pinned_sha: 49f948faa9258a0c61caceaf225e179651397431
+  license: Apache-2.0
+  author: OpenAI Curated
+  author_type: official
+install:
+  npx_skills: npx skills add openai/skills --skill chatgpt-apps
+  manual_url: https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/chatgpt-apps
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:07:54.989Z
+  scanner_version: 2.0.0
+  content_sha256: fdeabde4a81dbeea89acab5030a1d8071bcaa84cd8010cc849a918b22d731d8b
+  files_scanned: 11
+  skill_md_lines: 321
+  skill_md_bytes: 19626
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/scaffold_node_ext_apps.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 84
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 16
+      safety_hygiene: 9
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'chatgpt-apps' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (23 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (321 lines) (+6)"
+      - "Context: Deep modular disclosure (10 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 60 days (39d ago) (+5)"
+      - "Adoption: Flagship ecosystem adoption (29,348 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 29348
+    license: null
+    last_pushed_at: 2026-10-28T17:31:41Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

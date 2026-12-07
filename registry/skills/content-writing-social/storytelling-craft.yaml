@@ -1,0 +1,96 @@
+slug: storytelling-craft
+name: Visual & Narrative Storytelling Craft
+pillar: content-writing-social
+subcategory: book-storytelling
+lifecycle_stage: launch
+summary: Independent storytelling skill teaching narrative tension, pacing, emotional arcs, and
+  visual story framing for creators and founders.
+why_gold: Elevates essays, keynote scripts, launch films, and brand manifestos from dry information
+  dumps into stories people remember and share.
+best_for: Crafting narrative arcs for founder stories, long-form essays, brand films, or book chapters.
+tags:
+  - storytelling
+  - narrative
+  - creator
+  - brand-story
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: bergside/awesome-design-skills
+  ref: main
+  path: skills/storytelling
+  skill_file: skills/storytelling/SKILL.md
+  pinned_sha: f631a09b4fcc0166f2e2c1a8c81906ef680c57e8
+  license: MIT
+  author: Bergside Community
+  author_type: independent
+install:
+  npx_skills: npx skills add bergside/awesome-design-skills --skill storytelling
+  manual_url: https://github.com/bergside/awesome-design-skills/tree/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/storytelling
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:38.844Z
+  scanner_version: 2.0.0
+  content_sha256: 3f4a548b624e1ca1a3ac8d46d53b66a23b63ffc5227eec958aa592b2177e2a63
+  files_scanned: 2
+  skill_md_lines: 84
+  skill_md_bytes: 3635
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 68
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 23
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 11
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'storytelling' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (14 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (84 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 180 days (161d ago) (+1)"
+      - "Adoption: Strong ecosystem adoption (3,927 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3927
+    license: MIT
+    last_pushed_at: 2026-06-28T10:05:22Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,98 @@
+slug: executing-plans
+name: Executing Implementation Plans
+pillar: knowledge-meetings-ops
+subcategory: product-specs-planning
+lifecycle_stage: create
+summary: Disciplined batch-execution workflow for turning written engineering plans into verified
+  code with built-in review checkpoints.
+why_gold: Keeps long autonomous coding sessions on track by executing plans in small verifiable
+  increments and halting immediately whenever an assumption breaks.
+best_for: When you already have a written plan and want disciplined batch-by-batch execution with
+  human checkpoints.
+tags:
+  - planning
+  - execution
+  - workflow
+  - checkpoints
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: obra/superpowers
+  ref: main
+  path: skills/executing-plans
+  skill_file: skills/executing-plans/SKILL.md
+  pinned_sha: 22f0b463e7a5e579904dd6211a520321035526f7
+  license: MIT
+  author: Obra (Jesse Vincent)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add obra/superpowers --skill executing-plans
+  manual_url: https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:17.827Z
+  scanner_version: 2.0.0
+  content_sha256: 536118c22e7fbd995d1b3e92285c60d424a5d0cb9d0b3d82b868cb02f787b007
+  files_scanned: 1
+  skill_md_lines: 324
+  skill_md_bytes: 18364
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 78
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 25
+      progressive_disclosure: 12
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'executing-plans' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (12 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Moderate SKILL.md budget (324 lines) (+6)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (8d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (333,813 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 333813
+    license: MIT
+    last_pushed_at: 2026-11-28T05:13:56Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

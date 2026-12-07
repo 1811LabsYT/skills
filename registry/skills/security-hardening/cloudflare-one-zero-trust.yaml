@@ -1,0 +1,99 @@
+slug: cloudflare-one-zero-trust
+name: Cloudflare One Zero Trust & Security
+pillar: security-hardening
+subcategory: appsec-audits
+lifecycle_stage: harden
+summary: Official Cloudflare skill for configuring Zero Trust Access policies, Gateway DNS/HTTP
+  filtering, WARP tunnels, and secure network perimeters.
+why_gold: Official Cloudflare security playbook (3.6k+ stars) encoding real Zero Trust access
+  policies, tunnel architectures, and Gateway rules without misconfigurations.
+best_for: Hardening internal apps, configuring Cloudflare Zero Trust Access policies, Gateway rules,
+  and secure Tunnels.
+tags:
+  - cloudflare
+  - zero-trust
+  - cybersecurity
+  - network-security
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: cloudflare/skills
+  ref: main
+  path: skills/cloudflare-one
+  skill_file: skills/cloudflare-one/SKILL.md
+  pinned_sha: 47dfc2ce969bf62acf8bc231198ade4bb02712e0
+  license: Apache-2.0
+  author: Cloudflare
+  author_type: official
+install:
+  npx_skills: npx skills add cloudflare/skills --skill cloudflare-one
+  manual_url: https://github.com/cloudflare/skills/tree/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/cloudflare-one
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:33.453Z
+  scanner_version: 2.0.0
+  content_sha256: 167246635d88a9bfdfecf1799a328d975409178e47e744236bdf38f6e25195f1
+  files_scanned: 2
+  skill_md_lines: 204
+  skill_md_bytes: 26496
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'cloudflare-one' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (23 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich structured examples & templates (3 sections) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (204 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,607 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3607
+    license: Apache-2.0
+    last_pushed_at: 2026-12-02T22:39:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

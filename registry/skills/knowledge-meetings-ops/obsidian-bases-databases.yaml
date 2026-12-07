@@ -1,0 +1,97 @@
+slug: obsidian-bases-databases
+name: Obsidian Bases Structured Views
+pillar: knowledge-meetings-ops
+subcategory: notion-obsidian-pkm
+lifecycle_stage: create
+summary: Create dynamic Obsidian .base database views, formulas, filters, and property schemas cleanly.
+why_gold: Official Obsidian skill for building native structured database tables and filtered views
+  directly over local Markdown vaults.
+best_for: Obsidian power users turning Markdown notes into structured CRMs, trackers, and indexes.
+tags:
+  - obsidian
+  - obsidian-bases
+  - pkm
+  - markdown
+  - knowledge-base
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: obsidianmd/obsidian-skills
+  ref: main
+  path: plugins/obsidian/skills/obsidian-bases
+  skill_file: plugins/obsidian/skills/obsidian-bases/SKILL.md
+  pinned_sha: 9c9560a870fd490b0e1a847f2c8401a50e2d931d
+  license: MIT
+  author: Obsidian
+  author_type: official
+install:
+  npx_skills: npx skills add obsidianmd/obsidian-skills --skill obsidian-bases
+  manual_url: https://github.com/obsidianmd/obsidian-skills/tree/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-bases
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T07:31:28.854Z
+  scanner_version: 2.0.0
+  content_sha256: 6d9c06b8457f73b58948edef7f70876713a6e1ad5bd62890c508bb97f413a3e8
+  files_scanned: 2
+  skill_md_lines: 602
+  skill_md_bytes: 17121
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 83
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 13
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'obsidian-bases' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (62 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (25 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (602 lines) (+4)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (10d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (56,903 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 56903
+    license: MIT
+    last_pushed_at: 2026-11-26T17:50:16Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

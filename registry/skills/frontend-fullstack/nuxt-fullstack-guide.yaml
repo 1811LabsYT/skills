@@ -1,0 +1,97 @@
+slug: nuxt-fullstack-guide
+name: Nuxt 3/4 Full-Stack Architecture
+pillar: frontend-fullstack
+subcategory: component-architecture
+lifecycle_stage: create
+summary: Ship Nuxt server routes, Nitro APIs, auto-imports, and SSR apps using core team conventions.
+why_gold: Maintainer-authored Nuxt skill detailing file-based routing, Nitro server handlers, data
+  fetching hydration rules, runtime config, and module architecture.
+best_for: Full-stack Vue teams shipping server-rendered Nuxt applications and Nitro edge APIs.
+tags:
+  - nuxt
+  - vue
+  - nitro
+  - ssr
+  - fullstack
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: antfu/skills
+  ref: main
+  path: skills/nuxt
+  skill_file: skills/nuxt/SKILL.md
+  pinned_sha: 891e3274dce6202665d6ad8bf5c5e629c102f31f
+  license: MIT
+  author: Anthony Fu
+  author_type: official
+install:
+  npx_skills: npx skills add antfu/skills --skill nuxt
+  manual_url: https://github.com/antfu/skills/tree/891e3274dce6202665d6ad8bf5c5e629c102f31f/skills/nuxt
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:26.594Z
+  scanner_version: 2.0.0
+  content_sha256: 3c39d5e96585b1b44ee497f274ebde0c60483b4ee6e808bf447a4bae10d9d835
+  files_scanned: 20
+  skill_md_lines: 60
+  skill_md_bytes: 4595
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 93
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'nuxt' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (5 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (337 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (60 lines) (+8)"
+      - "Context: Deep modular disclosure (19 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (6,118 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 6118
+    license: MIT
+    last_pushed_at: 2026-12-04T10:29:00Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

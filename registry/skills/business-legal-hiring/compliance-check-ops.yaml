@@ -1,0 +1,97 @@
+slug: compliance-check-ops
+name: Privacy & Regulatory Compliance Readiness
+pillar: business-legal-hiring
+subcategory: privacy-compliance
+lifecycle_stage: harden
+summary: Structured compliance readiness review covering data-handling disclosures, retention
+  policies, vendor subprocessors, and regulatory gaps.
+why_gold: Helps lean teams prepare cleanly for GDPR, CCPA, and enterprise vendor security/privacy
+  questionnaires.
+best_for: Reviewing data privacy practices, subprocessor disclosures, or regulatory compliance checklists.
+tags:
+  - compliance
+  - privacy
+  - gdpr
+  - governance
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: anthropics/knowledge-work-plugins
+  ref: main
+  path: legal/skills/compliance-check
+  skill_file: legal/skills/compliance-check/SKILL.md
+  pinned_sha: 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6
+  license: Apache-2.0
+  author: Anthropic
+  author_type: official
+install:
+  npx_skills: npx skills add anthropics/knowledge-work-plugins --skill compliance-check
+  manual_url: https://github.com/anthropics/knowledge-work-plugins/tree/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/legal/skills/compliance-check
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:14.095Z
+  scanner_version: 2.0.0
+  content_sha256: f4a785ab4dd02c6d6ea02e72bca3885c4e6a9c6ddcab5012e909976db8bdb386
+  files_scanned: 1
+  skill_md_lines: 275
+  skill_md_bytes: 14694
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 80
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 25
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'compliance-check' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (32 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (275 lines) (+8)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (37,676 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 37676
+    license: Apache-2.0
+    last_pushed_at: 2026-12-05T00:13:24Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

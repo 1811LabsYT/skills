@@ -1,0 +1,95 @@
+slug: remotion-captions
+name: Remotion Synchronized Word Captions
+pillar: video-audio-production
+subcategory: programmatic-video
+lifecycle_stage: launch
+summary: Specialized Remotion workflow for generating frame-accurate, styled word-by-word captions
+  and TikTok/Reels subtitle overlays.
+why_gold: Most social video viewers watch muted first, frame-accurate kinetic captions dramatically
+  lift retention on product demos and founder updates.
+best_for: Adding animated, frame-synced word-level captions to Remotion video compositions.
+tags:
+  - captions
+  - subtitles
+  - remotion
+  - video
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: remotion-dev/skills
+  ref: main
+  path: skills/remotion-captions
+  skill_file: skills/remotion-captions/SKILL.md
+  pinned_sha: 10b5cd071dbddba63e0cf14f651a0dea529eae53
+  license: MIT
+  author: Remotion
+  author_type: official
+install:
+  npx_skills: npx skills add remotion-dev/skills --skill remotion-captions
+  manual_url: https://github.com/remotion-dev/skills/tree/10b5cd071dbddba63e0cf14f651a0dea529eae53/skills/remotion-captions
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:13:25.053Z
+  scanner_version: 2.0.0
+  content_sha256: eff49b3d0590ff91828b6e785f4c2a41c84de2808a98041391a024dd3297cc5c
+  files_scanned: 5
+  skill_md_lines: 43
+  skill_md_bytes: 1172
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 72
+    grade: B
+    breakdown:
+      spec_conformance: 7
+      instructional_clarity: 24
+      progressive_disclosure: 12
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'remotion-captions' (+3)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (12 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Compact SKILL.md (43 lines) (+5)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (8,882 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 8882
+    license: null
+    last_pushed_at: 2026-12-02T13:16:39Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

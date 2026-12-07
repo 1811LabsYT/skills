@@ -1,0 +1,110 @@
+slug: rederive-code
+name: Rederive AI-Written Codebases
+pillar: education-learning
+subcategory: coaching-mentorship
+lifecycle_stage: harden
+summary: Walks you through your own or an open-source repo by asking how you would design each
+  module so you can confidently explain AI-written code.
+why_gold: 2.3k+ stars since Oct 2026, closes the comprehension gap for builders shipping fast with
+  coding agents before interviews or code reviews.
+best_for: Deeply understanding AI-generated architectures or unfamiliar open-source repos through
+  interactive walkthroughs.
+tags:
+  - code-comprehension
+  - interview-prep
+  - learning
+  - onboarding
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: EricJujianZou/rederive
+  ref: master
+  path: skills/rederive
+  skill_file: skills/rederive/SKILL.md
+  pinned_sha: f8f4629de73a04ba23f40fe4659b629364fa47e9
+  license: MIT
+  author: Eric Jujian Zou
+  author_type: independent
+install:
+  npx_skills: npx skills add EricJujianZou/rederive --skill rederive
+  manual_url: https://github.com/EricJujianZou/rederive/tree/f8f4629de73a04ba23f40fe4659b629364fa47e9/skills/rederive
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:03.779Z
+  scanner_version: 2.0.0
+  content_sha256: 63cbe5c5328700cb97b4624db3212fc62bf162115e1311cf69a6a01e12ba0f0a
+  files_scanned: 3
+  skill_md_lines: 133
+  skill_md_bytes: 10268
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/history.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/structure.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 78
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 16
+      safety_hygiene: 9
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'rederive' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (11 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (3 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (133 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 30 days (17d ago) (+7)"
+      - "Adoption: Established adoption (2,301 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2301
+    license: MIT
+    last_pushed_at: 2026-11-19T16:36:37Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,98 @@
+slug: playwright-best-practices-pro
+name: Playwright E2E Best Practices
+pillar: testing-qa
+subcategory: browser-e2e-qa
+lifecycle_stage: harden
+summary: Write flake-free Playwright E2E test suites with resilient locators, fixtures, and trace debugging.
+why_gold: High-adoption Playwright discipline guide from Currents covering role-based locators,
+  network mocking, parallel sharding, and zero-sleep assertions.
+best_for: QA and full-stack engineers eliminating flaky browser tests in CI pipelines.
+tags:
+  - playwright
+  - e2e
+  - testing
+  - qa
+  - ci-cd
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: currents-dev/playwright-best-practices-skill
+  ref: main
+  path: playwright-best-practices
+  skill_file: playwright-best-practices/SKILL.md
+  pinned_sha: 0b75b5835a87de1fdd202ba965f3bc5a27738fdf
+  license: MIT
+  author: Currents
+  author_type: verified-community
+install:
+  npx_skills: npx skills add currents-dev/playwright-best-practices-skill --skill playwright-best-practices
+  manual_url: https://github.com/currents-dev/playwright-best-practices-skill/tree/0b75b5835a87de1fdd202ba965f3bc5a27738fdf/playwright-best-practices
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T07:31:41.908Z
+  scanner_version: 2.0.0
+  content_sha256: 690c52ad5feae1349622bff6f662ab6c432b21497f206f4076a3775a95e90b39
+  files_scanned: 26
+  skill_md_lines: 304
+  skill_md_bytes: 26306
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 88
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'playwright-best-practices' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (15 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (371 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Moderate SKILL.md budget (304 lines) (+6)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Proven community adoption (451 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 451
+    license: MIT
+    last_pushed_at: 2026-12-06T01:21:45Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

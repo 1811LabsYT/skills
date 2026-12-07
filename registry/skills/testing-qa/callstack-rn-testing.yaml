@@ -1,0 +1,98 @@
+slug: callstack-rn-testing
+name: Callstack React Native Automated Testing
+pillar: testing-qa
+subcategory: browser-e2e-qa
+lifecycle_stage: harden
+summary: Official Callstack workflow for reliable React Native component, integration, and on-device
+  automated mobile testing.
+why_gold: 1.7k+ stars from Callstack, replaces brittle timeout-driven mobile tests with
+  deterministic accessible queries and simulator flows.
+best_for: Writing reliable React Native Testing Library and device-level mobile QA suites for iOS
+  and Android.
+tags:
+  - react-native
+  - mobile-testing
+  - qa
+  - callstack
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: callstackincubator/agent-skills
+  ref: main
+  path: plugins/vendored/.agents/skills/react-native-testing
+  skill_file: plugins/vendored/.agents/skills/react-native-testing/SKILL.md
+  pinned_sha: 59e9d17446a248b21d86f078fcd0bd2d36db1ca4
+  license: MIT
+  author: Callstack
+  author_type: official
+install:
+  npx_skills: npx skills add callstackincubator/agent-skills --skill react-native-testing
+  manual_url: https://github.com/callstackincubator/agent-skills/tree/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/plugins/vendored/.agents/skills/react-native-testing
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:47.273Z
+  scanner_version: 2.0.0
+  content_sha256: fe160f4fddd8a417002473c9a3524adddc1d6e805b00dfb4738841d200af81d2
+  files_scanned: 4
+  skill_md_lines: 162
+  skill_md_bytes: 7315
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 80
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 27
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 14
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'react-native-testing' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (12 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (88 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (162 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (59d ago) (+5)"
+      - "Adoption: Established adoption (1,724 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 1724
+    license: MIT
+    last_pushed_at: 2026-10-08T19:06:40Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

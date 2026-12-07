@@ -1,0 +1,140 @@
+slug: video-shotcraft
+name: Video Shotcraft Promo Director
+pillar: video-audio-production
+subcategory: video-direction
+lifecycle_stage: launch
+summary: Cinematic product promo system for Remotion with 124 shot recipe cards, 150 motion
+  previews, beat sync, and sound design.
+why_gold: 25k+ stars, packs 124 tested shot recipes and beat-synced motion previews so solo builders
+  direct agency-grade product promos.
+best_for: Directing rhythmic product launch promos with tested shot recipes, beat sync, and CapCut
+  or Remotion export.
+tags:
+  - promos
+  - shot-recipes
+  - remotion
+  - beat-sync
+  - video
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Vincentwei1021/video-shotcraft
+  ref: main
+  path: .
+  skill_file: SKILL.md
+  pinned_sha: 4f563b92a0faa6d401ed67249c369609cc304c60
+  license: Apache-2.0
+  author: Vincent Wei
+  author_type: independent
+install:
+  npx_skills: npx skills add Vincentwei1021/video-shotcraft
+  manual_url: https://github.com/Vincentwei1021/video-shotcraft/tree/4f563b92a0faa6d401ed67249c369609cc304c60
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:36.234Z
+  scanner_version: 2.0.0
+  content_sha256: f0ee2153c4c29b51104147d950ea88327aa4b623fdab38972932433c7aedc6e3
+  files_scanned: 26
+  skill_md_lines: 287
+  skill_md_bytes: 21745
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: .github/scripts/showcase-publish.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/lib/helpers/__tests__/helpers.test.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/lib/helpers/motion.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/lib/helpers/rand.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/lib/helpers/shake.ts
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/scripts/build-readme-cover.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: assets/scripts/capture-template.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 81
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 23
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'video-shotcraft' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (3 blocks) (+8)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (287 lines) (+6)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (25,349 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 25349
+    license: Apache-2.0
+    last_pushed_at: 2026-12-05T14:35:03Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

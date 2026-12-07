@@ -1,0 +1,98 @@
+slug: gdpr-data-handling
+name: GDPR Privacy & Data Compliance
+pillar: business-legal-hiring
+subcategory: privacy-compliance
+lifecycle_stage: scale
+summary: Audit PII flows, consent records, DSAR deletion workflows, and GDPR lawful basis controls.
+why_gold: Practical engineering and legal compliance skill covering data minimization, retention
+  schedules, subject access/deletion workflows, and sub-processor DPA checklists.
+best_for: Founders and engineering leads shipping GDPR-compliant SaaS products in Europe and globally.
+tags:
+  - gdpr
+  - privacy
+  - compliance
+  - pii
+  - legal
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: wshobson/agents
+  ref: main
+  path: plugins/hr-legal-compliance/skills/gdpr-data-handling
+  skill_file: plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md
+  pinned_sha: e66c24f24d475dff3d34cc3042038b4003ced44e
+  license: MIT
+  author: Seth Hobson (wshobson)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add wshobson/agents --skill gdpr-data-handling
+  manual_url: https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/hr-legal-compliance/skills/gdpr-data-handling
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:14.131Z
+  scanner_version: 2.0.0
+  content_sha256: a8235dcaa4f8734214773cd86d713a6d7ff7b56fc075b3d7c2c70ca2c6d4fda9
+  files_scanned: 2
+  skill_md_lines: 74
+  skill_md_bytes: 2680
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 88
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 30
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'gdpr-data-handling' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (9 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (74 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (43,279 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 43279
+    license: MIT
+    last_pushed_at: 2026-12-02T15:11:02Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

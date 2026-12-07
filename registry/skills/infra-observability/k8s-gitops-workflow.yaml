@@ -1,0 +1,96 @@
+slug: k8s-gitops-workflow
+name: Kubernetes GitOps (ArgoCD & Flux)
+pillar: infra-observability
+subcategory: ci-cd-containers
+lifecycle_stage: scale
+summary: Run declarative GitOps deployment pipelines with ArgoCD, Flux, and drift reconciliation.
+why_gold: End-to-end GitOps engineering patterns for structuring app-of-apps repositories,
+  progressive canary rollouts, secret sealing, and automated cluster reconciliation.
+best_for: Platform teams automating multi-environment Kubernetes delivery with GitOps.
+tags:
+  - gitops
+  - argocd
+  - flux
+  - kubernetes
+  - ci-cd
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: wshobson/agents
+  ref: main
+  path: plugins/kubernetes-operations/skills/gitops-workflow
+  skill_file: plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md
+  pinned_sha: e66c24f24d475dff3d34cc3042038b4003ced44e
+  license: MIT
+  author: Seth Hobson (wshobson)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add wshobson/agents --skill gitops-workflow
+  manual_url: https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/kubernetes-operations/skills/gitops-workflow
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:56.543Z
+  scanner_version: 2.0.0
+  content_sha256: 9179fe3612e27ac20759f236d62a6d7f3e5f20da3f71789e6c7271675e83e25d
+  files_scanned: 3
+  skill_md_lines: 294
+  skill_md_bytes: 6076
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 81
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'gitops-workflow' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (32 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (32 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (294 lines) (+6)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (43,279 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 43279
+    license: MIT
+    last_pushed_at: 2026-12-02T15:11:02Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

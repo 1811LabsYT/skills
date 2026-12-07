@@ -1,0 +1,104 @@
+slug: humanizer-writing
+name: Humanizer Natural Prose Editor
+pillar: content-writing-social
+subcategory: human-editing
+lifecycle_stage: launch
+summary: Detects and strips robotic LLM cadence, em-dash overuse, and generic clichés to restore
+  sharp, natural human writing.
+why_gold: 77k+ GitHub stars, the gold-standard final editorial pass before publishing essays,
+  founder updates, newsletters, or landing copy.
+best_for: Polishing AI-assisted drafts into crisp, authentic prose that reads like a real human wrote it.
+tags:
+  - editing
+  - anti-ai-writing
+  - prose
+  - copywriting
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: blader/humanizer
+  ref: main
+  path: .
+  skill_file: SKILL.md
+  pinned_sha: a32f24407364c74c812b43c15926d638bee1e072
+  license: MIT
+  author: Siqi Chen
+  author_type: independent
+install:
+  npx_skills: npx skills add blader/humanizer
+  manual_url: https://github.com/blader/humanizer/tree/a32f24407364c74c812b43c15926d638bee1e072
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:25.419Z
+  scanner_version: 2.0.0
+  content_sha256: 6304a28689ca28867017523ea6f707bc1c19e48e9e8f59d490946043caa50ee1
+  files_scanned: 15
+  skill_md_lines: 505
+  skill_md_bytes: 33628
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/validate-package.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 89
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 16
+      safety_hygiene: 9
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'humanizer' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (39 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (8 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (505 lines) (+4)"
+      - "Context: Deep modular disclosure (14 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 30 days (17d ago) (+7)"
+      - "Adoption: Flagship ecosystem adoption (77,671 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 77671
+    license: MIT
+    last_pushed_at: 2026-11-19T18:53:14Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

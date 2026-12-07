@@ -1,0 +1,116 @@
+slug: gstack-ship-guard
+name: gstack Ship, QA & Safety Guard
+pillar: security-hardening
+subcategory: differential-review
+lifecycle_stage: harden
+summary: Full shipping workflow by Garry Tan combining PR review, browser QA, destructive-command
+  guards, and self-verifying PR evidence.
+why_gold: 142k+ GitHub stars, battle-tested end-to-end guardrails so solo builders can merge
+  agent-written PRs with concrete proof instead of hope.
+best_for: Running pre-merge differential reviews, live QA verification, and destructive-command
+  protection before shipping.
+tags:
+  - pr-review
+  - qa
+  - guardrails
+  - shipping
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: garrytan/gstack
+  ref: main
+  path: .
+  skill_file: SKILL.md
+  pinned_sha: 905a8917c62ab39b13b3b05160fe8b9ab04ce75a
+  license: MIT
+  author: Garry Tan
+  author_type: independent
+install:
+  npx_skills: npx skills add garrytan/gstack
+  manual_url: https://github.com/garrytan/gstack/tree/905a8917c62ab39b13b3b05160fe8b9ab04ce75a
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:36.240Z
+  scanner_version: 2.0.0
+  content_sha256: e3b584b03c2fb9ba5c42b38887dc579ef965968ce320e96cf60a0ffa7a118ce3
+  files_scanned: 26
+  skill_md_lines: 185
+  skill_md_bytes: 14555
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: .github/scripts/gate-secret-scan.mjs
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: .github/scripts/history-read.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: .github/scripts/run-cookie-native-qualification.ps1
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 33
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'gstack' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (5 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (6 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (185 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (142,697 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 142697
+    license: MIT
+    last_pushed_at: 2026-12-06T20:10:57Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

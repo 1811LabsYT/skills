@@ -1,0 +1,97 @@
+slug: google-search-console-seo
+name: Google Search Console Indexing & Query Audit
+pillar: launch-seo-distribution
+subcategory: seo-ai-search
+lifecycle_stage: scale
+summary: Analyzes Google Search Console queries, striking-distance keywords, CTR gaps,
+  cannibalization, and indexing drops to prioritize SEO wins.
+why_gold: 2.3k+ star SEO suite by a 16-year builder, turns raw GSC exports into prioritized
+  traffic-recovery and CTR-lift actions.
+best_for: Auditing Google Search Console data for striking-distance keywords, low-CTR pages, and
+  indexing errors.
+tags:
+  - gsc
+  - google-search-console
+  - seo
+  - keywords
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Illyism/seo-skills
+  ref: main
+  path: seo/google-search-console
+  skill_file: seo/google-search-console/SKILL.md
+  pinned_sha: 8611e46c9252823953d743c0ba5dc55e9d8c4649
+  license: MIT
+  author: Ilias Ism
+  author_type: independent
+install:
+  npx_skills: npx skills add Illyism/seo-skills --skill google-search-console
+  manual_url: https://github.com/Illyism/seo-skills/tree/8611e46c9252823953d743c0ba5dc55e9d8c4649/seo/google-search-console
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:44.259Z
+  scanner_version: 2.0.0
+  content_sha256: d00d4b7914d62954aa8e9983dec0e2059228e4fc922543ed648779a9214e7ea6
+  files_scanned: 1
+  skill_md_lines: 106
+  skill_md_bytes: 6373
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 18
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'google-search-console' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Rich executable examples (4 blocks) (+8)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (106 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Established adoption (2,329 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2329
+    license: MIT
+    last_pushed_at: 2026-12-03T13:11:02Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

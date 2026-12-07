@@ -1,0 +1,99 @@
+slug: alpaca-market-data-api
+name: Alpaca Official Market Data & Trading API
+pillar: data-finance-analytics
+subcategory: market-earnings-research
+lifecycle_stage: create
+summary: Official Alpaca skill for integrating real-time and historical equities, options, and
+  crypto market data streams cleanly.
+why_gold: Official 9-year Alpaca org release that eliminates API pagination, rate-limit, and
+  feed-entitlement pitfalls in quant apps.
+best_for: Building stock/crypto data pipelines, backtesting feeds, and brokerage integrations on the
+  Alpaca API.
+tags:
+  - alpaca
+  - market-data
+  - trading-api
+  - finance
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: alpacahq/alpaca-skills
+  ref: main
+  path: skills/broker-api/market-data
+  skill_file: skills/broker-api/market-data/SKILL.md
+  pinned_sha: 0e7c35163ae462730de1f4a0bfafceac82b7d59b
+  license: Apache-2.0
+  author: Alpaca
+  author_type: official
+install:
+  npx_skills: npx skills add alpacahq/alpaca-skills --skill market-data
+  manual_url: https://github.com/alpacahq/alpaca-skills/tree/0e7c35163ae462730de1f4a0bfafceac82b7d59b/skills/broker-api/market-data
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:40.160Z
+  scanner_version: 2.0.0
+  content_sha256: 576099350a26df84412c77000a3c731d89876e389557aa0ee0a9b834023d045e
+  files_scanned: 2
+  skill_md_lines: 124
+  skill_md_bytes: 10340
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 81
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'alpaca-broker-market-data' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (124 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (12d ago) (+9)"
+      - "Adoption: Proven community adoption (175 stars) (+4)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 175
+    license: Apache-2.0
+    last_pushed_at: 2026-11-24T15:40:50Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

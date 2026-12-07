@@ -1,0 +1,97 @@
+slug: meta-ads-operator
+name: Meta Ads Campaign & CAPI Operator
+pillar: launch-seo-distribution
+subcategory: paid-ads-creative
+lifecycle_stage: scale
+summary: Source-grounded Meta Ads workflows for Facebook and Instagram covering Advantage+
+  structure, audience consolidation, creative testing, and CAPI signal health.
+why_gold: 11.5k+ star paid-media suite that catches wasted Meta spend, overlapping ad sets, and
+  broken Conversions API events before scaling budget.
+best_for: Structuring, auditing, and scaling Facebook and Instagram Meta Ads campaigns with clean
+  creative testing and CAPI tracking.
+tags:
+  - meta-ads
+  - facebook-ads
+  - instagram-ads
+  - paid-media
+  - capi
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: AgriciDaniel/claude-ads
+  ref: main
+  path: plugins/paid-ads/skills/ads-meta
+  skill_file: plugins/paid-ads/skills/ads-meta/SKILL.md
+  pinned_sha: 660b53340df3a0fb58347d3b4ea5bd4feff3145b
+  license: MIT
+  author: Daniel Agrici
+  author_type: independent
+install:
+  npx_skills: npx skills add AgriciDaniel/claude-ads --skill ads-meta
+  manual_url: https://github.com/AgriciDaniel/claude-ads/tree/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads/skills/ads-meta
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:44.978Z
+  scanner_version: 2.0.0
+  content_sha256: 9433d34683f2112ad07e4b123ef1758d4b41ef9037e096037cad7bb3150446fa
+  files_scanned: 1
+  skill_md_lines: 54
+  skill_md_bytes: 3003
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 72
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 19
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'ads-meta' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (54 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (11,586 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 11586
+    license: MIT
+    last_pushed_at: 2026-12-02T00:01:44Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

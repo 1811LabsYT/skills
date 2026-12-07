@@ -1,0 +1,95 @@
+slug: snowflake-semantic-views
+name: Snowflake Semantic Views & BI
+pillar: data-finance-analytics
+subcategory: sql-data-analysis
+lifecycle_stage: scale
+summary: Model governed business metrics and Cortex Analyst semantic layers natively in Snowflake.
+why_gold: Official Snowflake Labs skill for defining Semantic Views, verified business dimensions,
+  and SQL metric definitions that power trustworthy self-serve BI and AI SQL queries.
+best_for: Analytics engineers defining governed metric layers and AI-ready semantic models in Snowflake.
+tags:
+  - snowflake
+  - semantic-layer
+  - sql
+  - bi
+  - analytics
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: Snowflake-Labs/agent-skills
+  ref: main
+  path: plugins/snowflake-mcp-devin/skills/snowflake-semantic-views
+  skill_file: plugins/snowflake-mcp-devin/skills/snowflake-semantic-views/SKILL.md
+  pinned_sha: f0604242ee088c9dd31d858611d4e12e563e76b4
+  license: Apache-2.0
+  author: Snowflake-Labs
+  author_type: official
+install:
+  npx_skills: npx skills add Snowflake-Labs/agent-skills --skill snowflake-semantic-views
+  manual_url: https://github.com/Snowflake-Labs/agent-skills/tree/f0604242ee088c9dd31d858611d4e12e563e76b4/plugins/snowflake-mcp-devin/skills/snowflake-semantic-views
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:56.736Z
+  scanner_version: 2.0.0
+  content_sha256: 16cd9856d062590864d7a10935472e3e71fb586c565f2d4d9b7bce560dec7573
+  files_scanned: 1
+  skill_md_lines: 127
+  skill_md_bytes: 3869
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 68
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 19
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'snowflake-semantic-views' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (5 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Context: Optimal SKILL.md token budget (127 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Growing adoption (50 stars) (+3)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 50
+    license: Apache-2.0
+    last_pushed_at: 2026-12-03T14:21:45Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

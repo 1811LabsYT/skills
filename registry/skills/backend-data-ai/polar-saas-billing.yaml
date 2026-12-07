@@ -1,0 +1,98 @@
+slug: polar-saas-billing
+name: Polar Official Merchant-of-Record Billing
+pillar: backend-data-ai
+subcategory: payments-billing
+lifecycle_stage: launch
+summary: Official Polar.sh skill for integrating global Merchant-of-Record checkout, subscriptions,
+  usage metering, and verified webhooks.
+why_gold: Official Polar release giving indie SaaS and developer tools modern MoR billing and tax
+  compliance as a clean Stripe/Paddle alternative.
+best_for: Integrating Polar.sh subscriptions, license keys, usage-based billing, and webhooks in SaaS apps.
+tags:
+  - polar
+  - payments
+  - billing
+  - saas-mor
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: polarsource/skills
+  ref: main
+  path: skills/polar-integration
+  skill_file: skills/polar-integration/SKILL.md
+  pinned_sha: 1b940ce7cdc66da036c6f32ffcfb38ecb95ee6a5
+  license: MIT
+  author: Polar
+  author_type: official
+install:
+  npx_skills: npx skills add polarsource/skills --skill polar-integration
+  manual_url: https://github.com/polarsource/skills/tree/1b940ce7cdc66da036c6f32ffcfb38ecb95ee6a5/skills/polar-integration
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:26.947Z
+  scanner_version: 2.0.0
+  content_sha256: 9c4892afe03bdf3515a729e72c626df972b9ae9ef5d6105578463ed8f874d855
+  files_scanned: 3
+  skill_md_lines: 361
+  skill_md_bytes: 20965
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 88
+    grade: A+
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 33
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 14
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'polar-integration' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (19 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (29 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (361 lines) (+6)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 8
+    license: MIT
+    last_pushed_at: 2026-12-04T11:37:37Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

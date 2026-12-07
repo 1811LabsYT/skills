@@ -1,0 +1,100 @@
+slug: youtube-talking-head-cut
+name: YouTube Talking-Head Auto-Cut
+pillar: video-audio-production
+subcategory: youtube-workflow
+lifecycle_stage: launch
+summary: Takes raw talking-head footage, tightens silences and retakes cleanly, and preps timestamps
+  for coded Remotion B-roll overlays.
+why_gold: Turns hours of tedious rough-cut assembly into a repeatable pipeline so YouTubers focus on
+  recording instead of scrubbing timelines.
+best_for: Auto-cutting raw talking-head recordings into crisp, tight YouTube timelines ready for
+  B-roll and thumbnails.
+tags:
+  - youtube
+  - talking-head
+  - rough-cut
+  - editing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: hassancs91/claude-youtube-editor
+  ref: main
+  path: .claude/skills/clean-cut
+  skill_file: .claude/skills/clean-cut/SKILL.md
+  pinned_sha: d490d718a1204114d562919229c772cc787c2fca
+  license: MIT
+  author: Hassan
+  author_type: independent
+install:
+  npx_skills: npx skills add hassancs91/claude-youtube-editor --skill clean-cut
+  manual_url: https://github.com/hassancs91/claude-youtube-editor/tree/d490d718a1204114d562919229c772cc787c2fca/.claude/skills/clean-cut
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:38.769Z
+  scanner_version: 2.0.0
+  content_sha256: b93ee0f1bb6c0c0f744f82a25389738b695ed8350d3e1bc6dede887e6ee6742b
+  files_scanned: 1
+  skill_md_lines: 150
+  skill_md_bytes: 17440
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 83
+    grade: A
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 27
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 15
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'clean-cut' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (150 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (30d ago) (+7)"
+      - "Adoption: Proven community adoption (404 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 404
+    license: MIT
+    last_pushed_at: 2026-11-05T20:24:26Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

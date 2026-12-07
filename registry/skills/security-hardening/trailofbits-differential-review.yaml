@@ -1,0 +1,100 @@
+slug: trailofbits-differential-review
+name: Trail of Bits Security Differential PR Review
+pillar: security-hardening
+subcategory: differential-review
+lifecycle_stage: harden
+summary: Official Trail of Bits methodology for auditing git diffs and pull requests for privilege
+  escalation, auth regressions, and subtle vulnerabilities.
+why_gold: 8.7k+ star flagship security skill from Trail of Bits that focuses agent review strictly
+  on security-critical diff surface area.
+best_for: Auditing high-stakes pull requests and release diffs for security regressions and broken
+  invariants.
+tags:
+  - trail-of-bits
+  - security-review
+  - appsec
+  - pr-audit
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: trailofbits/skills
+  ref: main
+  path: plugins/differential-review/skills/differential-review
+  skill_file: plugins/differential-review/skills/differential-review/SKILL.md
+  pinned_sha: 149d7b21f4067765b82e67029730b42d228ef4b4
+  license: CC-BY-SA-4.0
+  author: Trail of Bits
+  author_type: official
+install:
+  npx_skills: npx skills add trailofbits/skills --skill differential-review
+  manual_url: https://github.com/trailofbits/skills/tree/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/differential-review/skills/differential-review
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:44.242Z
+  scanner_version: 2.0.0
+  content_sha256: 0c2a66369f3a9224e9e35183a5d3897afebefc4753ffbe0139dbb386f556eed9
+  files_scanned: 6
+  skill_md_lines: 226
+  skill_md_bytes: 7439
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 96
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 32
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'differential-review' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (19 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (60 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (226 lines) (+8)"
+      - "Context: Deep modular disclosure (5 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (8,674 stars) (+6)"
+      - "Provenance: Open-source license (CC-BY-SA-4.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 8674
+    license: CC-BY-SA-4.0
+    last_pushed_at: 2026-12-02T16:36:49Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

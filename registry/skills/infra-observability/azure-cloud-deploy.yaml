@@ -1,0 +1,123 @@
+slug: azure-cloud-deploy
+name: Microsoft Azure Official App Deployment
+pillar: infra-observability
+subcategory: cloud-deployment
+lifecycle_stage: launch
+summary: Official Microsoft Azure deployment guide covering Azure Container Apps, App Service,
+  Bicep/azd provisioning, and managed identities.
+why_gold: Official Microsoft release (1.7k+ stars) encoding current Azure deployment best practices
+  with passwordless Managed Identity defaults.
+best_for: Deploying web apps, APIs, and containers onto Microsoft Azure using azd, Bicep, and Container Apps.
+tags:
+  - azure
+  - microsoft
+  - cloud-deployment
+  - bicep
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: microsoft/azure-skills
+  ref: main
+  path: skills/azure-deploy
+  skill_file: skills/azure-deploy/SKILL.md
+  pinned_sha: 75b5f57cb2aa5334e2fa704bedc746c3fb93d71b
+  license: MIT
+  author: Microsoft Azure
+  author_type: official
+install:
+  npx_skills: npx skills add microsoft/azure-skills --skill azure-deploy
+  manual_url: https://github.com/microsoft/azure-skills/tree/75b5f57cb2aa5334e2fa704bedc746c3fb93d71b/skills/azure-deploy
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:39.697Z
+  scanner_version: 2.0.0
+  content_sha256: e289ffb6c1545d01cd60e13cdf9de5dcb9de0886302cc2d641d648b62c657673
+  files_scanned: 26
+  skill_md_lines: 98
+  skill_md_bytes: 6632
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: references/recipes/azd/scripts/apply-migrations.ps1
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: references/recipes/azd/scripts/apply-migrations.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: references/recipes/azd/scripts/grant-and-migrate.ps1
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: references/recipes/azd/scripts/grant-and-migrate.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 97
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'azure-deploy' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (147 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (98 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Established adoption (1,694 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 1694
+    license: MIT
+    last_pushed_at: 2026-12-04T16:26:27Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

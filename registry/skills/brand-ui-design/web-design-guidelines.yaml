@@ -1,0 +1,96 @@
+slug: web-design-guidelines
+name: Web Interface Guidelines Audit
+pillar: brand-ui-design
+subcategory: accessibility-ux
+lifecycle_stage: harden
+summary: Official Vercel UI review skill auditing web interfaces for interaction details, focus
+  states, typography, forms, and layout resilience.
+why_gold: Acts as a senior design-engineer reviewer before launch, catching subtle form, keyboard,
+  contrast, and layout bugs solo builders easily miss.
+best_for: Ideal for a fast pre-launch UX & visual craft polish sweep across any web interface.
+tags:
+  - accessibility
+  - ui-audit
+  - ux
+  - polish
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: vercel-labs/agent-skills
+  ref: main
+  path: skills/web-design-guidelines
+  skill_file: skills/web-design-guidelines/SKILL.md
+  pinned_sha: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+  license: MIT
+  author: Vercel Labs
+  author_type: official
+install:
+  npx_skills: npx skills add vercel-labs/agent-skills --skill web-design-guidelines
+  manual_url: https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:12.588Z
+  scanner_version: 2.0.0
+  content_sha256: 0c888e460865b03203dda1e9324afbc386b1f4ee461176faaf262097634e5762
+  files_scanned: 2
+  skill_md_lines: 52
+  skill_md_bytes: 2077
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 72
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 24
+      progressive_disclosure: 9
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'web-design-guidelines' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (5 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Compact SKILL.md (52 lines) (+5)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (16d ago) (+7)"
+      - "Adoption: Flagship ecosystem adoption (35,534 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 35534
+    license: null
+    last_pushed_at: 2026-11-20T19:20:13Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

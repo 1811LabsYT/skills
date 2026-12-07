@@ -1,0 +1,98 @@
+slug: prisma-orm-client
+name: Prisma Official ORM & Client API Patterns
+pillar: backend-data-ai
+subcategory: databases-sql
+lifecycle_stage: create
+summary: Official Prisma guide for type-safe schemas, migrations, relations, interactive
+  transactions, and serverless client instantiation.
+why_gold: Official Prisma maintainer skill that stops agents from generating outdated Prisma v4
+  syntax or leaking connections in dev.
+best_for: Writing clean Prisma schemas, migrations, type-safe queries, and transactions in
+  TypeScript backends.
+tags:
+  - prisma
+  - orm
+  - postgres
+  - typescript
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: prisma/skills
+  ref: main
+  path: prisma-client-api
+  skill_file: prisma-client-api/SKILL.md
+  pinned_sha: 8bc720f16102b3acce16e789c027f19b26492e87
+  license: MIT
+  author: Prisma
+  author_type: official
+install:
+  npx_skills: npx skills add prisma/skills --skill prisma-client-api
+  manual_url: https://github.com/prisma/skills/tree/8bc720f16102b3acce16e789c027f19b26492e87/prisma-client-api
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:28.250Z
+  scanner_version: 2.0.0
+  content_sha256: b252ef07eec97616c26af4b07de167189b0cf1b89eb7b23d4792352743083492
+  files_scanned: 9
+  skill_md_lines: 217
+  skill_md_bytes: 6346
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 83
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'prisma-client-api' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (19 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (136 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (217 lines) (+8)"
+      - "Context: Deep modular disclosure (8 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Growing adoption (83 stars) (+3)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 83
+    license: MIT
+    last_pushed_at: 2026-12-03T13:11:14Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

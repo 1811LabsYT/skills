@@ -1,0 +1,99 @@
+slug: angular-developer-official
+name: Angular Modern Signals Official
+pillar: frontend-fullstack
+subcategory: component-architecture
+lifecycle_stage: create
+summary: Build standalone Angular apps with Signals, zoneless change detection, and official patterns.
+why_gold: Official Angular team skill covering standalone components, Signals reactivity,
+  control-flow syntax, RxJS interop, and enterprise testing conventions.
+best_for: Enterprise frontend teams shipping modern standalone Angular applications with Signals.
+tags:
+  - angular
+  - signals
+  - typescript
+  - frontend
+  - enterprise
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: angular/skills
+  ref: main
+  path: angular-developer
+  skill_file: angular-developer/SKILL.md
+  pinned_sha: a61e759e3ed3bd99d2ca145cd269803a2dbe09ee
+  license: Unknown
+  author: angular
+  author_type: official
+install:
+  npx_skills: npx skills add angular/skills --skill angular-developer
+  manual_url: https://github.com/angular/skills/tree/a61e759e3ed3bd99d2ca145cd269803a2dbe09ee/angular-developer
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:07.310Z
+  scanner_version: 2.0.0
+  content_sha256: 95bac23006ffb597fa1676b1b70a38cc379c83b38d48b19cc6af3c8a4a4a3389
+  files_scanned: 26
+  skill_md_lines: 151
+  skill_md_bytes: 12113
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 98
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'angular-developer' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (13 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (129 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (151 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Established adoption (746 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 746
+    license: null
+    last_pushed_at: 2026-12-06T09:23:53Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

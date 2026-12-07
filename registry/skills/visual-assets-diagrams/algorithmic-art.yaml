@@ -1,0 +1,103 @@
+slug: algorithmic-art
+name: Generative Algorithmic & Creative Art
+pillar: visual-assets-diagrams
+subcategory: generative-imagery
+lifecycle_stage: launch
+summary: Creative coding workflow for generating bespoke, deterministic geometric and algorithmic
+  artwork using p5.js and seeded randomness.
+why_gold: Creates original, brand-distinctive generative hero backgrounds and editorial art that
+  never look like stock AI illustrations.
+best_for: Creating bespoke generative art, mathematical patterns, or interactive p5.js visuals.
+tags:
+  - generative-art
+  - p5js
+  - creative-coding
+  - visuals
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: anthropics/skills
+  ref: main
+  path: skills/algorithmic-art
+  skill_file: skills/algorithmic-art/SKILL.md
+  pinned_sha: c82f95bc9d46711013adb11f692bcd915f559ce0
+  license: Apache-2.0
+  author: Anthropic
+  author_type: official
+install:
+  npx_skills: npx skills add anthropics/skills --skill algorithmic-art
+  manual_url: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:13:42.248Z
+  scanner_version: 2.0.0
+  content_sha256: 7135034e86c6966db306e886912e2601854757ff7e96bad25554057b9ece0bef
+  files_scanned: 3
+  skill_md_lines: 405
+  skill_md_bytes: 19769
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: templates/generator_template.js
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 82
+    grade: A
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 26
+      progressive_disclosure: 14
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'algorithmic-art' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (18 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (5 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Moderate SKILL.md budget (405 lines) (+6)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (205,092 stars) (+7)"
+      - "Provenance: Open-source license (Complete terms in LICENSE.txt) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 205092
+    license: null
+    last_pushed_at: 2026-12-04T17:29:03Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

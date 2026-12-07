@@ -1,0 +1,94 @@
+slug: frontend-design
+name: Frontend Design Craft
+pillar: brand-ui-design
+subcategory: ui-design
+lifecycle_stage: create
+summary: Official Anthropic design craft skill pushing agents toward distinctive art direction, bold
+  visual hierarchy, purposeful motion, and crisp CSS.
+why_gold: Eliminates generic purple-gradient 'AI-slop' layouts by demanding intentional aesthetic
+  direction and memorable visual polish on every page.
+best_for: Designing bespoke, editorial, or high-impact visual interfaces where originality matters most.
+tags:
+  - frontend
+  - ui-design
+  - aesthetics
+  - typography
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: anthropics/skills
+  ref: main
+  path: skills/frontend-design
+  skill_file: skills/frontend-design/SKILL.md
+  pinned_sha: c82f95bc9d46711013adb11f692bcd915f559ce0
+  license: Apache-2.0
+  author: Anthropic
+  author_type: official
+install:
+  npx_skills: npx skills add anthropics/skills --skill frontend-design
+  manual_url: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:08:52.595Z
+  scanner_version: 2.0.0
+  content_sha256: 0068eadb6d5ab4cee3b7c7e57ddb231f0febc48536927cdf06ae962d300e2f9d
+  files_scanned: 2
+  skill_md_lines: 72
+  skill_md_bytes: 9390
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 69
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 13
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'frontend-design' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (6 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (72 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (205,092 stars) (+7)"
+      - "Provenance: Open-source license (Complete terms in LICENSE.txt) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 205092
+    license: null
+    last_pushed_at: 2026-12-04T17:29:03Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

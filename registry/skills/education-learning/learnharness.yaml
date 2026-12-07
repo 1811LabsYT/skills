@@ -1,0 +1,117 @@
+slug: learnharness
+name: LearnHarness Active Study System
+pillar: education-learning
+subcategory: study-flashcards
+lifecycle_stage: create
+summary: Structured learning harness that breaks difficult subjects into active-recall drills,
+  spaced checkpoints, and mastery diagnostics.
+why_gold: 15k+ stars in its first two months for turning AI chat sessions into a repeatable
+  curriculum with real retention checks.
+best_for: Mastering dense technical topics, languages, or exam material via structured recall drills
+  and progress tracking.
+tags:
+  - active-recall
+  - study
+  - learning-harness
+  - mastery
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: amosblomqvist/learnharness
+  ref: main
+  path: skills/learnharness
+  skill_file: skills/learnharness/SKILL.md
+  pinned_sha: 58553c6a980ac0f396524c7ae462cf497d0dbd29
+  license: AGPL-3.0
+  author: Amos Blomqvist
+  author_type: independent
+install:
+  npx_skills: npx skills add amosblomqvist/learnharness --skill learnharness
+  manual_url: https://github.com/amosblomqvist/learnharness/tree/58553c6a980ac0f396524c7ae462cf497d0dbd29/skills/learnharness
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:00.281Z
+  scanner_version: 2.0.0
+  content_sha256: 01525bf9c8cff7be57ed9460a7c1935b36fe7160920db495998b0700a24ad471
+  files_scanned: 6
+  skill_md_lines: 165
+  skill_md_bytes: 8899
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/_data.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/graph.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/sessions.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 27
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'learnharness' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (4 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (165 lines) (+8)"
+      - "Context: Deep modular disclosure (5 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (15,806 stars) (+7)"
+      - "Provenance: Open-source license (AGPL-3.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 15806
+    license: AGPL-3.0
+    last_pushed_at: 2026-12-05T17:00:20Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

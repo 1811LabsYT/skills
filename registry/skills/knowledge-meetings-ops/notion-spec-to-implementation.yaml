@@ -1,0 +1,100 @@
+slug: notion-spec-to-implementation
+name: Notion Spec to Implementation
+pillar: knowledge-meetings-ops
+subcategory: product-specs-planning
+lifecycle_stage: create
+summary: Structured workflow for pulling product specifications from Notion, decomposing
+  requirements, and driving tracked code execution.
+why_gold: Bridges the gap for founders who manage product PRDs in Notion by turning living docs into
+  concrete engineering tasks and code changes.
+best_for: When your product specs and roadmaps live inside Notion workspaces rather than local
+  Markdown files.
+tags:
+  - notion
+  - specs
+  - implementation
+  - planning
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: openai/skills
+  ref: main
+  path: skills/.curated/notion-spec-to-implementation
+  skill_file: skills/.curated/notion-spec-to-implementation/SKILL.md
+  pinned_sha: 49f948faa9258a0c61caceaf225e179651397431
+  license: Apache-2.0
+  author: OpenAI Curated
+  author_type: verified-community
+install:
+  npx_skills: npx skills add openai/skills --skill notion-spec-to-implementation
+  manual_url: https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-spec-to-implementation
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:25.985Z
+  scanner_version: 2.0.0
+  content_sha256: 05ee77a2d888c0b4622987690864420e9d5b174f756bb8870874362e4e99fce2
+  files_scanned: 17
+  skill_md_lines: 59
+  skill_md_bytes: 3521
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 94
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 33
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'notion-spec-to-implementation' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (69 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (59 lines) (+8)"
+      - "Context: Deep modular disclosure (16 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (39d ago) (+5)"
+      - "Adoption: Flagship ecosystem adoption (29,348 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 29348
+    license: null
+    last_pushed_at: 2026-10-28T17:31:41Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

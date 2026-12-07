@@ -1,0 +1,97 @@
+slug: perfect-docs
+name: Pragmatic Living Codebase Docs
+pillar: office-documents
+subcategory: technical-docs
+lifecycle_stage: scale
+summary: Independent developer-experience skill for writing tight, accurate quickstarts and
+  repository docs that stay in sync with real code.
+why_gold: Keeps open-source READMEs and product quickstarts scannable so developers hit 'hello
+  world' in under 2 minutes.
+best_for: Tightening an open-source README or developer quickstart guide for minimal friction.
+tags:
+  - docs
+  - readme
+  - onboarding
+  - dx
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mattpocock/skills
+  ref: main
+  path: skills/in-progress/perfect-docs
+  skill_file: skills/in-progress/perfect-docs/SKILL.md
+  pinned_sha: f72828b1963140a33111a18bb3c4c64ebac305bc
+  license: MIT
+  author: Matt Pocock
+  author_type: independent
+install:
+  npx_skills: npx skills add mattpocock/skills --skill perfect-docs
+  manual_url: https://github.com/mattpocock/skills/tree/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/in-progress/perfect-docs
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:03.339Z
+  scanner_version: 2.0.0
+  content_sha256: 07a68513525c3c9581756e480ffdb88432d0f4c27b89b495d23a0d90b4e77219
+  files_scanned: 8
+  skill_md_lines: 67
+  skill_md_bytes: 4892
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 82
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 21
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'perfect-docs' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (5 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (67 lines) (+8)"
+      - "Context: Deep modular disclosure (7 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (341,138 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 341138
+    license: MIT
+    last_pushed_at: 2026-12-06T19:35:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

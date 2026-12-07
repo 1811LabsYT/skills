@@ -1,0 +1,100 @@
+slug: gamedev-engine-router
+name: Multi-Engine Game Dev Router (Godot, Unity, Unreal)
+pillar: frontend-fullstack
+subcategory: component-architecture
+lifecycle_stage: create
+summary: Engine-verified game development router spanning Godot, Unity, Unreal, Roblox, Three.js,
+  and Phaser across physics, AI, camera, and audio.
+why_gold: 13.6k+ stars, tested against real game engines so agents stop hallucinating outdated
+  Unity/Godot APIs and broken game loops.
+best_for: Routing coding agents cleanly into engine-specific architecture for Godot, Unity, Unreal,
+  Three.js, or Phaser games.
+tags:
+  - gamedev
+  - godot
+  - unity
+  - unreal
+  - threejs
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: gamedev-skills/awesome-gamedev-agent-skills
+  ref: main
+  path: router
+  skill_file: router/SKILL.md
+  pinned_sha: 523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10
+  license: Apache-2.0
+  author: GameDev Skills
+  author_type: verified-community
+install:
+  npx_skills: npx skills add gamedev-skills/awesome-gamedev-agent-skills --skill router
+  manual_url: https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10/router
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:21.746Z
+  scanner_version: 2.0.0
+  content_sha256: 7a376f3de4173406e4d1c8e6a877c9f5cf4d3a9ef594f7cdc4ace900aca0a7a9
+  files_scanned: 5
+  skill_md_lines: 355
+  skill_md_bytes: 26038
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 13
+      instructional_clarity: 26
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'router' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (19 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (355 lines) (+6)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (13,650 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 13650
+    license: Apache-2.0
+    last_pushed_at: 2026-12-04T14:03:46Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

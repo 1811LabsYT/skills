@@ -1,0 +1,97 @@
+slug: godogen-godot-games
+name: Godogen Godot Engine Builder
+pillar: visual-assets-diagrams
+subcategory: generative-imagery
+lifecycle_stage: create
+summary: Production Godot game-engine guide for building interactive 2D/3D worlds, shaders, scenes,
+  and real-time rendered visual experiences.
+why_gold: 7.5k+ stars from a 13-year GitHub veteran, teaches agents clean Godot scene trees and
+  GDScript patterns that actually run on first launch.
+best_for: Building indie 2D and 3D games or interactive real-time visuals in Godot with clean scene
+  architecture.
+tags:
+  - godot
+  - gamedev
+  - 3d
+  - interactive
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: htdt/godogen
+  ref: master
+  path: skills/engine-guide
+  skill_file: skills/engine-guide/SKILL.md
+  pinned_sha: 07eaa1d11e82dc15bfdee1fcda994ec09cb6d965
+  license: MIT
+  author: htdt
+  author_type: independent
+install:
+  npx_skills: npx skills add htdt/godogen --skill engine-guide
+  manual_url: https://github.com/htdt/godogen/tree/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965/skills/engine-guide
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:14:03.555Z
+  scanner_version: 2.0.0
+  content_sha256: 617a2502bee97db9bf7c539c35ba5c5a89500aecadb954627f6cd685d9f17fcb
+  files_scanned: 8
+  skill_md_lines: 37
+  skill_md_bytes: 5152
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 85
+    grade: A
+    breakdown:
+      spec_conformance: 10
+      instructional_clarity: 28
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'engine-guide' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Depth: Rich executable examples (6 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (37 lines) (+8)"
+      - "Context: Deep modular disclosure (7 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 30 days (15d ago) (+7)"
+      - "Adoption: Strong ecosystem adoption (7,565 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 7565
+    license: MIT
+    last_pushed_at: 2026-11-21T19:59:32Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

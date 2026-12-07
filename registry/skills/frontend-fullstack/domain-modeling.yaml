@@ -1,0 +1,96 @@
+slug: domain-modeling
+name: TypeScript Domain Modeling
+pillar: frontend-fullstack
+subcategory: component-architecture
+lifecycle_stage: create
+summary: Independent TypeScript craft skill for modeling business domains with discriminated unions,
+  branded types, and illegal-state prevention.
+why_gold: Catches whole classes of billing, auth, and state-machine bugs at compile time before a
+  single user ever hits them in production.
+best_for: Modeling core TypeScript data structures, state machines, and shared frontend/backend contracts.
+tags:
+  - typescript
+  - domain-modeling
+  - types
+  - architecture
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mattpocock/skills
+  ref: main
+  path: skills/engineering/domain-modeling
+  skill_file: skills/engineering/domain-modeling/SKILL.md
+  pinned_sha: f72828b1963140a33111a18bb3c4c64ebac305bc
+  license: MIT
+  author: Matt Pocock
+  author_type: independent
+install:
+  npx_skills: npx skills add mattpocock/skills --skill domain-modeling
+  manual_url: https://github.com/mattpocock/skills/tree/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/domain-modeling
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:16.559Z
+  scanner_version: 2.0.0
+  content_sha256: 09f5fd4f09cf45583103383abd3428bd1ad992a61fb8033bbcff13c353850d1a
+  files_scanned: 4
+  skill_md_lines: 75
+  skill_md_bytes: 3426
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 76
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 22
+      progressive_disclosure: 13
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'domain-modeling' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (5 blocks) (+8)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (75 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (341,138 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 341138
+    license: MIT
+    last_pushed_at: 2026-12-06T19:35:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

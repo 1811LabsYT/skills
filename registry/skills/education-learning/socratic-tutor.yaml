@@ -1,0 +1,97 @@
+slug: socratic-tutor
+name: Jane Street Socratic Tutor
+pillar: education-learning
+subcategory: coaching-mentorship
+lifecycle_stage: create
+summary: Official Jane Street Socratic tutoring skill that guides learners to derive proofs,
+  algorithms, and mental models instead of spoon-feeding answers.
+why_gold: Released by Jane Street in Nov 2026 (16k+ stars); enforces disciplined Socratic
+  questioning so you genuinely internalize hard concepts.
+best_for: Learning algorithms, math, systems design, or new domains through guided inquiry rather
+  than passive answers.
+tags:
+  - socratic
+  - tutoring
+  - learning
+  - mentorship
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: janestreet/agent_skills
+  ref: master
+  path: socratic-tutor
+  skill_file: socratic-tutor/SKILL.md
+  pinned_sha: 45a7e47ad18b692e0df94df5619bc38b482f3d51
+  license: MIT
+  author: Jane Street
+  author_type: official
+install:
+  npx_skills: npx skills add janestreet/agent_skills --skill socratic-tutor
+  manual_url: https://github.com/janestreet/agent_skills/tree/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:06.611Z
+  scanner_version: 2.0.0
+  content_sha256: dc31a8f230275615e8623bc8dc5b73fb934eecc3514fa1bb14d414a498c0b553
+  files_scanned: 1
+  skill_md_lines: 103
+  skill_md_bytes: 5243
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 14
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'socratic-tutor' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (8 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (103 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (6d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (17,163 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 17163
+    license: MIT
+    last_pushed_at: 2026-11-30T15:10:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

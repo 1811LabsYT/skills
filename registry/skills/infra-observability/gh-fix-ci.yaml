@@ -1,0 +1,103 @@
+slug: gh-fix-ci
+name: GitHub Actions CI Failure Diagnostics
+pillar: infra-observability
+subcategory: ci-cd-containers
+lifecycle_stage: scale
+summary: Inspects failing GitHub Actions checks, pulls job logs cleanly, diagnoses root causes, and
+  proposes minimal verified CI fixes.
+why_gold: Reclaims hours solo builders lose staring at cryptic CI logs across lint, build,
+  typecheck, and deploy pipelines.
+best_for: Diagnosing and fixing broken GitHub Actions CI/CD workflows and PR checks.
+tags:
+  - ci-cd
+  - github-actions
+  - debugging
+  - devops
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: openai/skills
+  ref: main
+  path: skills/.curated/gh-fix-ci
+  skill_file: skills/.curated/gh-fix-ci/SKILL.md
+  pinned_sha: 49f948faa9258a0c61caceaf225e179651397431
+  license: Apache-2.0
+  author: OpenAI Curated
+  author_type: verified-community
+install:
+  npx_skills: npx skills add openai/skills --skill gh-fix-ci
+  manual_url: https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-fix-ci
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:50.970Z
+  scanner_version: 2.0.0
+  content_sha256: bc1b1fb47bf99f4a74972fc33ef932f72cbda73a8f58c7911804e56f6a80119f
+  files_scanned: 4
+  skill_md_lines: 70
+  skill_md_bytes: 3651
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/inspect_pr_checks.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 80
+    grade: A
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 24
+      progressive_disclosure: 16
+      safety_hygiene: 9
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'gh-fix-ci' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (7 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (70 lines) (+8)"
+      - "Context: Modular disclosure (3 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 60 days (39d ago) (+5)"
+      - "Adoption: Flagship ecosystem adoption (29,348 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 29348
+    license: null
+    last_pushed_at: 2026-10-28T17:31:41Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

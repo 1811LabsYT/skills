@@ -1,0 +1,98 @@
+slug: competitive-platform-analysis
+name: Competitive Platform & Architecture Analysis
+pillar: research-synthesis
+subcategory: competitor-intel
+lifecycle_stage: create
+summary: Deep community analysis workflow for tearing down competing developer platforms, APIs,
+  workflows, and ecosystem moats.
+why_gold: Goes deeper than marketing bullet points, analyzing competing products' developer UX,
+  technical trade-offs, and distribution loops.
+best_for: Tearing down competing technical/developer products, APIs, or ecosystem platforms.
+tags:
+  - competitors
+  - platform-analysis
+  - strategy
+  - teardown
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: affaan-m/everything-claude-code
+  ref: main
+  path: .agents/skills/competitive-platform-analysis
+  skill_file: .agents/skills/competitive-platform-analysis/SKILL.md
+  pinned_sha: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+  license: MIT
+  author: Affaan Mustafa (ECC)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add affaan-m/everything-claude-code --skill competitive-platform-analysis
+  manual_url: https://github.com/affaan-m/everything-claude-code/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/.agents/skills/competitive-platform-analysis
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:09.442Z
+  scanner_version: 2.0.0
+  content_sha256: 050c61ea39d3187fc735f51de362d78bdd38159133c79aeb0897c72d03c48f48
+  files_scanned: 2
+  skill_md_lines: 216
+  skill_md_bytes: 12004
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 85
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 27
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'competitive-platform-analysis' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (12 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (216 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (317,622 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 317622
+    license: MIT
+    last_pushed_at: 2026-12-01T22:33:12Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

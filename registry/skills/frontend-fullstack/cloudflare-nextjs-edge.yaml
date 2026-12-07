@@ -1,0 +1,98 @@
+slug: cloudflare-nextjs-edge
+name: Next.js on Cloudflare Workers (OpenNext)
+pillar: frontend-fullstack
+subcategory: react-nextjs
+lifecycle_stage: launch
+summary: Official Cloudflare guide for deploying full-stack Next.js App Router apps on Cloudflare
+  Workers via OpenNext with R2 incremental caching.
+why_gold: Eliminates Node.js compatibility traps and caching misconfigurations when deploying
+  Next.js to Cloudflare edge.
+best_for: Deploying Next.js apps onto Cloudflare Workers with OpenNext, R2 caching, and clean
+  environment bindings.
+tags:
+  - cloudflare
+  - nextjs
+  - opennext
+  - edge
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: cloudflare/skills
+  ref: main
+  path: skills/nextjs-on-cloudflare
+  skill_file: skills/nextjs-on-cloudflare/SKILL.md
+  pinned_sha: 47dfc2ce969bf62acf8bc231198ade4bb02712e0
+  license: Apache-2.0
+  author: Cloudflare
+  author_type: official
+install:
+  npx_skills: npx skills add cloudflare/skills --skill nextjs-on-cloudflare
+  manual_url: https://github.com/cloudflare/skills/tree/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/nextjs-on-cloudflare
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:13.943Z
+  scanner_version: 2.0.0
+  content_sha256: 3eb99db89956f5ea59dc93f8139b87d1e8cd41795f6aab781db1ad805ab5e63d
+  files_scanned: 2
+  skill_md_lines: 38
+  skill_md_bytes: 2898
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 83
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 26
+      progressive_disclosure: 17
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'nextjs-on-cloudflare' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (1 block) (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (38 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,607 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3607
+    license: Apache-2.0
+    last_pushed_at: 2026-12-02T22:39:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

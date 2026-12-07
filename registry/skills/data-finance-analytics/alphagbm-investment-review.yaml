@@ -1,0 +1,110 @@
+slug: alphagbm-investment-review
+name: AlphaGBM Structured Investment Review
+pillar: data-finance-analytics
+subcategory: market-earnings-research
+lifecycle_stage: scale
+summary: Disciplined equity investment memo workflow with explicit data boundaries, bull/bear
+  theses, risk catalysts, and thesis invalidation checks.
+why_gold: 3.3k+ stars, enforces strict data provenance and explicit usage limits so financial
+  analysis never hallucinates numbers.
+best_for: Writing balanced bull/bear stock research memos and reviewing thesis risks with clear
+  data-source boundaries.
+tags:
+  - investing
+  - equity-research
+  - finance
+  - memos
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: AlphaGBM/skills
+  ref: main
+  path: skills/core/alphagbm-investment-review
+  skill_file: skills/core/alphagbm-investment-review/SKILL.md
+  pinned_sha: 0aabeb58c41e6ad6f47186f245796e955dfc2e30
+  license: MIT
+  author: AlphaGBM
+  author_type: verified-community
+install:
+  npx_skills: npx skills add AlphaGBM/skills --skill alphagbm-investment-review
+  manual_url: https://github.com/AlphaGBM/skills/tree/0aabeb58c41e6ad6f47186f245796e955dfc2e30/skills/core/alphagbm-investment-review
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:40.961Z
+  scanner_version: 2.0.0
+  content_sha256: 18ceba4f4073d5f2b6da613bef56cc4bfa8b34953a1f0c409ee64982cdb1ea65
+  files_scanned: 6
+  skill_md_lines: 67
+  skill_md_bytes: 7202
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/review_engine.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/run.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 89
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 9
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'alphagbm-investment-review' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (8 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (67 lines) (+8)"
+      - "Context: Deep modular disclosure (5 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (8d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,338 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3338
+    license: MIT
+    last_pushed_at: 2026-11-28T05:55:14Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

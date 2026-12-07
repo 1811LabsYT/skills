@@ -1,0 +1,97 @@
+slug: creator-outlier-research
+name: Creator Outlier & Teardown Research
+pillar: content-writing-social
+subcategory: short-form-social
+lifecycle_stage: launch
+summary: Finds breakout outlier posts, mines high-signal comments, and tears down winning creator
+  formats across TikTok, Instagram, YouTube, and X.
+why_gold: 8.9k+ stars, replaces guesswork hooks with real outlier data and audience language mined
+  from top-performing creator channels.
+best_for: Reverse-engineering viral hooks, winning formats, and audience objections across YouTube,
+  TikTok, Instagram, and X.
+tags:
+  - creator-research
+  - outliers
+  - hooks
+  - social-media
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: ScrapeCreators/social-media-research-skills
+  ref: main
+  path: skills/creator-profile-teardown
+  skill_file: skills/creator-profile-teardown/SKILL.md
+  pinned_sha: 64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2
+  license: MIT
+  author: ScrapeCreators
+  author_type: verified-community
+install:
+  npx_skills: npx skills add ScrapeCreators/social-media-research-skills --skill creator-profile-teardown
+  manual_url: https://github.com/ScrapeCreators/social-media-research-skills/tree/64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2/skills/creator-profile-teardown
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:09:23.521Z
+  scanner_version: 2.0.0
+  content_sha256: 7799c15a635a4ca0b31bda60e3da40ba3d5dc5276857a66eb81bde3ddbc75863
+  files_scanned: 1
+  skill_md_lines: 82
+  skill_md_bytes: 2200
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 67
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 19
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 11
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'creator-profile-teardown' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (13 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (82 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 180 days (102d ago) (+1)"
+      - "Adoption: Strong ecosystem adoption (8,931 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 8931
+    license: MIT
+    last_pushed_at: 2026-08-26T17:26:01Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

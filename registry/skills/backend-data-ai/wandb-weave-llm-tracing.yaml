@@ -1,0 +1,100 @@
+slug: wandb-weave-llm-tracing
+name: Weights & Biases Weave LLM & Agent Evals
+pillar: backend-data-ai
+subcategory: ai-engineering
+lifecycle_stage: harden
+summary: Official W&B Weave skill for tracing production LLM calls, multi-step agent trajectories,
+  latency/token costs, and scorer evaluations.
+why_gold: Official W&B Weave playbook combining lightweight Python/TS tracing with structured LLM
+  evaluation tables.
+best_for: Tracing live LLM agent calls, debugging tool trajectories, and running regression evals
+  with W&B Weave.
+tags:
+  - wandb
+  - weave
+  - llm-tracing
+  - evals
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: wandb/skills
+  ref: main
+  path: skills/weave-instrument
+  skill_file: skills/weave-instrument/SKILL.md
+  pinned_sha: 4ad6eb297aaa9c27367e91e78e3d7b686822ada5
+  license: Apache-2.0
+  author: Weights & Biases
+  author_type: official
+install:
+  npx_skills: npx skills add wandb/skills --skill weave-instrument
+  manual_url: https://github.com/wandb/skills/tree/4ad6eb297aaa9c27367e91e78e3d7b686822ada5/skills/weave-instrument
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:37.772Z
+  scanner_version: 2.0.0
+  content_sha256: 60bc7395f4cdf180a0d8a5461477676fa33cdc293080d883731b28ecc62f1f98
+  files_scanned: 7
+  skill_md_lines: 167
+  skill_md_bytes: 9899
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 94
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 33
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'weave-instrument' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (6 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (6 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (167 lines) (+8)"
+      - "Context: Deep modular disclosure (6 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (11d ago) (+9)"
+      - "Adoption: Growing adoption (77 stars) (+3)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 77
+    license: Apache-2.0
+    last_pushed_at: 2026-11-24T20:31:33Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,96 @@
+slug: fast-anything
+name: Fast Anything Hot-Path Optimizer
+pillar: frontend-fullstack
+subcategory: web-performance
+lifecycle_stage: scale
+summary: Profiles your application, isolates the slowest 5% of functions, ports only those hot paths
+  to native speed, and proves equivalence.
+why_gold: 6.7k+ stars in two weeks, gives solo builders 10x speedups surgically instead of wasting
+  weeks rewriting an entire codebase.
+best_for: Profiling real bottlenecks in Python, JS/TS, or Go apps and accelerating only the critical
+  hot paths safely.
+tags:
+  - profiling
+  - optimization
+  - hot-path
+  - performance
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: EL4CTEO/fast-anything
+  ref: main
+  path: skills/fast-anything
+  skill_file: skills/fast-anything/SKILL.md
+  pinned_sha: 029942b822119bdbcb8a7762c59d257aec026a51
+  license: Apache-2.0
+  author: EL4CTEO
+  author_type: independent
+install:
+  npx_skills: npx skills add EL4CTEO/fast-anything --skill fast-anything
+  manual_url: https://github.com/EL4CTEO/fast-anything/tree/029942b822119bdbcb8a7762c59d257aec026a51/skills/fast-anything
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:19.004Z
+  scanner_version: 2.0.0
+  content_sha256: 9159d08a78a8176d0a0011e3c693292362c30dc17d8577faa2d34868e68635a2
+  files_scanned: 1
+  skill_md_lines: 36
+  skill_md_bytes: 2613
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 10
+      instructional_clarity: 20
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'fast-anything' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (36 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (6,795 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 6795
+    license: Apache-2.0
+    last_pushed_at: 2026-12-05T14:09:36Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

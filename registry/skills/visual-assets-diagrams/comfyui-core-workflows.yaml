@@ -1,0 +1,98 @@
+slug: comfyui-core-workflows
+name: ComfyUI Core Graph Architecture
+pillar: visual-assets-diagrams
+subcategory: generative-imagery
+lifecycle_stage: launch
+summary: Build, debug, and execute local node-based ComfyUI image and video graphs via MCP.
+why_gold: High-adoption ComfyUI engineering skill covering latent pipelines, samplers, ControlNet
+  conditioning, custom node wiring, and repeatable graph execution.
+best_for: Visual creators and technical artists orchestrating local ComfyUI diffusion pipelines.
+tags:
+  - comfyui
+  - diffusion
+  - generative-imagery
+  - node-graphs
+  - creative-studio
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: artokun/comfyui-mcp
+  ref: main
+  path: plugin/skills/comfyui-core
+  skill_file: plugin/skills/comfyui-core/SKILL.md
+  pinned_sha: 40f3003620357f67d3fa45ed36c8fbe9ba695d66
+  license: MIT
+  author: artokun
+  author_type: verified-community
+install:
+  npx_skills: npx skills add artokun/comfyui-mcp --skill comfyui-core
+  manual_url: https://github.com/artokun/comfyui-mcp/tree/40f3003620357f67d3fa45ed36c8fbe9ba695d66/plugin/skills/comfyui-core
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:17:23.114Z
+  scanner_version: 2.0.0
+  content_sha256: 4f919760b445c4b338e11b3aba27937eb057a52fc3d32138325af313abadd883
+  files_scanned: 2
+  skill_md_lines: 281
+  skill_md_bytes: 14462
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 84
+    grade: A
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 32
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'comfyui-core' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (28 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (281 lines) (+6)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (5d ago) (+9)"
+      - "Adoption: Established adoption (981 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 981
+    license: MIT
+    last_pushed_at: 2026-11-30T20:22:08Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

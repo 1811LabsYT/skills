@@ -1,0 +1,95 @@
+slug: vercel-agent-browser
+name: Vercel Agent Browser Automation
+pillar: testing-qa
+subcategory: browser-e2e-qa
+lifecycle_stage: harden
+summary: Drive fast, token-efficient headless browser automation and live UI verification with Vercel's CLI.
+why_gold: Vercel Labs' 55k+ star flagship headless browser skill (1.89M installs) designed
+  specifically for deterministic AI agent web navigation, snapshots, and QA.
+best_for: Developers and QA engineers automating browser testing, scraping, and visual flows from agents.
+tags:
+  - vercel
+  - agent-browser
+  - browser-automation
+  - e2e
+  - qa
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: vercel-labs/agent-browser
+  ref: main
+  path: skills/agent-browser
+  skill_file: skills/agent-browser/SKILL.md
+  pinned_sha: f5457eab66a1f086deb6a0052bad0df7003a9b96
+  license: Apache-2.0
+  author: Vercel Labs
+  author_type: official
+install:
+  npx_skills: npx skills add vercel-labs/agent-browser --skill agent-browser
+  manual_url: https://github.com/vercel-labs/agent-browser/tree/f5457eab66a1f086deb6a0052bad0df7003a9b96/skills/agent-browser
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T07:31:42.875Z
+  scanner_version: 2.0.0
+  content_sha256: 23b55ec45b16f4b4d7c0b2d70b6409fe6b775b8e7235c72e1157264a6cb74251
+  files_scanned: 1
+  skill_md_lines: 52
+  skill_md_bytes: 3306
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 68
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 13
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'agent-browser' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Context: Optimal SKILL.md token budget (52 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (55,762 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 55762
+    license: Apache-2.0
+    last_pushed_at: 2026-12-07T07:25:43Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

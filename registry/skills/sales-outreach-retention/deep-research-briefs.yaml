@@ -1,0 +1,95 @@
+slug: deep-research-briefs
+name: Deep Prospect & Market Research Briefs
+pillar: sales-outreach-retention
+subcategory: lead-research
+lifecycle_stage: launch
+summary: Multi-angle research synthesis workflow for compiling sourced pre-meeting briefs on
+  enterprise prospects, partners, or market verticals.
+why_gold: Walks founders into every sales or partnership call knowing the prospect's stack, recent
+  launches, hiring signals, and likely pain points.
+best_for: Preparing sourced pre-meeting account briefs or vertical market research.
+tags:
+  - research
+  - prospecting
+  - account-briefs
+  - synthesis
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: affaan-m/everything-claude-code
+  ref: main
+  path: .agents/skills/deep-research
+  skill_file: .agents/skills/deep-research/SKILL.md
+  pinned_sha: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+  license: MIT
+  author: Affaan Mustafa (ECC)
+  author_type: verified-community
+install:
+  npx_skills: npx skills add affaan-m/everything-claude-code --skill deep-research
+  manual_url: https://github.com/affaan-m/everything-claude-code/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/.agents/skills/deep-research
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:12:21.887Z
+  scanner_version: 2.0.0
+  content_sha256: 3e2433987055c3a6b348e03dcc5e1aca99536484e704ef4445a851e5eae9d50b
+  files_scanned: 2
+  skill_md_lines: 156
+  skill_md_bytes: 4583
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 75
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 19
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'deep-research' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (21 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Context: Optimal SKILL.md token budget (156 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (317,622 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 317622
+    license: MIT
+    last_pushed_at: 2026-12-01T22:33:12Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,97 @@
+slug: seranking-ai-search-gaps
+name: SE Ranking AI Search & GEO Gap Finder
+pillar: launch-seo-distribution
+subcategory: seo-ai-search
+lifecycle_stage: scale
+summary: Official SE Ranking workflow that turns AI search visibility gaps and missing citations
+  into targeted content and social campaigns.
+why_gold: Official SE Ranking release bridging classic keyword gap analysis with modern ChatGPT,
+  Perplexity, and Google AI Overviews visibility.
+best_for: Spotting where competitors get cited in AI search answers and turning those gaps into
+  targeted content briefs.
+tags:
+  - geo
+  - ai-search
+  - seo
+  - seranking
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: seranking/seo-skills
+  ref: main
+  path: skills/ai-search-gaps-to-social-campaign
+  skill_file: skills/ai-search-gaps-to-social-campaign/SKILL.md
+  pinned_sha: a681ed55113e92449fc9328337c8e1ce13509cfa
+  license: MIT
+  author: SE Ranking
+  author_type: official
+install:
+  npx_skills: npx skills add seranking/seo-skills --skill ai-search-gaps-to-social-campaign
+  manual_url: https://github.com/seranking/seo-skills/tree/a681ed55113e92449fc9328337c8e1ce13509cfa/skills/ai-search-gaps-to-social-campaign
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:52.819Z
+  scanner_version: 2.0.0
+  content_sha256: 82f40b837f4f0f79da59352ce0f44c33d87c5d62ccabc7bc91df46926706b5e4
+  files_scanned: 1
+  skill_md_lines: 109
+  skill_md_bytes: 10730
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 21
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'ai-search-gaps-to-social-campaign' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (14 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (109 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (11d ago) (+9)"
+      - "Adoption: Proven community adoption (225 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 225
+    license: MIT
+    last_pushed_at: 2026-11-25T14:23:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

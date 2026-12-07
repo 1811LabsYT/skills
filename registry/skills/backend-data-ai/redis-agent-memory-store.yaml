@@ -1,0 +1,98 @@
+slug: redis-agent-memory-store
+name: Redis Official AI Agent Memory & Semantic Cache
+pillar: backend-data-ai
+subcategory: rag-agents
+lifecycle_stage: scale
+summary: Official Redis skill for adding persistent short-term and long-term conversational memory,
+  vector recall, and semantic caching to AI agents.
+why_gold: Official Redis Labs playbook showing how to pair sub-millisecond Redis data structures
+  with vector recall for stateful AI agents.
+best_for: Adding fast conversational memory, session state, and semantic LLM response caching with Redis.
+tags:
+  - redis
+  - agent-memory
+  - nosql
+  - caching
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: redis/agent-skills
+  ref: main
+  path: plugins/redis-development/skills/add-agent-memory
+  skill_file: plugins/redis-development/skills/add-agent-memory/SKILL.md
+  pinned_sha: 74708dab4b3f81a9845803c3f642a4f7d443af69
+  license: MIT
+  author: Redis
+  author_type: official
+install:
+  npx_skills: npx skills add redis/agent-skills --skill add-agent-memory
+  manual_url: https://github.com/redis/agent-skills/tree/74708dab4b3f81a9845803c3f642a4f7d443af69/plugins/redis-development/skills/add-agent-memory
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:32.647Z
+  scanner_version: 2.0.0
+  content_sha256: 962a445b4cda2f749a45ec4efe5d747b07c25c56ff5ba8d4baee61a78f40bf27
+  files_scanned: 1
+  skill_md_lines: 213
+  skill_md_bytes: 16796
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 80
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 30
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 13
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'add-agent-memory' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (11 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (7 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Optimal SKILL.md token budget (213 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 60 days (31d ago) (+5)"
+      - "Adoption: Proven community adoption (178 stars) (+4)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 178
+    license: MIT
+    last_pushed_at: 2026-11-05T15:01:14Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

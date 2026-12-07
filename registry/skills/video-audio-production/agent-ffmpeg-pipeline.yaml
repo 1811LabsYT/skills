@@ -1,0 +1,98 @@
+slug: agent-ffmpeg-pipeline
+name: Local FFmpeg Video & Audio Pipeline
+pillar: video-audio-production
+subcategory: ai-video-media
+lifecycle_stage: launch
+summary: Deterministic local FFmpeg workflows for trimming, loudness normalization, aspect
+  reframing, burning captions, and platform exports.
+why_gold: 2.9k+ stars, eliminates brittle hand-written FFmpeg flags so creators batch-process video
+  and audio locally at zero cloud cost.
+best_for: Automating local video cuts, 9:16 reframing, loudness mastering, and multi-platform
+  exports with FFmpeg.
+tags:
+  - ffmpeg
+  - video-editing
+  - local-media
+  - captions
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: digitalsamba/agent-video-toolkit
+  ref: main
+  path: .claude/skills/ffmpeg
+  skill_file: .claude/skills/ffmpeg/SKILL.md
+  pinned_sha: 8938de198bd1c733e7db840b473dbf1078ff33c2
+  license: MIT
+  author: Digital Samba
+  author_type: verified-community
+install:
+  npx_skills: npx skills add digitalsamba/agent-video-toolkit --skill ffmpeg
+  manual_url: https://github.com/digitalsamba/agent-video-toolkit/tree/8938de198bd1c733e7db840b473dbf1078ff33c2/.claude/skills/ffmpeg
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:12:58.547Z
+  scanner_version: 2.0.0
+  content_sha256: e238096a92743704b73e41ca197e67cfecabf4b064b4a83630f449d2314c3c1a
+  files_scanned: 2
+  skill_md_lines: 433
+  skill_md_bytes: 13241
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 78
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 23
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'ffmpeg' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (86 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (31 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Moderate SKILL.md budget (433 lines) (+6)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (2,964 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2964
+    license: MIT
+    last_pushed_at: 2026-12-03T09:37:00Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

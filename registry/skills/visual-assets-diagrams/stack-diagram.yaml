@@ -1,0 +1,124 @@
+slug: stack-diagram
+name: Stack Diagram with Official Logos
+pillar: visual-assets-diagrams
+subcategory: architecture-diagrams
+lifecycle_stage: launch
+summary: Turns a one-sentence description of your tech stack into a crisp, presentation-ready
+  architecture diagram featuring official logos.
+why_gold: 3.1k+ stars since Nov 2026, produces clean README, deck, and launch-post stack visuals in
+  seconds without wrestling with Figma.
+best_for: Generating polished architecture diagrams with official framework and cloud logos for
+  READMEs and pitch decks.
+tags:
+  - diagrams
+  - architecture
+  - logos
+  - svg
+  - trending-60d
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: caru-ini/stack-diagram
+  ref: main
+  path: skills/stack-diagram
+  skill_file: skills/stack-diagram/SKILL.md
+  pinned_sha: 1b375941783ff0b1503b91afa079cdf59a966523
+  license: MIT
+  author: caru-ini
+  author_type: independent
+install:
+  npx_skills: npx skills add caru-ini/stack-diagram --skill stack-diagram
+  manual_url: https://github.com/caru-ini/stack-diagram/tree/1b375941783ff0b1503b91afa079cdf59a966523/skills/stack-diagram
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:14:11.846Z
+  scanner_version: 2.0.0
+  content_sha256: 5a63aff19b5b8c8ac8ca35b653bd26ed400f0582f6a05890dfc3fe5565a1e379
+  files_scanned: 11
+  skill_md_lines: 152
+  skill_md_bytes: 25275
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/build.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/fetch_icons.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/render_png.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/share.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 20
+      safety_hygiene: 9
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'stack-diagram' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (9 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (152 lines) (+8)"
+      - "Context: Deep modular disclosure (10 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (12d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,144 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3144
+    license: MIT
+    last_pushed_at: 2026-11-24T05:26:39Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

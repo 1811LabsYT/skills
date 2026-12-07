@@ -1,0 +1,98 @@
+slug: saas-pricing-strategy
+name: SaaS Pricing, Packaging & Tier Strategy
+pillar: business-legal-hiring
+subcategory: pricing-strategy
+lifecycle_stage: launch
+summary: Battle-tested SaaS pricing playbook covering value metrics, Good/Better/Best packaging,
+  annual anchors, usage tiers, and willingness-to-pay tests.
+why_gold: 64.7k+ star marketing skills suite giving founders a structured pricing and packaging
+  methodology instead of copying competitor tiers blindly.
+best_for: Designing SaaS pricing pages, value metrics, packaging tiers, and expansion monetization models.
+tags:
+  - pricing
+  - monetization
+  - saas
+  - gtm
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: coreyhaines31/marketingskills
+  ref: main
+  path: skills/pricing
+  skill_file: skills/pricing/SKILL.md
+  pinned_sha: 7f27586ad939437a79600c5643278073cdbc089d
+  license: MIT
+  author: Corey Haines
+  author_type: verified-community
+install:
+  npx_skills: npx skills add coreyhaines31/marketingskills --skill pricing
+  manual_url: https://github.com/coreyhaines31/marketingskills/tree/7f27586ad939437a79600c5643278073cdbc089d/skills/pricing
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:09:17.369Z
+  scanner_version: 2.0.0
+  content_sha256: c42968e2b0061c39309bc491a596270dd8b82cc7acc24c260988a344ab6dd99e
+  files_scanned: 6
+  skill_md_lines: 296
+  skill_md_bytes: 12949
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 32
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'pricing' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (37 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (5 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (296 lines) (+6)"
+      - "Context: Deep modular disclosure (5 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (64,751 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 64751
+    license: MIT
+    last_pushed_at: 2026-12-06T11:04:09Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

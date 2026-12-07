@@ -1,0 +1,96 @@
+slug: flutter-dart-static-analysis
+name: Flutter & Dart Official Static Analysis
+pillar: frontend-fullstack
+subcategory: mobile-crossplatform
+lifecycle_stage: harden
+summary: Official Flutter team workflow for running Dart static analysis, enforcing lint rules, and
+  eliminating null-safety and widget anti-patterns.
+why_gold: 3.2k+ star official Flutter org release keeping cross-platform iOS, Android, and web Dart
+  codebases clean and warning-free.
+best_for: Auditing Flutter and Dart mobile apps with official analyzer rules and strict null-safety fixes.
+tags:
+  - flutter
+  - dart
+  - mobile
+  - static-analysis
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: flutter/skills
+  ref: main
+  path: skills/dart-run-static-analysis
+  skill_file: skills/dart-run-static-analysis/SKILL.md
+  pinned_sha: ff6d472ee66dbed566c4500edee460c94fde0a02
+  license: BSD-3-Clause
+  author: Flutter
+  author_type: official
+install:
+  npx_skills: npx skills add flutter/skills --skill dart-run-static-analysis
+  manual_url: https://github.com/flutter/skills/tree/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/dart-run-static-analysis
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:10:20.011Z
+  scanner_version: 2.0.0
+  content_sha256: 00027a15f38a2e8e684e2853f4cc314b48127c701e4861487442d0388a77cba8
+  files_scanned: 1
+  skill_md_lines: 105
+  skill_md_bytes: 5033
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 72
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 20
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'dart-run-static-analysis' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (9 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Includes guardrails & cautions (+4)"
+      - "Context: Optimal SKILL.md token budget (105 lines) (+8)"
+      - "Context: Lean self-contained single-file skill (+3)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,237 stars) (+6)"
+      - "Provenance: Open-source license (BSD-3-Clause) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3237
+    license: BSD-3-Clause
+    last_pushed_at: 2026-12-03T00:31:30Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

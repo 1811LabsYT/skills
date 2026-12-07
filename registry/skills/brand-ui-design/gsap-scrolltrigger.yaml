@@ -1,0 +1,97 @@
+slug: gsap-scrolltrigger
+name: GSAP ScrollTrigger & Pinned Choreography
+pillar: brand-ui-design
+subcategory: motion-scroll
+lifecycle_stage: create
+summary: Build scrubbed scroll-driven storytelling, pinned sections, and responsive motion triggers
+  with GSAP.
+why_gold: Official GreenSock ScrollTrigger skill detailing matchMedia responsive choreography, scrub
+  smoothing, and scroll performance hygiene.
+best_for: Landing-page engineers building award-grade scroll-driven storytelling experiences.
+tags:
+  - gsap
+  - scrolltrigger
+  - scroll-motion
+  - landing-pages
+  - motion
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: greensock/gsap-skills
+  ref: main
+  path: skills/gsap-scrolltrigger
+  skill_file: skills/gsap-scrolltrigger/SKILL.md
+  pinned_sha: aed9cfd3277740755f6bfc1155c7aa645403b760
+  license: MIT
+  author: GreenSock (GSAP)
+  author_type: official
+install:
+  npx_skills: npx skills add greensock/gsap-skills --skill gsap-scrolltrigger
+  manual_url: https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-scrolltrigger
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T07:31:05.256Z
+  scanner_version: 2.0.0
+  content_sha256: 3e3b6b6eeeffa9b80f7bd2de245cb68e1965abf724d9315d1e131eb2cd05b015
+  files_scanned: 1
+  skill_md_lines: 297
+  skill_md_bytes: 18390
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 67
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 22
+      progressive_disclosure: 12
+      safety_hygiene: 10
+      provenance_maintenance: 12
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'gsap-scrolltrigger' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (16 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (12 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Uses structured decision/comparison tables (+3)"
+      - "Context: Moderate SKILL.md budget (297 lines) (+6)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 180 days (130d ago) (+1)"
+      - "Adoption: Flagship ecosystem adoption (19,628 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 19628
+    license: MIT
+    last_pushed_at: 2026-07-29T17:36:08Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,98 @@
+slug: figma-generate-design-studio
+name: Figma Official Agentic Design Canvas Generator
+pillar: brand-ui-design
+subcategory: design-systems
+lifecycle_stage: create
+summary: Official Figma skill for generating structured Figma frames, auto-layout screens, and
+  editable vector layouts directly from an AI agent.
+why_gold: Official agentic design workflow letting Claude and Codex create editable Figma visual
+  assets instead of static screenshots.
+best_for: Generating editable Figma UI screens, marketing layouts, and visual concepts directly from prompts.
+tags:
+  - figma
+  - agentic-design
+  - visual-studio
+  - auto-layout
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: figma/mcp-server-guide
+  ref: main
+  path: skills-figquery/figma-generate-design
+  skill_file: skills-figquery/figma-generate-design/SKILL.md
+  pinned_sha: 32148902b8b40873145127839ed5bd8df8d48e4f
+  license: MIT
+  author: Figma
+  author_type: official
+install:
+  npx_skills: npx skills add figma/mcp-server-guide --skill figma-generate-design
+  manual_url: https://github.com/figma/mcp-server-guide/tree/32148902b8b40873145127839ed5bd8df8d48e4f/skills-figquery/figma-generate-design
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:51.794Z
+  scanner_version: 2.0.0
+  content_sha256: a081df27700da3e9732721c3ddda61e56b0107eea57aa0679d6e3348bf327415
+  files_scanned: 3
+  skill_md_lines: 524
+  skill_md_bytes: 41545
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 88
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 14
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'figma-generate-design' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (15 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (13 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (524 lines) (+4)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Established adoption (2,480 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 2480
+    license: null
+    last_pushed_at: 2026-12-03T14:28:26Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

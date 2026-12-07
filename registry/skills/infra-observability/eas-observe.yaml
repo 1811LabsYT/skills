@@ -1,0 +1,97 @@
+slug: eas-observe
+name: Mobile App Production Observability
+pillar: infra-observability
+subcategory: observability-otel
+lifecycle_stage: scale
+summary: Official Expo skill for monitoring mobile startup latency, JS bundle performance, crashes,
+  and OTA update health in production.
+why_gold: Gives solo mobile founders visibility into real-device slowdowns and regressions after
+  shipping to iOS and Android users.
+best_for: Monitoring performance, startup speed, and release health of an Expo/React Native mobile app.
+tags:
+  - mobile-observability
+  - expo
+  - crash-metrics
+  - monitoring
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: expo/skills
+  ref: main
+  path: plugins/expo/skills/eas-observe
+  skill_file: plugins/expo/skills/eas-observe/SKILL.md
+  pinned_sha: 1223b9b2e3e2081f6728369472601990515d9c58
+  license: MIT
+  author: Expo
+  author_type: official
+install:
+  npx_skills: npx skills add expo/skills --skill eas-observe
+  manual_url: https://github.com/expo/skills/tree/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/eas-observe
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:50.301Z
+  scanner_version: 2.0.0
+  content_sha256: 99f08866d545d9f693068574c69f420430e0e22533940f21088350d2da0faf0f
+  files_scanned: 7
+  skill_md_lines: 47
+  skill_md_bytes: 6223
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 89
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'eas-observe' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (4 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (63 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (47 lines) (+8)"
+      - "Context: Deep modular disclosure (6 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (1d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (4,314 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 4314
+    license: MIT
+    last_pushed_at: 2026-12-04T23:50:20Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

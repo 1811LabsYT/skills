@@ -1,0 +1,97 @@
+slug: minutes-local-meetings
+name: Minutes Local-First Meeting Briefs
+pillar: knowledge-meetings-ops
+subcategory: meeting-intelligence
+lifecycle_stage: create
+summary: Open-source, on-device alternative to Granola and Otter that distills local meeting and
+  voice-memo transcripts into owned Markdown briefs.
+why_gold: 1.6k+ stars from a 13-year GitHub veteran, keeps sensitive founder, legal, and client call
+  notes 100% local in plain Markdown.
+best_for: Turning local meeting transcripts and voice memos into structured pre-call briefs, action
+  items, and searchable Markdown notes.
+tags:
+  - meetings
+  - transcription
+  - local-first
+  - markdown
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: silverstein/minutes
+  ref: main
+  path: .agents/skills/minutes/minutes-brief
+  skill_file: .agents/skills/minutes/minutes-brief/SKILL.md
+  pinned_sha: 2f584202912e5c823601285e29a12e730e693bc1
+  license: MIT
+  author: silverstein
+  author_type: independent
+install:
+  npx_skills: npx skills add silverstein/minutes --skill minutes-brief
+  manual_url: https://github.com/silverstein/minutes/tree/2f584202912e5c823601285e29a12e730e693bc1/.agents/skills/minutes/minutes-brief
+vetting:
+  status: verified
+  vetted_at: 2026-12-06T20:11:20.052Z
+  scanner_version: 2.0.0
+  content_sha256: 331175e16809e3b2149414496de8062aaa9e1f5349294d5f930a027bd71173b3
+  files_scanned: 2
+  skill_md_lines: 205
+  skill_md_bytes: 12455
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 76
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 22
+      progressive_disclosure: 15
+      safety_hygiene: 10
+      provenance_maintenance: 18
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'minutes-brief' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (15 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (14 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Context: Optimal SKILL.md token budget (205 lines) (+8)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Established adoption (1,639 stars) (+5)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 1639
+    license: MIT
+    last_pushed_at: 2026-12-06T18:28:49Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

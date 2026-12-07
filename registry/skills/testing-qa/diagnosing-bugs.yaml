@@ -1,0 +1,102 @@
+slug: diagnosing-bugs
+name: Fast Bug Diagnosis & Minimal Repro
+pillar: testing-qa
+subcategory: debugging
+lifecycle_stage: harden
+summary: Pragmatic bug diagnosis workflow focused on isolating minimal reproductions, reading stack
+  traces cleanly, and fixing the true cause.
+why_gold: Fast, lightweight alternative to heavy debugging rituals, gets solo builders from vague
+  user bug report to verified fix rapidly.
+best_for: Triaging a fresh user bug report and you want a crisp minimal reproduction first.
+tags:
+  - debugging
+  - repro
+  - triage
+  - bugs
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mattpocock/skills
+  ref: main
+  path: skills/engineering/diagnosing-bugs
+  skill_file: skills/engineering/diagnosing-bugs/SKILL.md
+  pinned_sha: f72828b1963140a33111a18bb3c4c64ebac305bc
+  license: MIT
+  author: Matt Pocock
+  author_type: independent
+install:
+  npx_skills: npx skills add mattpocock/skills --skill diagnosing-bugs
+  manual_url: https://github.com/mattpocock/skills/tree/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/diagnosing-bugs
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:47.954Z
+  scanner_version: 2.0.0
+  content_sha256: ab6f39e87471ae22b5f0014813d9d51736a2f2a58eab3f98759a2a85bde4c7cd
+  files_scanned: 3
+  skill_md_lines: 139
+  skill_md_bytes: 8664
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/hitl-loop.template.sh
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 83
+    grade: A
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 27
+      progressive_disclosure: 16
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'diagnosing-bugs' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (14 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (139 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (341,138 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 341138
+    license: MIT
+    last_pushed_at: 2026-12-06T19:35:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

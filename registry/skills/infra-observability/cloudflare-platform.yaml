@@ -1,0 +1,98 @@
+slug: cloudflare-platform
+name: Cloudflare Developer Platform
+pillar: infra-observability
+subcategory: edge-serverless
+lifecycle_stage: scale
+summary: Official Cloudflare decision tree and guide spanning Workers, D1, R2 object storage, KV,
+  Queues, Workflows, and Wrangler config.
+why_gold: Equips solo builders to scale globally on ultra-low-cost edge infrastructure without
+  agents mixing up legacy Workers syntax.
+best_for: Building serverless APIs, R2 asset storage, or background Queues on Cloudflare.
+tags:
+  - cloudflare
+  - workers
+  - r2
+  - queues
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: cloudflare/skills
+  ref: main
+  path: skills/cloudflare
+  skill_file: skills/cloudflare/SKILL.md
+  pinned_sha: 47dfc2ce969bf62acf8bc231198ade4bb02712e0
+  license: Apache-2.0
+  author: Cloudflare
+  author_type: official
+install:
+  npx_skills: npx skills add cloudflare/skills --skill cloudflare
+  manual_url: https://github.com/cloudflare/skills/tree/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/cloudflare
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:10:45.119Z
+  scanner_version: 2.0.0
+  content_sha256: a2f7ac650552380fedaa5308e9c4967a5aa202f5e1191f39d758a0ff4900a5ed
+  files_scanned: 26
+  skill_md_lines: 177
+  skill_md_bytes: 32965
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 90
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 30
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'cloudflare' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (10 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete domain templates & examples (+5)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (177 lines) (+8)"
+      - "Context: Deep modular disclosure (25 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (3,607 stars) (+6)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 3607
+    license: Apache-2.0
+    last_pushed_at: 2026-12-02T22:39:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

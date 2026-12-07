@@ -1,0 +1,96 @@
+slug: pnpm-workspace-guide
+name: pnpm Monorepo & Catalog Workflows
+pillar: infra-observability
+subcategory: ci-cd-containers
+lifecycle_stage: scale
+summary: Manage fast pnpm workspaces, dependency catalogs, patches, and deterministic CI installs.
+why_gold: Maintainer playbook for structuring pnpm monorepos with catalog version alignment, strict
+  peer resolution, lockfile hygiene, and cached CI pipelines.
+best_for: Platform teams maintaining multi-package TypeScript monorepos with pnpm.
+tags:
+  - pnpm
+  - monorepo
+  - workspaces
+  - ci-cd
+  - nodejs
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: antfu/skills
+  ref: main
+  path: skills/pnpm
+  skill_file: skills/pnpm/SKILL.md
+  pinned_sha: 891e3274dce6202665d6ad8bf5c5e629c102f31f
+  license: MIT
+  author: Anthony Fu
+  author_type: verified-community
+install:
+  npx_skills: npx skills add antfu/skills --skill pnpm
+  manual_url: https://github.com/antfu/skills/tree/891e3274dce6202665d6ad8bf5c5e629c102f31f/skills/pnpm
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:11:02.769Z
+  scanner_version: 2.0.0
+  content_sha256: 51e0991a1e38a2bf3924a7170996e39c4b6d8ddd5a1d57e9643ed0f5066ce186
+  files_scanned: 21
+  skill_md_lines: 51
+  skill_md_bytes: 5198
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 10
+      instructional_clarity: 35
+      progressive_disclosure: 18
+      safety_hygiene: 10
+      provenance_maintenance: 19
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'pnpm' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (255 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (51 lines) (+8)"
+      - "Context: Deep modular disclosure (20 companion files) (+7)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Strong ecosystem adoption (6,118 stars) (+6)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 6118
+    license: MIT
+    last_pushed_at: 2026-12-04T10:29:00Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

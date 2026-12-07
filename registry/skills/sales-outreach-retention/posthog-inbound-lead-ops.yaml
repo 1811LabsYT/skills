@@ -1,0 +1,100 @@
+slug: posthog-inbound-lead-ops
+name: PostHog Official Inbound Lead Qualification
+pillar: sales-outreach-retention
+subcategory: sales-proposals-crm
+lifecycle_stage: scale
+summary: Official PostHog internal sales workflow for enriching inbound signups, scoring product
+  usage signals, and drafting tailored outreach.
+why_gold: Real production GTM workflow open-sourced directly by PostHog, showing how modern PLG
+  teams combine product usage with inbound sales.
+best_for: Qualifying PLG inbound leads, synthesizing product usage signals, and prepping
+  high-context sales outreach.
+tags:
+  - posthog
+  - plg
+  - inbound-sales
+  - crm
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: PostHog/skills
+  ref: main
+  path: skills/team/new-business-sales/inbound-lead
+  skill_file: skills/team/new-business-sales/inbound-lead/SKILL.md
+  pinned_sha: a80f5e937ace812731674bc5be1ffc3d6e080db6
+  license: MIT
+  author: PostHog
+  author_type: official
+install:
+  npx_skills: npx skills add PostHog/skills --skill inbound-lead
+  manual_url: https://github.com/PostHog/skills/tree/a80f5e937ace812731674bc5be1ffc3d6e080db6/skills/team/new-business-sales/inbound-lead
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:27.607Z
+  scanner_version: 2.0.0
+  content_sha256: c1ffa7cddf289bd856d19a1f71ce1049377edb968e8fc216dab7992e8ae60f97
+  files_scanned: 6
+  skill_md_lines: 509
+  skill_md_bytes: 35085
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 92
+    grade: A+
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 16
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'posthog-inbound-leads' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (45 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (10 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (509 lines) (+4)"
+      - "Context: Deep modular disclosure (5 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (3d ago) (+9)"
+      - "Adoption: Growing adoption (82 stars) (+3)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 82
+    license: MIT
+    last_pushed_at: 2026-12-03T05:20:33Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

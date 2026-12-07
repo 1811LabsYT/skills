@@ -1,0 +1,95 @@
+slug: nx-monorepo-workspace
+name: Nx Monorepo & Affected CI Workflows
+pillar: infra-observability
+subcategory: ci-cd-containers
+lifecycle_stage: scale
+summary: Structure scalable Nx monorepos, module boundaries, generators, and cached affected CI runs.
+why_gold: Official Nx team workspace skill helping agents navigate large multi-app repositories,
+  enforce architectural boundaries, and speed up CI.
+best_for: Platform and full-stack teams managing multi-project TypeScript monorepos with Nx.
+tags:
+  - nx
+  - monorepo
+  - ci-cd
+  - typescript
+  - workspace
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: nrwl/nx-ai-agents-config
+  ref: main
+  path: generated/.agents/skills/nx-workspace
+  skill_file: generated/.agents/skills/nx-workspace/SKILL.md
+  pinned_sha: db367f36cbbac3a19a00761b1dfdf62e6b2a940a
+  license: MIT
+  author: Nx (Nrwl)
+  author_type: official
+install:
+  npx_skills: npx skills add nrwl/nx-ai-agents-config --skill nx-workspace
+  manual_url: https://github.com/nrwl/nx-ai-agents-config/tree/db367f36cbbac3a19a00761b1dfdf62e6b2a940a/generated/.agents/skills/nx-workspace
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T07:31:26.613Z
+  scanner_version: 2.0.0
+  content_sha256: 017e7d472cb599313fdb93a6c96061595840a154f51227ed8933945bc7e663af
+  files_scanned: 2
+  skill_md_lines: 287
+  skill_md_bytes: 7641
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 73
+    grade: B
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 24
+      progressive_disclosure: 13
+      safety_hygiene: 10
+      provenance_maintenance: 15
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'nx-workspace' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (48 headings) (+3)"
+      - "Depth: Rich executable examples (19 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Moderate SKILL.md budget (287 lines) (+6)"
+      - "Context: Splits supplemental material into companion file (+4)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Early adoption (29 stars) (+2)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 29
+    license: MIT
+    last_pushed_at: 2026-12-02T20:30:34Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

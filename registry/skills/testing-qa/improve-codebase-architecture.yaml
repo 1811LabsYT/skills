@@ -1,0 +1,97 @@
+slug: improve-codebase-architecture
+name: Improve Codebase Architecture
+pillar: testing-qa
+subcategory: code-review
+lifecycle_stage: harden
+summary: Identify shallow abstractions, tight coupling, and high-leverage refactors into deep
+  testable modules.
+why_gold: Matt Pocock's 1.35M-install architectural refactoring skill grounded in deep-module design
+  principles and test-boundary clarity.
+best_for: Senior engineers cleaning up tangled modules and improving long-term codebase testability.
+tags:
+  - architecture
+  - refactoring
+  - code-quality
+  - modules
+  - testing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mattpocock/skills
+  ref: main
+  path: skills/engineering/improve-codebase-architecture
+  skill_file: skills/engineering/improve-codebase-architecture/SKILL.md
+  pinned_sha: 3e16bfae7f8810fc16e49adce5e7fe0773c79762
+  license: MIT
+  author: Matt Pocock
+  author_type: verified-community
+install:
+  npx_skills: npx skills add mattpocock/skills --skill improve-codebase-architecture
+  manual_url: https://github.com/mattpocock/skills/tree/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/improve-codebase-architecture
+vetting:
+  status: verified
+  vetted_at: 2026-12-07T07:31:37.358Z
+  scanner_version: 2.0.0
+  content_sha256: 538fdaa48cc8317117782b779f16219d39244611fd35ff0f56b5aa19651e963a
+  files_scanned: 3
+  skill_md_lines: 72
+  skill_md_bytes: 5967
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 76
+    grade: B
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 21
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'improve-codebase-architecture' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (5 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Concrete examples (2 blocks) (+5)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Includes companion reference or template assets (+5)"
+      - "Context: Optimal SKILL.md token budget (72 lines) (+8)"
+      - "Context: Modular disclosure (2 companion files) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (0d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (341,492 stars) (+7)"
+      - "Provenance: Open-source license (MIT) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 341492
+    license: MIT
+    last_pushed_at: 2026-12-06T19:35:47Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

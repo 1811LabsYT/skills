@@ -1,0 +1,97 @@
+slug: mongodb-query-optimizer
+name: MongoDB Official Query & Index Performance Tuning
+pillar: backend-data-ai
+subcategory: databases-sql
+lifecycle_stage: scale
+summary: Official MongoDB playbook for reading explain() plans, eliminating COLLSCAN bottlenecks,
+  and crafting ESR compound indexes.
+why_gold: Official MongoDB optimization manual turning slow aggregation pipelines and full
+  collection scans into millisecond indexed queries.
+best_for: Optimizing slow MongoDB queries, aggregation pipelines, and ESR compound indexes in production.
+tags:
+  - mongodb
+  - nosql
+  - performance
+  - indexing
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: mongodb/agent-skills
+  ref: main
+  path: plugins/mongodb-atlas/skills/mongodb-query-optimizer
+  skill_file: plugins/mongodb-atlas/skills/mongodb-query-optimizer/SKILL.md
+  pinned_sha: 967cbea1a51e6b9387304e1e88ebf57151207c70
+  license: Apache-2.0
+  author: MongoDB
+  author_type: official
+install:
+  npx_skills: npx skills add mongodb/agent-skills --skill mongodb-query-optimizer
+  manual_url: https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/plugins/mongodb-atlas/skills/mongodb-query-optimizer
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:21.631Z
+  scanner_version: 2.0.0
+  content_sha256: eda348e483ba455c7f8cde7fc5f46a39a40a8432ae240a7f611fa60116a3abc5
+  files_scanned: 5
+  skill_md_lines: 151
+  skill_md_bytes: 10444
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 87
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 29
+      progressive_disclosure: 20
+      safety_hygiene: 10
+      provenance_maintenance: 17
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'mongodb-query-optimizer' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (12 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (33 blocks) (+8)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Optimal SKILL.md token budget (151 lines) (+8)"
+      - "Context: Deep modular disclosure (4 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Proven community adoption (212 stars) (+4)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 212
+    license: Apache-2.0
+    last_pushed_at: 2026-12-04T13:57:00Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

@@ -1,0 +1,100 @@
+slug: chrome-extensions-official
+name: Chrome Extensions (Manifest V3 Official)
+pillar: agent-plugins-extensions
+subcategory: browser-ide-extensions
+lifecycle_stage: scale
+summary: Build, secure, and publish modern Chrome Manifest V3 extensions using official Google
+  Chrome guidance.
+why_gold: Official Google Chrome engineering skill covering MV3 service workers, content script
+  isolation, storage APIs, least-privilege permissions, and Web Store review compliance.
+best_for: Web engineers building and hardening production Chrome Manifest V3 browser extensions.
+tags:
+  - chrome-extensions
+  - manifest-v3
+  - browser-extensions
+  - google-chrome
+  - web
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: googlechrome/modern-web-guidance
+  ref: main
+  path: skills/chrome-extensions
+  skill_file: skills/chrome-extensions/SKILL.md
+  pinned_sha: 9eb7c2884b645e85d6da1731fcaa96f5146f01a6
+  license: Apache-2.0
+  author: Google Chrome
+  author_type: official
+install:
+  npx_skills: npx skills add googlechrome/modern-web-guidance --skill chrome-extensions
+  manual_url: https://github.com/googlechrome/modern-web-guidance/tree/9eb7c2884b645e85d6da1731fcaa96f5146f01a6/skills/chrome-extensions
+vetting:
+  status: gold
+  vetted_at: 2026-12-07T07:30:58.408Z
+  scanner_version: 2.0.0
+  content_sha256: 320b81f5c1a590062f0eefae8925bb32cde93399005bb95b08e01bb517b2ff6f
+  files_scanned: 24
+  skill_md_lines: 531
+  skill_md_bytes: 26456
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 96
+    grade: S
+    breakdown:
+      spec_conformance: 15
+      instructional_clarity: 35
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'chrome-extensions' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Explicit negative scope / non-trigger boundaries (+4)"
+      - "Spec: Well-structured Markdown hierarchy (12 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (140 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (531 lines) (+4)"
+      - "Context: Deep modular disclosure (23 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (4d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (29,474 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 29474
+    license: Apache-2.0
+    last_pushed_at: 2026-12-02T19:52:33Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

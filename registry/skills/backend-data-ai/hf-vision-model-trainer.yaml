@@ -1,0 +1,128 @@
+slug: hf-vision-model-trainer
+name: Hugging Face Official Vision Model Trainer
+pillar: backend-data-ai
+subcategory: ai-engineering
+lifecycle_stage: scale
+summary: Official Hugging Face skill for fine-tuning open vision and multimodal models across image
+  classification, detection, and VLM tasks.
+why_gold: 11.5k+ stars from Hugging Face, codifies clean dataset preprocessing, augmentation, and
+  evaluation for vision model fine-tuning.
+best_for: Training and fine-tuning custom open-weights computer vision and multimodal models.
+tags:
+  - huggingface
+  - computer-vision
+  - vlm
+  - ml-training
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: huggingface/skills
+  ref: main
+  path: skills/huggingface-vision-trainer
+  skill_file: skills/huggingface-vision-trainer/SKILL.md
+  pinned_sha: b76dfd959d2b2efdd4ccd385df702a962b659cf2
+  license: Apache-2.0
+  author: Hugging Face
+  author_type: official
+install:
+  npx_skills: npx skills add huggingface/skills --skill huggingface-vision-trainer
+  manual_url: https://github.com/huggingface/skills/tree/b76dfd959d2b2efdd4ccd385df702a962b659cf2/skills/huggingface-vision-trainer
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:08:18.605Z
+  scanner_version: 2.0.0
+  content_sha256: 7028dc64f1cb59d8bc6868c64c5cd8c506fac1ba72e814035150f2e3b2ac3f01
+  files_scanned: 12
+  skill_md_lines: 594
+  skill_md_bytes: 30181
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings:
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/dataset_inspector.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/estimate_cost.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/image_classification_training.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/object_detection_training.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+      - id: HYG-002
+        severity: low
+        rule: companion-script-present
+        file: scripts/sam_segmentation_training.py
+        message: Skill includes an executable companion script (scanned by Stage 1 security gate; review
+          before running).
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 91
+    grade: A+
+    breakdown:
+      spec_conformance: 11
+      instructional_clarity: 35
+      progressive_disclosure: 16
+      safety_hygiene: 9
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'huggingface-vision-trainer' (+3)"
+      - "Spec: Rich trigger-oriented frontmatter description (+5)"
+      - "Spec: Well-structured Markdown hierarchy (44 headings) (+3)"
+      - "Depth: Concrete multi-step workflow & decision structure (+7)"
+      - "Depth: Rich executable examples (106 blocks) (+8)"
+      - "Depth: Explicit verification & exit criteria (+6)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (594 lines) (+4)"
+      - "Context: Deep modular disclosure (11 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned with clean static-scanned companion scripts (+2)"
+      - "Activity: Updated within 14 days (2d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (11,478 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 11478
+    license: Apache-2.0
+    last_pushed_at: 2026-12-04T13:41:25Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.

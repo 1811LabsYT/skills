@@ -1,0 +1,98 @@
+slug: playwright-cli
+name: Microsoft Playwright CLI Agent Skill
+pillar: testing-qa
+subcategory: browser-e2e-qa
+lifecycle_stage: harden
+summary: Official Microsoft Playwright CLI skill for fast, token-efficient headless browser control,
+  snapshots, network inspection, and test verification.
+why_gold: Officially maintained by the Playwright team with low-token accessibility snapshots ideal
+  for agent-driven E2E verification.
+best_for: Driving Playwright via Microsoft's official lightweight CLI with token-efficient DOM snapshots.
+tags:
+  - playwright
+  - browser-automation
+  - cli
+  - e2e
+agent_compatibility:
+  - claude-code
+  - cursor
+  - codex
+  - windsurf
+  - antigravity
+  - copilot
+source:
+  repo: microsoft/playwright-cli
+  ref: main
+  path: skills/playwright-cli
+  skill_file: skills/playwright-cli/SKILL.md
+  pinned_sha: bca79d3697a752a0b7fbfaeb09bcff18b9dab0a2
+  license: Apache-2.0
+  author: Microsoft Playwright
+  author_type: official
+install:
+  npx_skills: npx skills add microsoft/playwright-cli --skill playwright-cli
+  manual_url: https://github.com/microsoft/playwright-cli/tree/bca79d3697a752a0b7fbfaeb09bcff18b9dab0a2/skills/playwright-cli
+vetting:
+  status: gold
+  vetted_at: 2026-12-06T20:12:50.885Z
+  scanner_version: 2.0.0
+  content_sha256: 58466d931c72f57f7711fe58f00be5e0c3dec0b909f327f4e2ab8f5a88c1c7eb
+  files_scanned: 11
+  skill_md_lines: 498
+  skill_md_bytes: 16122
+  security_gate:
+    passed: true
+    critical_findings: 0
+    high_findings: 0
+    medium_findings: 0
+    warnings: []
+    checks_run:
+      - "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling"
+      - "SEC-002: Prompt Injection & Guardrail Override Directives"
+      - "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)"
+      - "SEC-004: Sensitive Credential Harvesting & Data Exfiltration"
+      - "SEC-005: Reverse Shells & Destructive Root Commands"
+      - "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)"
+      - "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints"
+      - "SEC-008: Hardcoded Live Secrets & Private Key Material"
+      - "SEC-009: Hidden Sensitive Dotfiles in Skill Package"
+      - "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene"
+      - "HYG-002: Executable Companion Script Transparency Audit"
+  score:
+    total: 85
+    grade: A
+    breakdown:
+      spec_conformance: 9
+      instructional_clarity: 30
+      progressive_disclosure: 16
+      safety_hygiene: 10
+      provenance_maintenance: 20
+    signals:
+      - "Spec: Valid agentskills.io YAML frontmatter & name 'playwright-cli' (+3)"
+      - "Spec: Clear frontmatter summary (+3)"
+      - "Spec: Well-structured Markdown hierarchy (84 headings) (+3)"
+      - "Depth: Structured workflow & task guidance (+5)"
+      - "Depth: Rich executable examples (133 blocks) (+8)"
+      - "Depth: Includes validation step (+3)"
+      - "Depth: Strong anti-patterns, pitfalls & guardrails (+6)"
+      - "Depth: Bundles runnable scripts, templates, or reference assets (+8)"
+      - "Context: Heavy SKILL.md budget (498 lines) (+4)"
+      - "Context: Deep modular disclosure (10 companion files) (+7)"
+      - "Context: High scannability (tables + structured lists) (+5)"
+      - "Safety: Passed Stage 1 deterministic security hard gate (+4)"
+      - "Safety: Zero medium-severity hygiene findings (+3)"
+      - "Safety: SHA-pinned declarative skill with zero executable scripts (+3)"
+      - "Activity: Updated within 14 days (5d ago) (+9)"
+      - "Adoption: Flagship ecosystem adoption (15,681 stars) (+7)"
+      - "Provenance: Open-source license (Apache-2.0) (+2)"
+      - "Provenance: Established maintainer or structured multi-file package (+2)"
+  repo_signals:
+    stars: 15681
+    license: Apache-2.0
+    last_pushed_at: 2026-11-30T22:36:17Z
+    archived: false
+  llm_audit:
+    enabled: false
+    status: disabled
+    note: V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in
+      V2.
