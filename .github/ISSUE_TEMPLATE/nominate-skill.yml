@@ -1,12 +1,12 @@
 name: Nominate an Agent Skill
-description: Suggest an open-source SKILL.md package for Stage 1 security vetting and Rubric v2.0 inclusion.
+description: Suggest an open-source SKILL.md package for Stage 1 security vetting and 100-point rubric inclusion.
 title: "[Nomination]: "
 labels: ["skill-nomination"]
 body:
   - type: markdown
     attributes:
       value: |
-        Nominate any active open-source `SKILL.md` package (independent community gems and official vendor repos are scored on the exact same merit-first Rubric v2.0). Prefer opening a PR directly if you want instant CI feedback.
+        Nominate any active open-source `SKILL.md` package (independent community gems and official vendor repos are scored on the exact same 100-point merit rubric). Prefer opening a PR directly if you want instant CI feedback.
   - type: input
     id: repo
     attributes:

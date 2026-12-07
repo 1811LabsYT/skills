@@ -12,7 +12,7 @@
       "description": "Install-once discovery meta-skill that lets any AI agent query BuilderKit's universal directory across 7 Worlds & 18 Pillars and select contextually among vetted, SHA-pinned SKILL.md packages.",
       "url": "https://raw.githubusercontent.com/1811LabsYT/skills/main/skills/builderkit/SKILL.md",
       "homepage": "https://builderkit.ai/skills/meta-skill",
-      "digest": "sha256:2d208526d9d566237c0c38e8c8fba561ee4d18a3f3448181af58a39fb0d4cfd1",
+      "digest": "sha256:828fc3707b307b8debce024fb26213a8442ac55ce09e3d3b155be646e7bb6fdc",
       "install": "npx skills add 1811LabsYT/skills --skill builderkit"
     },
     {

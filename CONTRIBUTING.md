@@ -23,7 +23,7 @@ Every nominated skill must pass **all** of the following deterministic checks:
    - `SEC-007`: No opaque URL shorteners or raw public IPv4 endpoints
    - `SEC-008`: No hardcoded live API keys or private key material
    - `SEC-009`: No bundled sensitive dotfiles (`.env`, `.npmrc`, etc.)
-5. **Stage 2 Anti-Inflation Rubric v2.0 (100 Points):**
+5. **Stage 2 Merit Rubric (100 Points):**
    - **>= 80 / 100**: **Gold Standard** (`S`: 94-100, `A+`: 87-93, `A`: 80-86)
    - **65 - 79 / 100**: **Verified** (`A`: 78-79, `B`: 65-77)
    - **< 65 / 100**: Automatically rejected by CI
@@ -80,4 +80,4 @@ npx tsx scripts/vet-registry.ts --slug my-great-skill --write
 npm run verify
 ```
 
-Commit the updated YAML file alongside the regenerated `dist/` artifacts and `CATALOG.md`, then open a Pull Request. CI will automatically run the Stage 1 Security Gate, Rubric v2.0 check, unit tests, and clean-diff verification.
+Commit the updated YAML file alongside the regenerated `dist/` artifacts and `CATALOG.md`, then open a Pull Request. CI will automatically run the Stage 1 Security Gate, 100-point quality rubric check, unit tests, and clean-diff verification.

@@ -6,6 +6,6 @@ contact_links:
   - name: Connect BuilderKit Remote MCP
     url: https://builderkit.ai/skills/meta-skill
     about: Set up zero-prompt auto-discovery for Claude Code, Cursor, Codex, Antigravity, and Windsurf.
-  - name: Read Stage 1 & Rubric v2.0 Methodology
+  - name: Read Vetting & Scoring Methodology
     url: https://builderkit.ai/skills/methodology
-    about: Full breakdown of our 11 security checks and 100-point anti-inflation rubric.
+    about: Full breakdown of our 11 security checks and 100-point merit rubric.

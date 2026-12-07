@@ -27,7 +27,7 @@ concurrency:
 
 jobs:
   vet-and-verify:
-    name: Stage 1 Security Gate & Rubric v2.0 CI
+    name: Stage 1 Security Gate & Merit Rubric CI
     runs-on: ubuntu-latest
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -51,7 +51,7 @@ jobs:
       - name: Typecheck vetting scripts
         run: npm run typecheck
 
-      - name: Run deterministic security scanner & Rubric v2.0 unit tests
+      - name: Run deterministic security scanner & merit rubric unit tests
         run: npm run test:scripts
 
       - name: Offline check across entire registry (schema, duplicates, freshness, scores)

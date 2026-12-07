@@ -115,7 +115,7 @@ export const ok = true;
   });
 });
 
-describe("Stage 2 100-Point Rubric v2.0 Scorer", () => {
+describe("Stage 2 100-Point Merit Rubric Scorer", () => {
   it("awards Gold-Standard score (>= 80) to a well-structured official skill", () => {
     const content = [
       "---",

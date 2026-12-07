@@ -51,7 +51,7 @@ export function parseSkillFrontmatter(content: string): ParsedFrontmatter {
 }
 
 /**
- * BuilderKit Rubric v2.0 (100 Points, Anti-Inflation Calibration)
+ * BuilderKit 100-Point Merit Rubric Scorer
  *
  * Mandatory entry gates (Stage 1 Security, <180d Active Maintenance, SHA Pinning)
  * are enforced as Pass/Fail gates rather than awarding participation trophies.
