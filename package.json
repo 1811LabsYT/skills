@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "BuilderKit Skills: Open-source, security-gated, SHA-pinned directory of vetted SKILL.md agent skills scored on a 100-point merit rubric.",
-  "homepage": "https://builderkit.ai/skills",
+  "homepage": "https://builderkit.ai",
   "repository": {
     "type": "git",
     "url": "https://github.com/1811LabsYT/skills.git"

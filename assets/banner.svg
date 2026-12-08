@@ -41,7 +41,7 @@
   <text x="98" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="500" fill="#F8F7F4">npx skills add 1811LabsYT/skills --skill builderkit -g -y</text>
 
   <!-- Footer meta -->
-  <text x="56" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8C8982">builderkit.ai/skills   ·   builderkit.ai/api/mcp   ·   builderkit.ai/llms.txt   ·   Apache-2.0</text>
+  <text x="56" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8C8982">builderkit.ai   ·   builderkit.ai/api/mcp   ·   builderkit.ai/llms.txt   ·   Apache-2.0</text>
 
   <!-- Right Architectural Telemetry Card -->
   <g transform="translate(830, 44)">

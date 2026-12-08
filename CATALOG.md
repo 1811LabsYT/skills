@@ -2,7 +2,7 @@
 
 > Auto-generated from `registry/skills/` by `npm run build:index`. Every entry below passed the 11-check Stage 1 Security Hard Gate, the 180-day active-maintenance freshness gate, immutable 40-char GitHub commit SHA pinning, and the 100-point merit rubric (>= 65/100).
 
-**417 Vetted Skills** | **293 Gold-Standard (>=80)** | **Avg 84.8/100** | **100/100 Subcategories** | **175 Active Repos** | Browse visually at [https://builderkit.ai/skills](https://builderkit.ai/skills)
+**417 Vetted Skills** | **293 Gold-Standard (>=80)** | **Avg 84.8/100** | **100/100 Subcategories** | **175 Active Repos** | Browse visually at [https://builderkit.ai](https://builderkit.ai)
 
 ## Table of Contents
 

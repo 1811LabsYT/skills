@@ -288,7 +288,7 @@ function buildCatalogMarkdown(
     ``,
     `> Auto-generated from \`registry/skills/\` by \`npm run build:index\`. Every entry below passed the 11-check Stage 1 Security Hard Gate, the 180-day active-maintenance freshness gate, immutable 40-char GitHub commit SHA pinning, and the 100-point merit rubric (>= 65/100).`,
     ``,
-    `**${skills.length} Vetted Skills** | **${stats.goldCount} Gold-Standard (>=80)** | **Avg ${stats.avgScore}/100** | **${stats.coveredSubcategories}/${stats.totalSubcategories} Subcategories** | **${stats.uniqueRepos} Active Repos** | Browse visually at [${config.domain}/skills](${config.domain}/skills)`,
+    `**${skills.length} Vetted Skills** | **${stats.goldCount} Gold-Standard (>=80)** | **Avg ${stats.avgScore}/100** | **${stats.coveredSubcategories}/${stats.totalSubcategories} Subcategories** | **${stats.uniqueRepos} Active Repos** | Browse visually at [${config.domain}](${config.domain})`,
     ``,
     `## Table of Contents`,
     ``,
