@@ -1,11 +1,11 @@
 <div align="center">
-  <a href="https://builderkit.ai/skills">
+  <a href="https://builderkit.ai">
     <img src="assets/banner.svg" alt="BuilderKit Skills: Security-Gated, SHA-Pinned SKILL.md Directory" width="100%" />
   </a>
 
   <p align="center">
     <a href="https://github.com/1811LabsYT/skills/actions/workflows/pr-vetting.yml"><img src="https://github.com/1811LabsYT/skills/actions/workflows/pr-vetting.yml/badge.svg" alt="PR Registry Vetting Gate" /></a>
-    <a href="https://builderkit.ai/skills"><img src="https://img.shields.io/badge/Vetted%20Skills-417-FF4518?style=flat-square" alt="417 Vetted Skills" /></a>
+    <a href="https://builderkit.ai"><img src="https://img.shields.io/badge/Vetted%20Skills-417-FF4518?style=flat-square" alt="417 Vetted Skills" /></a>
     <a href="CATALOG.md"><img src="https://img.shields.io/badge/Subcategories-100%2F100-111110?style=flat-square" alt="100/100 Subcategories" /></a>
     <a href="https://builderkit.ai/skills/methodology"><img src="https://img.shields.io/badge/Security%20Gate-11%2F11%20Checks-10B981?style=flat-square" alt="11/11 Security Checks" /></a>
     <a href="https://builderkit.ai/skills/methodology"><img src="https://img.shields.io/badge/Merit%20Rubric-100--Point%20Score-111110?style=flat-square" alt="100-Point Merit Rubric" /></a>
@@ -19,7 +19,7 @@
   </p>
 
   <p align="center">
-    <a href="https://builderkit.ai/skills"><strong>Browse Visually</strong></a>
+    <a href="https://builderkit.ai"><strong>Browse Visually</strong></a>
     &nbsp;&middot;&nbsp;
     <a href="CATALOG.md"><strong>Full 417-Skill Catalog</strong></a>
     &nbsp;&middot;&nbsp;
@@ -136,7 +136,7 @@ We run the exact same deterministic scanner on famous high-star vendor repos as 
 
 ## Universal Coverage: 7 Worlds, 18 Pillars, 100/100 Subcategories
 
-Browse the complete 417-skill directory in **[CATALOG.md](CATALOG.md)** or visually at **[builderkit.ai/skills](https://builderkit.ai/skills)**.
+Browse the complete 417-skill directory in **[CATALOG.md](CATALOG.md)** or visually at **[builderkit.ai](https://builderkit.ai)**.
 
 | # | World | Pillars Included | Subcategories | Representative Flagships |
 | --- | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ Browse the complete 417-skill directory in **[CATALOG.md](CATALOG.md)** or visua
 
 ## 7 Persona Starter Kits
 
-Fetch any kit programmatically via `get_starter_kit({ persona })` on `/api/mcp` or explore on [builderkit.ai/skills](https://builderkit.ai/skills):
+Fetch any kit programmatically via `get_starter_kit({ persona })` on `/api/mcp` or explore on [builderkit.ai](https://builderkit.ai):
 
 | Starter Kit ID | Persona | Focus |
 | --- | --- | --- |

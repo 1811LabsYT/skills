@@ -1,6 +1,6 @@
 # Contributing to BuilderKit Skills
 
-Thank you for helping maintain the open-source, security-gated directory of `SKILL.md` agent skills at **`1811LabsYT/skills`** ([builderkit.ai/skills](https://builderkit.ai/skills)).
+Thank you for helping maintain the open-source, security-gated directory of `SKILL.md` agent skills at **`1811LabsYT/skills`** ([builderkit.ai](https://builderkit.ai)).
 
 BuilderKit is intentionally selective: **supply-chain safety, real instructional depth, and active maintenance come before catalog size.** Independent builders and official vendor teams compete on the exact same merit-first rubric.
 

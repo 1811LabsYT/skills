@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Browse the Visual Skills Directory
-    url: https://builderkit.ai/skills
+    url: https://builderkit.ai
     about: Search all 382 vetted skills across 7 Worlds, 18 Pillars, and 100 Subcategories.
   - name: Connect BuilderKit Remote MCP
     url: https://builderkit.ai/skills/meta-skill
