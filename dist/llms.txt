@@ -9,7 +9,7 @@
 > Install the discovery meta-skill once: npx skills add 1811LabsYT/skills --skill builderkit -g -y
 
 ## Registry Summary
-- Vetted Skills: 417
+- Vetted Skills: 418
 - Architecture: 7 Worlds -> 18 Universal Pillars -> 100 Subcategories (100 covered, 0 open for PR)
 - Persona Starter Kits: 7
 - Security Policy: 100% deterministic static hard gate + immutable 40-char commit SHA pinning + merit-first 100-point rubric
@@ -1488,6 +1488,11 @@ Launch on Product Hunt & directories, rank in Google & AI search, optimize ASO, 
   - Install: `npx skills add coreyhaines31/marketingskills --skill community-marketing`
   - Source: https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/community-marketing/SKILL.md (sha: `7f27586ad939`)
   - Details: https://builderkit.ai/skills/community-marketing
+- **Make Your Website Agent-Ready (AEO)** (`agent-ready-website`, `seo-ai-search`) [GOLD 82/100 A]: Scores a site's AI agent readiness with AgentsReady, then fixes each gap in the codebase (AI crawler access, server-rendered HTML, JSON-LD, llms.txt, job paths) and re-scores to prove it.
+  - Best for: Founders and developers who want ChatGPT, Claude, Perplexity and Gemini to read, recommend and finish tasks on their site (buy, sign up, get an API key), with the fixes made in their own repo.
+  - Install: `npx skills add itspsneha/agentsready-plugin --skill agent-ready`
+  - Source: https://github.com/itspsneha/agentsready-plugin/blob/37cdfecf4aefa86c1552c3c8e9bb530b50ead70c/plugins/agentsready/skills/agent-ready/SKILL.md (sha: `37cdfecf4aef`)
+  - Details: https://builderkit.ai/skills/agent-ready-website
 - **Paid Ads Incrementality & Holdout Check** (`ads-incrementality-check`, `paid-ads-creative`) [GOLD 80/100 A]: Designs lightweight geo-holdouts and lift tests to verify whether Meta, Google, or LinkedIn ads are generating net-new revenue.
   - Best for: Testing whether paid ad channels truly drive incremental signups and revenue instead of claiming organic conversions.
   - Install: `npx skills add boringmarketer/boring-marketing-skills --skill ads-incrementality-check`

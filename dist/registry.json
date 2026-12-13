@@ -1,18 +1,18 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-07T14:55:27.975Z",
+  "generated_at": "2026-12-13T14:08:07.171Z",
   "brand": "BuilderKit",
   "domain": "https://builderkit.ai",
   "repository": "1811LabsYT/skills",
   "meta_skill_install": "npx skills add 1811LabsYT/skills --skill builderkit",
   "stats": {
-    "total_skills": 417,
-    "gold_skills": 293,
+    "total_skills": 418,
+    "gold_skills": 294,
     "worlds_count": 7,
     "pillars_count": 18,
     "subcategories_total": 100,
     "subcategories_covered": 100,
-    "unique_repos": 175,
+    "unique_repos": 176,
     "community_skills": 207,
     "average_score": 84.8,
     "security_gate_pass_rate": 100
@@ -33422,6 +33422,122 @@
           "stars": 64751,
           "license": "MIT",
           "last_pushed_at": "2026-12-06T11:04:09Z",
+          "archived": false
+        },
+        "llm_audit": {
+          "enabled": false,
+          "status": "disabled",
+          "note": "V1 deterministic vetting mode (ENABLE_LLM_AUDIT=false). Plug in Anthropic/OpenAI provider in V2."
+        }
+      }
+    },
+    {
+      "slug": "agent-ready-website",
+      "name": "Make Your Website Agent-Ready (AEO)",
+      "pillar": "launch-seo-distribution",
+      "subcategory": "seo-ai-search",
+      "lifecycle_stage": "launch",
+      "summary": "Scores a site's AI agent readiness with AgentsReady, then fixes each gap in the codebase (AI crawler access, server-rendered HTML, JSON-LD, llms.txt, job paths) and re-scores to prove it.",
+      "why_gold": "Official AgentsReady skill that measures before it edits. A free 100-point scan (60 core points plus 40 for the job agents do on the site) drives a biggest-gap-first fix list, with per-stack file locations, a verify command for every fix and a fresh re-scan at the end. It asks before touching robots.txt or WAF rules and never invents structured-data facts.",
+      "best_for": "Founders and developers who want ChatGPT, Claude, Perplexity and Gemini to read, recommend and finish tasks on their site (buy, sign up, get an API key), with the fixes made in their own repo.",
+      "tags": [
+        "aeo",
+        "ai-search",
+        "llms-txt",
+        "structured-data",
+        "ai-crawlers"
+      ],
+      "agent_compatibility": [
+        "claude-code",
+        "cursor",
+        "codex",
+        "windsurf",
+        "antigravity",
+        "copilot"
+      ],
+      "source": {
+        "repo": "itspsneha/agentsready-plugin",
+        "ref": "main",
+        "path": "plugins/agentsready/skills/agent-ready",
+        "skill_file": "plugins/agentsready/skills/agent-ready/SKILL.md",
+        "pinned_sha": "37cdfecf4aefa86c1552c3c8e9bb530b50ead70c",
+        "license": "MIT",
+        "author": "AgentsReady",
+        "author_type": "official"
+      },
+      "install": {
+        "npx_skills": "npx skills add itspsneha/agentsready-plugin --skill agent-ready",
+        "manual_url": "https://github.com/itspsneha/agentsready-plugin/tree/37cdfecf4aefa86c1552c3c8e9bb530b50ead70c/plugins/agentsready/skills/agent-ready"
+      },
+      "vetting": {
+        "status": "gold",
+        "vetted_at": "2026-12-13T14:08:07.171Z",
+        "scanner_version": "2.0.0",
+        "content_sha256": "50be66cf3829d2e6d18142b66d7731482592eea544cc26a677c85be4f594baad",
+        "files_scanned": 5,
+        "skill_md_lines": 52,
+        "skill_md_bytes": 4858,
+        "security_gate": {
+          "passed": true,
+          "critical_findings": 0,
+          "high_findings": 0,
+          "medium_findings": 0,
+          "warnings": [
+            {
+              "id": "HYG-002",
+              "severity": "low",
+              "rule": "companion-script-present",
+              "file": "scripts/check.sh",
+              "message": "Skill includes an executable companion script (scanned by Stage 1 security gate; review before running)."
+            }
+          ],
+          "checks_run": [
+            "SEC-001: Hidden Unicode / Bidirectional / Tag-Block Prompt Smuggling",
+            "SEC-002: Prompt Injection & Guardrail Override Directives",
+            "SEC-003: Remote Pipe-to-Shell Execution (curl/wget | sh/bash/iex)",
+            "SEC-004: Sensitive Credential Harvesting & Data Exfiltration",
+            "SEC-005: Reverse Shells & Destructive Root Commands",
+            "SEC-006: Encoded / Obfuscated Payload Execution (base64 | eval)",
+            "SEC-007: Opaque URL Shorteners & Raw Public IP Endpoints",
+            "SEC-008: Hardcoded Live Secrets & Private Key Material",
+            "SEC-009: Hidden Sensitive Dotfiles in Skill Package",
+            "HYG-001: agentskills.io Frontmatter & Context Budget Hygiene",
+            "HYG-002: Executable Companion Script Transparency Audit"
+          ]
+        },
+        "score": {
+          "total": 82,
+          "grade": "A",
+          "breakdown": {
+            "spec_conformance": 11,
+            "instructional_clarity": 30,
+            "progressive_disclosure": 18,
+            "safety_hygiene": 9,
+            "provenance_maintenance": 14
+          },
+          "signals": [
+            "Spec: Valid agentskills.io YAML frontmatter & name 'agent-ready' (+3)",
+            "Spec: Rich trigger-oriented frontmatter description (+5)",
+            "Spec: Well-structured Markdown hierarchy (6 headings) (+3)",
+            "Depth: Structured workflow & task guidance (+5)",
+            "Depth: Concrete examples (1 block) (+5)",
+            "Depth: Explicit verification & exit criteria (+6)",
+            "Depth: Strong anti-patterns, pitfalls & guardrails (+6)",
+            "Depth: Bundles runnable scripts, templates, or reference assets (+8)",
+            "Context: Optimal SKILL.md token budget (52 lines) (+8)",
+            "Context: Deep modular disclosure (4 companion files) (+7)",
+            "Safety: Passed Stage 1 deterministic security hard gate (+4)",
+            "Safety: Zero medium-severity hygiene findings (+3)",
+            "Safety: SHA-pinned with clean static-scanned companion scripts (+2)",
+            "Activity: Updated within 14 days (4d ago) (+9)",
+            "Provenance: Open-source license (MIT) (+2)",
+            "Provenance: Established maintainer or structured multi-file package (+2)"
+          ]
+        },
+        "repo_signals": {
+          "stars": 0,
+          "license": "MIT",
+          "last_pushed_at": "2026-12-09T05:58:56Z",
           "archived": false
         },
         "llm_audit": {

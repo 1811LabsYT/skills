@@ -2,14 +2,14 @@
 
 > Auto-generated from `registry/skills/` by `npm run build:index`. Every entry below passed the 11-check Stage 1 Security Hard Gate, the 180-day active-maintenance freshness gate, immutable 40-char GitHub commit SHA pinning, and the 100-point merit rubric (>= 65/100).
 
-**417 Vetted Skills** | **293 Gold-Standard (>=80)** | **Avg 84.8/100** | **100/100 Subcategories** | **175 Active Repos** | Browse visually at [https://builderkit.ai](https://builderkit.ai)
+**418 Vetted Skills** | **294 Gold-Standard (>=80)** | **Avg 84.8/100** | **100/100 Subcategories** | **176 Active Repos** | Browse visually at [https://builderkit.ai](https://builderkit.ai)
 
 ## Table of Contents
 
 - [Build & Engineering](#build-engineering) (159 skills)
 - [Creator Studio & Media](#creator-studio-media) (46 skills)
 - [Design & Visual Craft](#design-visual-craft) (62 skills)
-- [Growth, Marketing & Sales](#growth-marketing-sales) (50 skills)
+- [Growth, Marketing & Sales](#growth-marketing-sales) (51 skills)
 - [Research, Data & Finance](#research-data-finance) (42 skills)
 - [Office, Docs & Productivity](#office-docs-productivity) (34 skills)
 - [Business, Legal & Education](#business-legal-education) (24 skills)
@@ -396,6 +396,7 @@ Launch on Product Hunt & directories, rank in Google & AI search, optimize ASO, 
 | [**Co-Marketing & Ecosystem Partnerships**](https://builderkit.ai/skills/co-marketing-partnerships) | `community-partnerships` | **86 A** | Corey Haines (Community) | 65k | [`coreyhaines31/marketingskills@7f27586`](https://github.com/coreyhaines31/marketingskills/tree/7f27586ad939437a79600c5643278073cdbc089d/skills/co-marketing) | Planning joint launches, newsletter swaps, or co-marketing campaigns with partner brands. |
 | [**Google Official Ads API Account Diagnostics**](https://builderkit.ai/skills/google-ads-api-diagnostics) | `paid-ads-creative` | **86 A** | Google (Official) | 26k | [`google/skills@7507b18`](https://github.com/google/skills/tree/7507b18716900c8487958108079091f1fd7d86c2/skills/ads/google-ads-api-account-diagnostics) | Diagnosing Google Ads account issues, conversion tracking breaks, and campaign performance via API. |
 | [**Community-Led Growth & Creator Partnerships**](https://builderkit.ai/skills/community-marketing) | `community-partnerships` | **85 A** | Corey Haines (Community) | 65k | [`coreyhaines31/marketingskills@7f27586`](https://github.com/coreyhaines31/marketingskills/tree/7f27586ad939437a79600c5643278073cdbc089d/skills/community-marketing) | Growing organically through niche communities, Discords, Reddit, or partner ecosystems. |
+| [**Make Your Website Agent-Ready (AEO)**](https://builderkit.ai/skills/agent-ready-website) | `seo-ai-search` | **82 A** | AgentsReady (Official) | 0 | [`itspsneha/agentsready-plugin@37cdfec`](https://github.com/itspsneha/agentsready-plugin/tree/37cdfecf4aefa86c1552c3c8e9bb530b50ead70c/plugins/agentsready/skills/agent-ready) | Founders and developers who want ChatGPT, Claude, Perplexity and Gemini to read, recommend and finish tasks on their site (buy, sign up, get an API key), with the fixes made in their own repo. |
 | [**Paid Ads Incrementality & Holdout Check**](https://builderkit.ai/skills/ads-incrementality-check) | `paid-ads-creative` | **80 A** | Boring Marketer (Community) | 990 | [`boringmarketer/boring-marketing-skills@bd5aaed`](https://github.com/boringmarketer/boring-marketing-skills/tree/bd5aaedab44368d76326d98d488697158b886679/skills/ads-incrementality-check) | Testing whether paid ad channels truly drive incremental signups and revenue instead of claiming organic conversions. |
 | [**Product Experiment & A/B Test Rigor**](https://builderkit.ai/skills/product-ab-test-design) | `conversion-cro` | **79 A** | Trystan (Community) | 2.1k | [`Trystan-SA/product-engineer-skills@5e0534c`](https://github.com/Trystan-SA/product-engineer-skills/tree/5e0534c97f29b82a5e2077000eb1cb8732f03296/skills/ab-test-design) | Designing statistically sound product experiments, instrumentation specs, and honest post-test readouts. |
 | [**Semrush Official Keyword & Intent Research**](https://builderkit.ai/skills/semrush-keyword-research) | `seo-ai-search` | **79 A** | Semrush (Official) | 16 | [`semrush/skills@019ab36`](https://github.com/semrush/skills/tree/019ab369403c0e816707edae6194fa3bb47dfcd0/keyword-research) | Running Semrush keyword research, search-intent clustering, and organic topic prioritization. |
