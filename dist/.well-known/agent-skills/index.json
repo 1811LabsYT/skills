@@ -4810,6 +4810,23 @@
       "install": "npx skills add coreyhaines31/marketingskills --skill community-marketing"
     },
     {
+      "name": "agent-ready-website",
+      "title": "Make Your Website Agent-Ready (AEO)",
+      "pillar": "launch-seo-distribution",
+      "subcategory": "seo-ai-search",
+      "lifecycle_stage": "launch",
+      "description": "Scores a site's AI agent readiness with AgentsReady, then fixes each gap in the codebase (AI crawler access, server-rendered HTML, JSON-LD, llms.txt, job paths) and re-scores to prove it.",
+      "best_for": "Founders and developers who want ChatGPT, Claude, Perplexity and Gemini to read, recommend and finish tasks on their site (buy, sign up, get an API key), with the fixes made in their own repo.",
+      "url": "https://raw.githubusercontent.com/itspsneha/agentsready-plugin/37cdfecf4aefa86c1552c3c8e9bb530b50ead70c/plugins/agentsready/skills/agent-ready/SKILL.md",
+      "homepage": "https://builderkit.ai/skills/agent-ready-website",
+      "digest": "sha256:50be66cf3829d2e6d18142b66d7731482592eea544cc26a677c85be4f594baad",
+      "score": 82,
+      "grade": "A",
+      "status": "gold",
+      "pinned_sha": "37cdfecf4aefa86c1552c3c8e9bb530b50ead70c",
+      "install": "npx skills add itspsneha/agentsready-plugin --skill agent-ready"
+    },
+    {
       "name": "ads-incrementality-check",
       "title": "Paid Ads Incrementality & Holdout Check",
       "pillar": "launch-seo-distribution",
